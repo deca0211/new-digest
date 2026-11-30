@@ -1,5 +1,305 @@
 [
   {
+    "title": "Claude와 내가 왜소행성 후보를 발견했다",
+    "url": "https://news.hada.io/topic?id=38101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-11-30T11:31:58+09:00",
+    "excerpt": "Claude와 함께 발견한 왜소행성 후보 는 크기 추정치 기준으로 태양, 행성, 위성을 포함한 태양계의 알려진 천체 중 약 50번째, 소행성체 중 약 27번째로 큼 칠레 Rubin Observatory의 2025년 관측 자료 에서 처음 흔적을 찾았으며, 분석 도중 출시된 Claude 모델 Fable 5.2 가 궤도 코드의 버그를 찾아 과거 관측 자료와 연결할 수 있었음 과거 공개 망원경 영상에 약 500억 개 궤도 를 대조해 관측과 맞는 하나를 찾았고, 2013~2019년 영상 13장과 2025년 관측을 잇는 12년 궤적 을 확보함 지름의 최선 추정치는 약 590km 이며 유력한 범위는 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:46.980722+00:00"
+  },
+  {
+    "title": "과소평가된 감사할 이유들 VI",
+    "url": "https://news.hada.io/topic?id=38099&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-11-30T10:33:18+09:00",
+    "excerpt": "일상의 안전, 몸의 조절 기능, 의료와 기반 시설처럼 당연하게 여기기 쉬운 조건들 이 감사할 이유가 됨 지루한 표준 모범 사례 를 찾아 합리적인 노력을 들여 따르는 것만으로도 많은 문제에서 좋은 결과를 얻을 수 있으며, 관계를 개선하는 기술도 여기에 속함 자동차 안전과 외상 치료는 크게 발전했으며, 태양에너지와 전력 변환 기술 은 인류가 에너지를 얻고 전달할 수 있는 여지를 넓혀 줌 쾌락 적응 은 즐거움을 무디게 할 뿐 아니라 건강한 음식에도 만족하게 해 주며, 삶의 목적이 걱정될 때는 더 기본적인 필요를 먼저 해결하는 것 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:46.980770+00:00"
+  },
+  {
+    "title": "집 안 먼지 속 미세플라스틱",
+    "url": "https://news.hada.io/topic?id=38094&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-11-30T09:37:58+09:00",
+    "excerpt": "네덜란드 위트레흐트와 인근 105가구의 먼지 시료 208개 를 분석한 결과, 도시화 정도와 관계없이 미세플라스틱과 나노플라스틱이 일관되게 높은 수준으로 검출됨 PET 는 시료의 99.5%에서 발견됐으며, 검출된 전체 플라스틱 질량의 80% 를 차지함 연구진은 4주간 자연적으로 내려앉은 먼지를 수집해 열분해 가스 크로마토그래피 질량분석법 으로 분석했으며, 대부분 가구에서 3개월 후 다시 채취함 플라스틱 농도는 가구 구성원 수, 계절, 커튼 유무 등과 관련이 있었으며, 잦은 진공청소기 사용 은 예상과 달리 폴리카보네이트 농도 증가와 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:46.980805+00:00"
+  },
+  {
+    "title": "Google 계정이 차단됐나요?",
+    "url": "https://news.hada.io/topic?id=38093&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-11-30T09:34:58+09:00",
+    "excerpt": "bannedfromgoogle 은 Google 계정이 이미 차단됐거나 미리 대비하려는 사용자를 위해 Gmail, 로그인, 비밀번호, 사진 등 Google 서비스 의존성을 옮기는 단계별 가이드를 제공함 이의신청 은 해볼 가치가 있지만 서비스 이용을 계속하기 위한 대비책은 아니며, 단순히 대체 서비스를 찾는 것을 넘어 이전 계획이 필요함 가장 먼저 이메일, 로그인, 전화번호의 통제권에 영향을 주는 5가지 핵심 의존성 부터 복구하도록 안내함 Google 로그인과 계정 복구 수단 에 다른 계정들이 연결돼 있으면, Google 계정 접근 상실이 다른 서비스의 접근 상 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:46.980839+00:00"
+  },
+  {
+    "title": "AI가 바꾸는 일터에서 살아남기",
+    "url": "https://news.hada.io/topic?id=38092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-11-30T09:31:01+09:00",
+    "excerpt": "AI로 반복 업무를 더 싸게 처리할 수 있게 되면, 그 일을 해온 사람은 일감과 수입부터 줄어들 수 있음. 경력을 지키려면 고객이 내 판단을 믿고 결과까지 맡기는 일을 늘려야 함 AI 도입에 따른 격차는 기술 접근성뿐 아니라 실험할 시간과 자율성 에서도 벌어짐. 납기 압박 속에서는 도구를 한 번 써 보고 결과가 미흡하면 학습을 포기하기 쉬움 앞으로는 인건비 절감에 따른 노동 조건 악화, 반복 업무와 신뢰 기반 업무의 양극화, 소규모 사업의 확산이라는 세 가지 미래 가 가능하며, 직업과 처지에 따라 동시에 뒤섞일 수도 있음 AI로 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:46.980872+00:00"
+  },
+  {
+    "title": "Hyper Elements - React 컴포넌트로 이메일, 웹페이지, PDF, 이미지를 만드는 라이브러리",
+    "url": "https://news.hada.io/topic?id=38091&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-11-30T09:30:02+09:00",
+    "excerpt": "\" 에이전트를 위한 콘텐츠 엔진 \" : 더 빠르고, 토큰을 적게 쓰고, 하나의 디자인으로 재사용하며, 어떤 에이전트든 사용 가능 영수증/인보이스/랜딩페이지/소셜 카드를 React 컴포넌트로 한 번 작성 하고, 같은 내용과 스타일을 이메일, 웹페이지, PDF에서 재사용 이메일은 메일 클라이언트에 맞춘 테이블 기반 HTML과 일반 텍스트 로, 웹페이지는 반응형 HTML로 출력하며, 소셜 카드나 배너는 PNG/SVG로 생성 색상, 글꼴, 간격을 공통 테마 에 정의해 이메일부터 PDF까지 같은 디자인을 적용하고, 자체 서버에서 브라우저나 외부 API 없이 렌 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:46.980907+00:00"
+  },
+  {
+    "title": "AI보다 잘하는 일이 하나는 있어야 한다",
+    "url": "https://news.hada.io/topic?id=38090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-11-30T09:20:02+09:00",
+    "excerpt": "AI가 코드를 저렴하게 작성하는 시대에는 같은 일을 AI에 맡겼을 때보다 내가 더 잘할 수 있는 일이 무엇인지 가 엔지니어의 가치를 가름함 고난도 전문 기술만으로 우위를 유지하기는 어려우며, 현재 더 주목할 영역은 코드베이스에 대한 깊은 이해 와 기술 커뮤니케이션 임 코딩 에이전트는 시스템 맥락을 몰라 기존 기능을 재구현하거나 불필요한 방어 코드를 추가하므로, 이를 잡아내고 에이전트에 자신 있게 반대할 판단력 이 필요함 좋은 글은 자동 채점하기 어렵고 AI 연구소도 소통보다 문제 해결 능력에 집중해 왔으므로, 기술 내용 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:46.980943+00:00"
+  },
+  {
+    "title": "Anthropic, 이론적 암호해독에서 중대한 돌파구 달성",
+    "url": "https://news.hada.io/topic?id=38088&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-11-30T08:36:50+09:00",
+    "excerpt": "Andrew Curran은 Anthropic이 이론적 암호해독에서 중대한 진전 을 이뤘으며, 그 결과가 11월 17일 MIT CSAIL의 비공개 워크숍에서 발표됐다고 주장함 근거로 워크숍 일정의 ‘Understanding the Anthropic results’ 세션명 변경 과, 참석 학계 인사들이 참여한 새 암호학 검토 그룹의 출범을 연결함 새 조직 Cryptography Incident Review Group 은 21명으로 구성됐으며, Curran에 따르면 게시물 시점에는 ‘Forthcoming statement’라는 예고만 공개한 상태였음 Curran은 Claude가 격자 기반 또는 관련 암호해독 기법 을 진전시켰지만 배포 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:46.980976+00:00"
+  },
+  {
+    "title": "MIT 암호학 워크숍에서 ‘Anthropic 결과 이해하기’ 패널이 열림",
+    "url": "https://news.hada.io/topic?id=38087&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-11-30T08:33:50+09:00",
+    "excerpt": "워크숍 일정의 패널 제목이 ‘ Understanding the Anthropic results ’에서 ‘ Discussion ’으로 변경됨 변경 대상은 12:00~12:30 패널 이며, 시간과 세션 유형은 그대로 유지됨 수정은 index.html 의 한 줄 교체 로, 패널 제목만 바뀜 같은 오전 일정에는 격자를 위한 양자 알고리듬 과 코드 기반 암호분석을 위한 AI 발표가 배치되어 있음 제공된 변경 내역에는 Anthropic 결과의 구체적 내용 이나 패널 제목을 바꾼 이유가 없음 패널 제목 변경 커밋 fc671dd 에서 index.html 의 일정 항목 한 줄을 삭제하고 한 줄을 추가함 12:00~12:30 항목의 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:46.981021+00:00"
+  },
+  {
+    "title": "미 연방 사건 4건으로 드러난 9억 7,400만 달러 규모 Nvidia 칩과 서버의 중국 유입 경로",
+    "url": "https://news.hada.io/topic?id=38086&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-11-30T07:37:43+09:00",
+    "excerpt": "미국 검찰이 2025년 11월부터 공개한 밀수 사건 4건 에는 위장 회사의 구매, 허위 서류, 동남아시아 경유라는 공통 경로가 나타남 사건별 금액을 합치면 약 9억 7,400만 달러 지만, 칩과 서버 가치뿐 아니라 송금액도 섞여 있어 모두 같은 기준으로 산정한 수치는 아님 최대 규모인 Supermicro 관련 사건 에서는 동남아시아 업체에 판매한 서버 중 5억 1,000만 달러어치가 수출 제한 대상 B200/H200 칩을 탑재한 채 중국으로 넘어갔다는 혐의를 받음 총 11명이 기소 됐고 2명은 유죄를 인정함. 수출통제개혁법 위반 공모에는 최대 20년형이 적 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:46.981055+00:00"
+  },
+  {
+    "title": "난 Ubuntu의 Snap이 진짜 싫다",
+    "url": "https://news.hada.io/topic?id=38085&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-11-30T07:34:42+09:00",
+    "excerpt": "Ubuntu 앱 패키지 Snap에 대한 사용자 불만 을 모은 사이트. 화면에 튀어나오는 Snap 아이콘을 뿅망치로 세 번 누르면 무작위로 의견 하나가 열림",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:46.981073+00:00"
+  },
+  {
+    "title": "소프트웨어는 죽었거나, 죽어가거나, 사망 예고를 받았다",
+    "url": "https://news.hada.io/topic?id=38084&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-11-30T07:17:29+09:00",
+    "excerpt": "AI로 내게 맞는 앱을 직접 만드는 시대 가 오면, 범용 앱 시장과 소프트웨어 엔지니어라는 직업 자체도 사라질 것으로 전망함 Claude Apps 로 Claude Artifacts를 시작 메뉴나 독에 놓을 수 있게 되면서, 개인용 소프트웨어를 만드는 진입장벽이 사실상 없어진 것으로 봄 5명 미만이 쓰는 소프트웨어 는 구매보다 AI로 원하는 동작을 직접 만드는 쪽으로 이동할 수 있음. 기존 앱의 사용법을 배우거나 예상과 다른 동작에 맞출 필요가 없기 때문임 조직 내부용 기업 소프트웨어 에는 여러 사용자의 요구를 조율하고 시스템을 관찰, 유지, 적응 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:46.981105+00:00"
+  },
+  {
+    "title": "공개 접근 가능한 데이터베이스에서 약 20억 건의 인증 정보 노출",
+    "url": "https://news.hada.io/topic?id=38083&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-11-30T06:32:40+09:00",
+    "excerpt": "비밀번호 보호와 암호화가 없는 데이터베이스에서 약 20억 건의 인증 정보 가 발견됨. 제한적으로 검토한 악성코드 로그에는 이메일과 비밀번호 외에 쿠키, 세션 토큰, 기기 정보 등도 포함된 것으로 보임 인포스틸러 악성코드 는 감염된 기기 하나에서 수십~수백 개 계정 정보를 수집할 수 있어, 노출된 정보를 연결하면 한 계정의 침해가 다른 계정 접근으로 이어질 수 있음 데이터베이스의 소유자와 수집 목적은 확인되지 않음 . 불법 거래용 집적 저장소나 재판매자의 보관소일 가능성뿐 아니라 합법적인 보안 연구용 데이터셋일 가능성도 있음 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:46.981137+00:00"
+  },
+  {
+    "title": "Show GN: 연말에 선물 못 받을까 봐 만든 크리스마스 선물 주고받기 사이트",
+    "url": "https://news.hada.io/topic?id=38082&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-11-30T06:04:00+09:00",
+    "excerpt": "연말이 다가오니까 크리스마스에 혼자일 슬픈 예감에 섭섭함을 달래고자 온라인에서 즐길 수 있는 크리스마스를 만들었습니다. 트리를 만들고 링크를 공유하면, 친구들이 선물이랑 편지를 주고, 내가 선물을 미리 친구한테 보내줄 수도 있습니다. 선물 주는 쪽도 링크 열어서 고르고 편지 쓰면 끝나게 만들어봤습니다. 거창한 서비스는 아니지만, 그냥 연말에 따뜻한 느낌을 서로 공유할 수 있으면 좋겠다는 생각에 만들어봤습니다. 솔직히 제일 바라는 건 제 트리에 선물이 좀 쌓이는 겁니다...ㅎㅎ 써 보시고 이상한 거나 불편한 거 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:46.981168+00:00"
+  },
+  {
+    "title": "내가 월 1유로짜리 이메일 사서함을 팔 수 없는 이유",
+    "url": "https://news.hada.io/topic?id=38081&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-11-30T05:34:29+09:00",
+    "excerpt": "Magic Pages는 유럽 서버에서 자체 도메인 이메일을 주고받는 월 1유로 사서함 을 구현했지만, NIS2에 따른 국가별 등록 의무 때문에 출시를 보류함 운영자의 법률 해석에 따르면 이메일은 규모와 무관하게 규제받는 공개 전자통신 서비스 에 해당하며, 사서함 하나를 판매해도 기존 Ghost 호스팅을 포함한 회사 전체가 적용 대상이 됨 가장 큰 장벽은 보안 조치 자체가 아니라 국가별 관할권 임. 운영자의 해석대로라면 현재 고객이 있는 EU 25개국에 각각 등록하고 정보 갱신과 사고 보고를 해야 함 이런 행정 부담은 법무 조직을 갖춘 대 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:46.981199+00:00"
+  },
+  {
+    "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+    "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+    "source": "Hacker News",
+    "published": "Mon, 30 Nov 2026 01:40:11 +0000",
+    "excerpt": "Article URL: https://www.umr.io/blog/charlie-munger-harvard-speech Comments URL: https://news.ycombinator.com/item?id=50694650 Points: 10 # Comments: 1",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:48.220687+00:00"
+  },
+  {
+    "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+    "url": "https://arxiv.org/abs/2611.33896",
+    "source": "Hacker News",
+    "published": "Mon, 30 Nov 2026 01:08:47 +0000",
+    "excerpt": "Article URL: https://arxiv.org/abs/2611.33896 Comments URL: https://news.ycombinator.com/item?id=50694426 Points: 10 # Comments: 0",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:48.220713+00:00"
+  },
+  {
+    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+    "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+    "source": "Hacker News",
+    "published": "Mon, 30 Nov 2026 00:53:27 +0000",
+    "excerpt": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 52 # Comments: 16",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:48.220731+00:00"
+  },
+  {
+    "title": "Claude and I found a dwarf planet candidate",
+    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "source": "Hacker News",
+    "published": "Sun, 29 Nov 2026 23:39:37 +0000",
+    "excerpt": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 167 # Comments: 80",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:48.220747+00:00"
+  },
+  {
+    "title": "Porting Old Llamasoft Games to iOS",
+    "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+    "source": "Hacker News",
+    "published": "Sun, 29 Nov 2026 23:37:49 +0000",
+    "excerpt": "Article URL: https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/ Comments URL: https://news.ycombinator.com/item?id=50693631 Points: 18 # Comments: 1",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:48.220762+00:00"
+  },
+  {
+    "title": "Cyanobacterium can adapt to simulated Martian conditions",
+    "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+    "source": "Hacker News",
+    "published": "Sun, 29 Nov 2026 23:36:54 +0000",
+    "excerpt": "Article URL: https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/ Comments URL: https://news.ycombinator.com/item?id=50693623 Points: 56 # Comments: 14",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:48.220778+00:00"
+  },
+  {
+    "title": "Self-hosted software development factory",
+    "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+    "source": "Hacker News",
+    "published": "Sun, 29 Nov 2026 23:36:19 +0000",
+    "excerpt": "Article URL: https://kudmitry.com/articles/self-hosted-software-development-factory/ Comments URL: https://news.ycombinator.com/item?id=50693617 Points: 50 # Comments: 29",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:48.220793+00:00"
+  },
+  {
+    "title": "Increased Capacity Amplifies Direction",
+    "url": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
+    "source": "Hacker News",
+    "published": "Sun, 29 Nov 2026 23:32:07 +0000",
+    "excerpt": "Article URL: https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html Comments URL: https://news.ycombinator.com/item?id=50693574 Points: 20 # Comments: 12",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:48.220807+00:00"
+  },
+  {
+    "title": "Post-Quantum Encryption Adoption",
+    "url": "https://radar.cloudflare.com/post-quantum",
+    "source": "Hacker News",
+    "published": "Sun, 29 Nov 2026 23:31:48 +0000",
+    "excerpt": "Article URL: https://radar.cloudflare.com/post-quantum Comments URL: https://news.ycombinator.com/item?id=50693569 Points: 105 # Comments: 39",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:48.220821+00:00"
+  },
+  {
+    "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+    "url": "https://github.com/oxydizer/rediwm",
+    "source": "Hacker News",
+    "published": "Sun, 29 Nov 2026 23:12:16 +0000",
+    "excerpt": "the breakdown: - 300k lines of Zig — core desktop and applications. - 21k lines of C — supporting implementation. - 61k lines of Python — test infrastructure. rediwm.redios.org if you want a visual tour. Thanks! Comments URL: https://news.ycombinator.com/item?id=50693390 Points: 58 # Comments: 22",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:48.220850+00:00"
+  },
+  {
+    "title": "Banned from Google?",
+    "url": "https://bannedfromgoogle.com/",
+    "source": "Hacker News",
+    "published": "Sun, 29 Nov 2026 23:02:27 +0000",
+    "excerpt": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 303 # Comments: 136",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:48.220865+00:00"
+  },
+  {
+    "title": "The End of Robot Learning and the Last Research Agenda",
+    "url": "https://vedder.io/misc/end_of_robot_learning.html",
+    "source": "Hacker News",
+    "published": "Sun, 29 Nov 2026 21:48:10 +0000",
+    "excerpt": "Article URL: https://vedder.io/misc/end_of_robot_learning.html Comments URL: https://news.ycombinator.com/item?id=50692592 Points: 47 # Comments: 27",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:48.220881+00:00"
+  },
+  {
+    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+    "source": "Hacker News",
+    "published": "Sun, 29 Nov 2026 19:54:02 +0000",
+    "excerpt": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 259 # Comments: 194",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:48.220896+00:00"
+  },
+  {
+    "title": "Why I can't sell you a €1 email inbox",
+    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "source": "Hacker News",
+    "published": "Sun, 29 Nov 2026 18:35:02 +0000",
+    "excerpt": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 694 # Comments: 325",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:48.220912+00:00"
+  },
+  {
+    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+    "source": "Hacker News",
+    "published": "Sun, 29 Nov 2026 18:28:11 +0000",
+    "excerpt": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 240 # Comments: 101",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-11-30T03:01:48.220927+00:00"
+  },
+  {
     "title": "PocketBase가 GitHub를 떠남",
     "url": "https://news.hada.io/topic?id=38039&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews",
@@ -2698,305 +2998,5 @@
     "summary": "",
     "keywords": [],
     "collected_at": "2026-11-21T02:55:11.580116+00:00"
-  },
-  {
-    "title": "Show GN: 법원 경매 예상 낙찰가 - 다음 매각기일 물건을 말로 찾고 지도로 보는 무료 사이트",
-    "url": "https://news.hada.io/topic?id=37502&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-20T10:22:32+09:00",
-    "excerpt": "법원경매정보에 공고된 다음 매각기일 물건(지금 8천여 건)을 매일 모아, 지난 낙찰 결과로 학습한 모델이 물건마다 예상 낙찰가와 범위를 붙여 보여 주는 사이트입니다. 베타 기간이라 무료이고, 가입 없이 바로 써 볼 수 있습니다. 지금 되는 것 말로 찾기: \"서울 아파트 3억 이하\", \"유찰 2회 이상 5억 이하 토지\"처럼 쓰면 조건으로 읽어 찾습니다. 물건마다 예상 낙찰가와 범위, 이번 회차 낙찰 확률, 최저가·감정가 태그로 고르기: 안심 내 집, 특이사항 없는데 유찰, 반값 이하, 1억 이하 소액, 첫 매각, 관심 많음, 특수물건 (여 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:18.879372+00:00"
-  },
-  {
-    "title": "Show GN: OneHandy - 회원가입 없이 브라우저에서 쓰는 무료 웹 도구 123종 (계산기·변환기·텍스트·이미지)",
-    "url": "https://news.hada.io/topic?id=37499&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-20T09:59:44+09:00",
-    "excerpt": "직접 만들고 있는 무료 웹 도구 모음입니다. 설치도 회원가입도 없이 바로 열어서 쓸 수 있습니다. 도구 123종: 텍스트 변환, 개발자 유틸리티, 디자인·색상, 생산성, 이미지, SEO 도구, 그리고 한국 생활 계산기(급여·4대보험·대출·학점 등) 계산·변환은 브라우저 안에서 처리하고, 입력값을 서버로 보내지 않습니다 Astro 5 정적 사이트(전 페이지 정적 HTML)로 만들었고 한국어·영어 등 9개 언어를 지원합니다 숫자 기준(세율·요율 등)은 공식 출처를 보고 갱신하고, 바뀔 시점이 있는 항목은 페이지에 적어 둡니다 솔직히 밝혀 두면, …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:18.879415+00:00"
-  },
-  {
-    "title": "98% 슬롯머신: 유료 광고는 어떻게 착취적 세금이 되었나",
-    "url": "https://news.hada.io/topic?id=37498&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-20T09:37:13+09:00",
-    "excerpt": "유료 광고는 손익분기점에 조금 못 미치는 수익 으로 창업자가 광고비를 계속 투입하게 만드는 슬롯머신과 같다는 비판을 받음 광고 대시보드는 순손실보다 노출, 클릭률, 클릭당 비용의 개선 을 부각하고, 광고주는 손실 원인을 경매 구조가 아닌 랜딩 페이지나 광고 문구에서 찾게 됨 광고 경매의 경쟁 심화 로 입찰가가 광고주의 매출총이익 기준 손익분기점까지 오르면서, 초기 초과이익이 플랫폼으로 이전됨 광고에 의존한 사업은 자금이 소진되면 트래픽도 즉시 끊기며, 자체 고객 관계나 자연 유입의 동력 을 남기지 못할 수 있음 대안 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:18.879443+00:00"
-  },
-  {
-    "title": "Show HN: Cornhole News - Hacker News에서 영감을 받은 미국 중서부 뉴스 사이트",
-    "url": "https://news.hada.io/topic?id=37497&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-20T09:34:13+09:00",
-    "excerpt": "Cornhole News 는 미국 중서부 전역의 뉴스를 모아 보여주는 Hacker News 스타일의 사이트임 뉴스 목록은 외부 기사 링크 로 구성되며, 각 항목에 투표 화살표와 점수, 댓글 수가 표시됨 지역 정치와 환경, 교육, 농업, 생활 소식 을 함께 다루며, 지역 매체와 전국 매체의 기사를 연결함 기술 관련 지역 현안으로는 데이터센터 전력 비용 과 데이터센터 건립 일시 중단 검토에 관한 기사가 올라와 있음 정치 기사 표시 옵션 이 있으며, 이메일 구독과 RSS로도 중서부 뉴스를 받아볼 수 있음 중서부 뉴스를 모으는 방식 Cornhole News 는 Hacke …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:18.879474+00:00"
-  },
-  {
-    "title": "Kiri - 무료 ngrok 대안을 내장한 경량 Docker Desktop 대체재",
-    "url": "https://news.hada.io/topic?id=37496&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-20T09:30:02+09:00",
-    "excerpt": "기존 Docker 이미지와 명령을 그대로 사용 하는 컨테이너 런타임으로, 맥/윈도우/리눅스에서 실행 docker CLI, Compose, buildx와 Docker Engine API를 지원 해 기존 개발 도구와 연결 가능 컨테이너별 실시간 로그, 터미널, 파일과 자원 사용량 을 앱에서 확인하고, Compose 프로젝트를 묶어서 관리 무료 터널링 기능 Kiri Share 로 로컬 앱을 공개 HTTPS 주소로 공유 kiri share 3000 또는 컨테이너의 Share 버튼으로 실행해, 별도 배포 없이 데모 공유/웹훅 테스트/휴대폰 접속 등에 활용 web.kiri.local 같은 이름으로 컨테이너에 접속 하 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:18.879503+00:00"
-  },
-  {
-    "title": "이해 가능성을 위한 설계",
-    "url": "https://news.hada.io/topic?id=37494&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-20T09:04:58+09:00",
-    "excerpt": "LLM이 코드를 더 많이 작성할수록 개발자의 핵심 책임은 코드 품질 판단 과 검토에 있음. 생성된 코드를 이해하지 못하면 LLM은 복잡성을 빠르게 늘리는 도구에 그칠 수 있음 계약에 의한 설계 , 데이터 불변식, 부수 효과와 전역 상태 의존성의 격리를 통해 코드베이스 전체가 아니라 필요한 부분만 읽고 동작을 이해하도록 설계할 수 있음 세 실천법의 공통 원리는 국소적 추론(local reasoning) 임. 현재 코드와 직접 연결된 인터페이스 정도만 살펴보도록 추론 범위를 제한함 이해에 필요한 맥락을 줄이면 개발자의 인지 부담뿐 아니라 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:18.879528+00:00"
-  },
-  {
-    "title": "x86 CPU: 4004에서 486까지",
-    "url": "https://news.hada.io/topic?id=37493&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-20T08:35:37+09:00",
-    "excerpt": "x86의 독특한 레지스터와 주소 지정 방식은 일관된 설계의 결과라기보다, 세대마다 기존 소프트웨어 호환성 과 현실적 제약에 대응하며 누적된 결과임 리틀 엔디언과 패리티 플래그 는 Intel이 아닌 Datapoint 2200 터미널 설계에서 출발해 8008과 후속 프로세서로 이어짐 임시 제품으로 시작한 8086 은 8080 어셈블리의 소스 변환을 쉽게 하도록 레지스터를 구성하고, 16비트 레지스터로 1MB에 접근하기 위해 세그먼테이션을 도입함 286의 보호 모드는 DOS 호환성과 리얼 모드 복귀 문제에 막혔지만, 386 은 32비트 레지스터, 페이징, 가상 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:18.879557+00:00"
-  },
-  {
-    "title": "브라우저에서 실행하는 Unreal Tournament 2004",
-    "url": "https://news.hada.io/topic?id=37492&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-20T07:38:25+09:00",
-    "excerpt": "Unreal Tournament 2004 웹 포트 는 개인이 취미로 유지보수하는 프로젝트임 Epic Games 와 제휴 관계가 없으며, 공식 보증을 받은 프로젝트도 아님 브라우저 버전은 데스크톱 사용자 를 대상으로 함 Android 에서는 릴리스 페이지의 APK를 내려받아 사용할 수 있으며, iOS 빌드 는 아직 없음 전용 서버 를 실행할 때는 페이지를 전면에 유지해야 하며, 백그라운드 탭이나 최소화한 창에서는 브라우저가 서버를 일시 정지함 프로젝트와 지원 환경 Unreal Tournament 2004 를 웹으로 포팅한 취미 프로젝트이며, Epic Games와 제휴하거나 공식 보증 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:18.879585+00:00"
-  },
-  {
-    "title": "Pete Warden이 말하는 로컬 AI, 개방형 모델, 음성 인터페이스와 하드웨어의 미래",
-    "url": "https://news.hada.io/topic?id=37491&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-20T07:35:25+09:00",
-    "excerpt": "Pete Warden은 로컬 AI의 주요 장벽이 모델 품질보다 사용성 에 가까워졌다고 봄. 개방형 가중치 모델은 많은 작업에 충분한 수준에 도달했지만, 구독형 클라우드 서비스보다 상업적 유인과 홍보가 부족함 양자화와 메모리 확장 으로 로컬 실행의 하드웨어 문턱이 낮아지고 있음. 노트북뿐 아니라 기업 온프레미스나 직접 통제하는 클라우드에서도 모델을 운영해 비용, 개인정보, 모델 변경 시점을 통제할 수 있음 자연스러운 음성 인터페이스 에는 정확도뿐 아니라 낮은 지연과 실패를 전제로 한 상호작용 설계가 필요함. 사용자가 즉각 반응한다고 느끼려면 약 200밀리초 이하의 응답이 중요함 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:18.879611+00:00"
-  },
-  {
-    "title": "브라우저에서 A4 한 장으로 접는 8페이지 소책자 만들기",
-    "url": "https://news.hada.io/topic?id=37490&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-20T06:42:39+09:00",
-    "excerpt": "fanzines.app 은 사진과 텍스트를 각 페이지에 정방향으로 배치하면, 인쇄 후 접을 수 있도록 페이지 순서와 방향을 조정한 300 DPI PDF 를 생성함 편집기를 실제 소책자의 펼침면 에 맞게 개편해, 마주 보는 페이지를 읽는 순서대로 확인하고 함께 편집할 수 있음 사진을 일괄 드래그 앤 드롭 하면 읽는 순서대로 배치될 페이지를 미리 표시하며, 자주 쓰는 Fill, Fit, Center 조작을 전면에 배치함 PDF 다운로드 전 Review 단계 에서 펼친 A4 전체를 확인할 수 있고, 가정용 프린터의 가장자리 잘림에 대비한 5 mm 안전 여백 을 선택할 수 있 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:18.879638+00:00"
-  },
-  {
-    "title": "RAM을 사지 말고 압축하자",
-    "url": "https://news.hada.io/topic?id=37489&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-20T06:39:38+09:00",
-    "excerpt": "zram 은 메모리를 압축해 기존 RAM에 더 많은 데이터를 담는 방법으로, 메모리가 비싸거나 증설할 수 없는 환경에서 활용할 수 있음 메모리 압축 은 Windows, Mac과 많은 Android 스마트폰에서 이미 사용하지만, Linux에서는 배포판에 따라 기본 활성화 여부가 다름 압축에는 CPU 사용량과 지연 시간 증가 가 따르지만, 체감하기 어려운 수준일 수 있으며 압축률이 1:4에 이르는 경우도 드물지 않음 32GB 메모리 시스템에서 Firefox 탭을 대량으로 연 실험에서는 zram이 5.7GB 데이터를 1.7GB RAM 에 저장해 약 1:3.35의 압축률을 기록함 활용 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:18.879663+00:00"
-  },
-  {
-    "title": "바이러스 주사로 환자 3명의 췌장암 진행 멈춰",
-    "url": "https://news.hada.io/topic?id=37488&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-20T06:36:38+09:00",
-    "excerpt": "미국 초기 임상시험에서 췌장암 환자 3명 에게 바이러스를 종양에 직접 주입한 뒤 종양이 더 커지지 않았으며, 모두 생존하고 임상적으로 안정된 상태를 유지함 치료에는 암세포에서만 증식하도록 유전자를 조작한 아데노바이러스 를 사용하며, 감염된 암세포를 터뜨리고 주변 암세포로 퍼지는 방식으로 작동함 초기 안전성 평가를 위해 목표 용량의 10분의 1 만 투여했으며, 종양 성장은 멈췄지만 크기가 줄어들지는 않음 지금까지 대조군이 없는 3명 규모의 결과 여서 다른 치료나 무치료보다 효과적인지는 알 수 없으며, 더 큰 임상시험에 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:18.879687+00:00"
-  },
-  {
-    "title": "Claude, 블랙홀 물리학의 미해결 문제 두 가지 해결",
-    "url": "https://news.hada.io/topic?id=37487&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-20T05:33:40+09:00",
-    "excerpt": "Claude Fable 5.2 가 양자중력 연구의 두 문제를 해결함. 20여 년간 미완성이던 블랙홀 형성 관련 상전이 계산을 완수하고, 후보 양자중력 이론을 검증하는 기법의 가장 단순한 형태가 도달할 수 있는 정확한 한계를 증명함 Hawking-Page 상전이 에 대응하는 급격한 전이가, 시공간의 형태가 뚜렷하지 않은 약한 결합 영역에서도 유지됨을 확인함. 중력으로 계산한 결과와 중력이 없는 양자이론의 거동이 정성적으로 일치함 모듈러 부트스트랩 에서 블랙홀의 회전을 무시하는 방식으로 가장 가벼운 블랙홀 질량의 상한을 약 c/9.1266 으로 구하고, 이 방식으로는 더 낮출 수 없음을 증명함 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:18.879712+00:00"
-  },
-  {
-    "title": "Nintendo, GitHub에서 Picofly 펌웨어 삭제 조치 [영상]",
-    "url": "https://news.hada.io/topic?id=37485&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-20T04:50:32+09:00",
-    "excerpt": "Nintendo가 Switch 모드칩용 Picofly 펌웨어 에 DMCA 삭제 통지를 보냄. Nintendo 코드 포함이 아니라, 부팅 과정의 보호조치를 우회해 불법 복제 게임을 실행할 수 있다는 점을 근거로 삼음 Picofly는 메인보드에 납땜한 Raspberry Pi RP2040 칩으로 부팅 검사를 우회해, Android와 Linux 또는 Atmosphere 같은 커스텀 소프트웨어를 실행하게 함 개조한 Switch에서는 저장 데이터 백업 , 게임 수정, 프레임률 제한 변경, PC 게임 스트리밍 등 불법 복제와 무관한 용도로도 커스텀 소프트웨어를 사용할 수 있음 Lewis Rossmann은 실제 저작 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:18.879737+00:00"
-  },
-  {
-    "title": "너희 AI 안전장치 따위 엿 먹어라",
-    "url": "https://news.hada.io/topic?id=37484&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-20T04:47:32+09:00",
-    "excerpt": "자신이 관리하는 제품의 보안을 점검하던 시니어 제품 엔지니어가 Claude Code의 안전장치 에 가로막혀, 한 줄로 고칠 수 있는 취약점 수정 작업을 중단당함 보안 작업 예외 승인 에는 영업일 기준 수일의 대기, 데이터 보존 예외 포기, 신분증이나 여권 제출이 필요하며, 신청해도 승인받지 못할 수 있음 자신의 기술 스택에 해당하는 공개 공격 개념증명 코드 로 자체 서비스를 공격할 수 있는지 확인하는 작업도 차단됐으며, 이전 모델을 사용하라는 안내도 해결책이 되지 못함 공격자는 안전장치 없는 모델을 사용할 수 있는데 방어자는 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:18.879760+00:00"
-  },
-  {
-    "title": "OpenSSL: Buffer overflow in EVP_EncodeBlock() (CVE-2026-121481, CVSS 9.8)",
-    "url": "https://github.com/openssl/openssl/pull/33652",
-    "source": "Hacker News",
-    "published": "Fri, 20 Nov 2026 02:01:09 +0000",
-    "excerpt": "Article URL: https://github.com/openssl/openssl/pull/33652 Comments URL: https://news.ycombinator.com/item?id=50569226 Points: 9 # Comments: 0",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:24.467385+00:00"
-  },
-  {
-    "title": "Vint Cerf on why TCP/IP was never patented",
-    "url": "https://seremot.com/p/vint-cerf-on-why-tcpip-was-never",
-    "source": "Hacker News",
-    "published": "Fri, 20 Nov 2026 01:06:12 +0000",
-    "excerpt": "Article URL: https://seremot.com/p/vint-cerf-on-why-tcpip-was-never Comments URL: https://news.ycombinator.com/item?id=50568861 Points: 11 # Comments: 3",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:24.467412+00:00"
-  },
-  {
-    "title": "Postgres 19 is out, and it's available on Neon and Databricks Lakebase",
-    "url": "https://www.databricks.com/blog/postgresql-19-available-lakebase",
-    "source": "Hacker News",
-    "published": "Fri, 20 Nov 2026 00:37:31 +0000",
-    "excerpt": "Article URL: https://www.databricks.com/blog/postgresql-19-available-lakebase Comments URL: https://news.ycombinator.com/item?id=50568643 Points: 5 # Comments: 3",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:24.467429+00:00"
-  },
-  {
-    "title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
-    "url": "https://git-aarvin.github.io/mei/",
-    "source": "Hacker News",
-    "published": "Thu, 19 Nov 2026 23:35:35 +0000",
-    "excerpt": "Article URL: https://git-aarvin.github.io/mei/ Comments URL: https://news.ycombinator.com/item?id=50568130 Points: 144 # Comments: 86",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:24.467441+00:00"
-  },
-  {
-    "title": "Visa, Mastercard and JPMorgan Customer Data Leaked by Hackers",
-    "url": "https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87",
-    "source": "Hacker News",
-    "published": "Thu, 19 Nov 2026 23:32:11 +0000",
-    "excerpt": "Article URL: https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87 Comments URL: https://news.ycombinator.com/item?id=50568082 Points: 105 # Comments: 33",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:24.467453+00:00"
-  },
-  {
-    "title": "RegExr: Temporarily Offline",
-    "url": "https://regexr.com/",
-    "source": "Hacker News",
-    "published": "Thu, 19 Nov 2026 22:27:07 +0000",
-    "excerpt": "Article URL: https://regexr.com/ Comments URL: https://news.ycombinator.com/item?id=50567374 Points: 56 # Comments: 27",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:24.467464+00:00"
-  },
-  {
-    "title": "Synology Security Advisory",
-    "url": "https://www.synology.com/en-uk/security/advisory/Synology_SA_26_21",
-    "source": "Hacker News",
-    "published": "Thu, 19 Nov 2026 22:13:40 +0000",
-    "excerpt": "Article URL: https://www.synology.com/en-uk/security/advisory/Synology_SA_26_21 Comments URL: https://news.ycombinator.com/item?id=50567209 Points: 107 # Comments: 75",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:24.467474+00:00"
-  },
-  {
-    "title": "Rebuilding my local voice assistant pipeline",
-    "url": "https://blog.platypush.tech/article/Rewriting-my-voice-assistant-pipeline",
-    "source": "Hacker News",
-    "published": "Thu, 19 Nov 2026 20:57:14 +0000",
-    "excerpt": "Article URL: https://blog.platypush.tech/article/Rewriting-my-voice-assistant-pipeline Comments URL: https://news.ycombinator.com/item?id=50566261 Points: 61 # Comments: 12",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:24.467485+00:00"
-  },
-  {
-    "title": "Should governments slow frontier AI? Jacob Coxon and Robin Hanson debate [video]",
-    "url": "https://www.youtube.com/watch?v=lwfewYL7X0o",
-    "source": "Hacker News",
-    "published": "Thu, 19 Nov 2026 18:47:16 +0000",
-    "excerpt": "Article URL: https://www.youtube.com/watch?v=lwfewYL7X0o Comments URL: https://news.ycombinator.com/item?id=50564366 Points: 81 # Comments: 147",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:24.467505+00:00"
-  },
-  {
-    "title": "The 98% Slot Machine: How Paid Advertising Became an Extraction Tax",
-    "url": "https://globalcommercegraph.com/writing/the-ninety-eight-percent-slot-machine",
-    "source": "Hacker News",
-    "published": "Thu, 19 Nov 2026 18:35:17 +0000",
-    "excerpt": "Article URL: https://globalcommercegraph.com/writing/the-ninety-eight-percent-slot-machine Comments URL: https://news.ycombinator.com/item?id=50564159 Points: 211 # Comments: 112",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:24.467522+00:00"
-  },
-  {
-    "title": "Claude solves two open problems in the physics of black holes",
-    "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-    "source": "Hacker News",
-    "published": "Thu, 19 Nov 2026 17:30:44 +0000",
-    "excerpt": "Article URL: https://www.anthropic.com/research/claude-black-hole-physics Comments URL: https://news.ycombinator.com/item?id=50563148 Points: 401 # Comments: 184",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:24.467539+00:00"
-  },
-  {
-    "title": "Pancreatic cancer halted by virus injection in three patients",
-    "url": "https://www.newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients/",
-    "source": "Hacker News",
-    "published": "Thu, 19 Nov 2026 17:25:33 +0000",
-    "excerpt": "https://archive.ph/2Et0x Comments URL: https://news.ycombinator.com/item?id=50563066 Points: 610 # Comments: 93",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:24.467555+00:00"
-  },
-  {
-    "title": "Anthropic’s Nasdaq debut",
-    "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
-    "source": "Hacker News",
-    "published": "Thu, 19 Nov 2026 17:02:40 +0000",
-    "excerpt": "Article URL: https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/ Comments URL: https://news.ycombinator.com/item?id=50562754 Points: 934 # Comments: 1845",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:24.467573+00:00"
-  },
-  {
-    "title": "Launch HN: Onlook (YC W25) – An open-source developer tool for designers",
-    "url": "https://github.com/onlook-dev/onlook/",
-    "source": "Hacker News",
-    "published": "Thu, 19 Nov 2026 16:34:04 +0000",
-    "excerpt": "Hey HN, I'm Daniel, founder of Onlook ( https://github.com/onlook-dev/onlook and onlook.com). Onlook is a desktop app that puts a canvas on top of your real codebase, letting you design directly in code with the agent you already use. Over 25,000 designers and developers have supported the project, 100+ have contributed, and it's been the #1 trending repo in the world twice. We just rebuilt the entire product as an agentic design tool, and open-sourced it to the community. Here’s a demo video: (",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:24.467848+00:00"
-  },
-  {
-    "title": "UK government forced to admit it issued Apple a secret encryption order",
-    "url": "https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/",
-    "source": "Hacker News",
-    "published": "Thu, 19 Nov 2026 16:21:03 +0000",
-    "excerpt": "Article URL: https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/ Comments URL: https://news.ycombinator.com/item?id=50562113 Points: 524 # Comments: 237",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-20T02:45:24.467863+00:00"
   }
 ]
