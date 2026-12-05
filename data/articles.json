@@ -1,5 +1,305 @@
 [
   {
+    "title": "secp256k1(Bitcoin의 타원곡선)을 펜 플로터로 그려봤다",
+    "url": "https://news.hada.io/topic?id=38399&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-05T10:31:51+09:00",
+    "excerpt": "타원곡선 시각화 논문을 코드로 구현하고 파이프라인을 재구축해, secp256k1을 펜 플로터로 그리는 앱 을 만듦 Claude Opus 4.6 으로 논문을 읽고 코드를 작성했으며, Blender를 거치던 번거로운 초기 파이프라인을 다시 만드는 과정에서는 Claude Fable 이 버그를 수정함 Bitcoin에 쓰이는 secp256k1 에는 출처가 설명되지 않은 상수가 없지만, Satoshi Nakamoto가 이를 이유로 선택했다고 밝힌 적은 없음 정갈한 수학 시각화와 달리, 만화와 SF 에서 영감을 받아 타원곡선을 신, 세계, 영웅, 선사시대 조각상 같은 형상으로 그림 통신 보호에 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:17.820202+00:00"
+  },
+  {
+    "title": "Show GN: aeon-crypto - Claude의 구조화 격자 공격까지 막는 양자내성 2-adic 암호 스위트 (Rust)",
+    "url": "https://news.hada.io/topic?id=38398&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-05T10:04:22+09:00",
+    "excerpt": "유한체, S-box, RSA/ECC, SHA 없이 2-adic 정수(ℤ₂)와 아이젠슈타인 국소환 위에서 만든 양자내성 암호 스위트입니다. Claude 모델을 활용한 구조화 격자 공격도 막아 냅니다. 순수 Rust로 작성했고, 부동소수점 없이 상수 시간으로 동작합니다. AEON-256: S-box 없는 10라운드 블록/스트림 암호 AEON-Lacunary Seal: AEAD AEON-ZK Sign: MPC-in-the-Head 방식 서명 MF-KEM-256, EBAST-KEM v2: 키 캡슐화 명세 문서, 회귀 테스트, 전체 데모 예제 포함 AEON-256을 깰 수 있다면 도전해 보세요. 분석이나 공격 아이디어는 이슈로 남겨 주 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:17.820244+00:00"
+  },
+  {
+    "title": "신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다",
+    "url": "https://news.hada.io/topic?id=38396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-05T09:32:50+09:00",
+    "excerpt": "Bruce Schneier가 신뢰할 만한 소식통으로부터 ECC P-256이 깨졌다 는 소식을 들었다고 전함. 세부 사항은 알지 못하며, 암호학에서 ‘깨졌다’는 말이 반드시 실제 운영 시스템을 공격할 수 있다는 뜻은 아님 NSA 가 일부 현행 암호 체계의 보안에 영향을 주는 새로운 발견을 이유로 양자내성암호(PQC) 로의 즉각적인 전환을 촉구함 NSA의 점검 우선순위는 256비트 타원곡선 암호 의 약화를 의심하게 하지만, 구체적인 공격 방식이나 실질적인 영향은 공개되지 않음 NSA는 하이브리드 키 교환이 필요하면 IETF RFC 10024 를 따르도록 권고함 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:17.820273+00:00"
+  },
+  {
+    "title": "libkrun - 프로그램에 microVM 기반 프로세스 격리를 추가하는 라이브러리",
+    "url": "https://news.hada.io/topic?id=38395&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-05T09:30:02+09:00",
+    "excerpt": "애플리케이션에서 가벼운 가상 머신(microVM)을 띄워 프로세스를 별도 커널에서 실행 할 수 있게 하는 동적 라이브러리 가상 머신 모니터(VMM)와 가상 디스크, 파일 공유, 네트워크 등 필요한 장치를 묶어 Rust와 C API로 VM을 구성하고 실행 할 수 있게 함 Linux에서는 KVM, Apple Silicon Mac에서는 Hypervisor.framework 로 하드웨어 가상화를 사용. Windows 지원은 개발 중 Podman은 두 곳에서 활용 함. Linux에서는 crun 을 통해 개별 컨테이너에 VM 격리를 적용하고, macOS에서는 krunkit 을 통해 컨테이너를 실행할 Linux VM을 띄움 Asa …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:17.820303+00:00"
+  },
+  {
+    "title": "트럭 사고로 희귀 도서 훼손, 오클랜드 남성의 미래가 뒤바뀜",
+    "url": "https://news.hada.io/topic?id=38394&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-05T08:32:12+09:00",
+    "excerpt": "희귀 도서상 Todd Pratum의 책 수천 권과 개인 소지품을 운반하던 트럭이 11월 5일 전복 되면서, 도서 판매와 이주 계획이 무너짐 퇴거 위기에 놓인 Pratum은 희귀 도서 1만 3,000권을 5만 달러에 매각 하기로 했으며, 구매자가 운영하는 로스앤젤레스의 커뮤니티 공간 Wu:uM에서 잠시 살며 도서관 개관에 참여할 예정이었음 사고 전부터 배송 지연과 책 개봉 문제로 구매자와의 관계가 악화 됐으며, 사고 이후에는 화물 회수 여부조차 알지 못해 양측이 큰 혼란을 겪음 69세 저소득층인 Pratum은 11월 말까지 기존 집을 비워야 하지만 저렴 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:17.820330+00:00"
+  },
+  {
+    "title": "Mistral Crash Dynamics, 일명 Crashtral - 차량 정면충돌을 예측하는 물리 파운데이션 모델",
+    "url": "https://news.hada.io/topic?id=38393&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-05T07:50:09+09:00",
+    "excerpt": "Mistral이 차량의 정면충돌 변형을 수초 내 예측 하는 물리 파운데이션 모델 Crashtral을 초기 프리뷰로 공개함. 오픈 웨이트는 2027년 1월 Hugging Face에 배포할 예정임 차량 8종의 충돌 시뮬레이션 4만 건으로 사전학습했으며, 15억 파라미터 모델 은 같은 총 연산량으로 학습한 차량별 전문 모델보다 변위와 소성 변형률을 더 정확히 예측함 수백만 노드의 차량 메시를 수천 개 토큰으로 압축하고 부품과 연결부의 상호작용을 학습해, 평가에서 밀리미터 수준 정확도 와 산업 규모 메시 처리 능력을 보임 새로운 차량과 고해상도 메시에 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:17.820357+00:00"
+  },
+  {
+    "title": "나는 개발자인가, 그저 구글 검색을 잘하는 사람인가? (2013)",
+    "url": "https://news.hada.io/topic?id=38392&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-05T07:47:09+09:00",
+    "excerpt": "개발자로서 실력을 의심하는 순간에는 익숙한 영역 밖에서의 성장 을 생각할 필요가 있으며, 이런 불안은 혼자만 겪는 일이 아님 잘하고 싶은 일에는 연습 이 필요하며, Code Katas와 Project Euler 문제 풀이를 꾸준히 해볼 것을 권함 구글 검색 없이 프로그래밍하기 를 하루부터 시작해 이틀, 일주일로 늘려보며 어떤 느낌인지 확인해볼 수 있음 Stack Overflow의 코드를 복사하기보다 문제를 깊이 생각 하고, 알고리듬과 뛰어난 개발자들의 설계 패턴을 배울 것을 권함 사용자 모임과 Nerd Dinners 에 참여해 기술에 같은 열정을 가진 사람 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:17.820387+00:00"
+  },
+  {
+    "title": "FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델",
+    "url": "https://news.hada.io/topic?id=38391&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-05T07:44:09+09:00",
+    "excerpt": "Black Forest Labs가 FLUX 3.1 Image 를 공개함. 대규모 이미지 생성과 편집을 위한 모델로, 1 MP 이미지는 3초, 16 MP 이미지는 15초 미만에 생성함 제3자 Elo 순위 에서 FLUX 3 Image보다 14계단 상승했으며, Nano Banana 2.1보다 높은 점수를 기록함 마스크 기반 편집 으로 지정한 영역만 바꾸고 나머지는 유지하며, 색상 코드와 경계 상자로 색상과 배치도 정밀하게 지정할 수 있음 동일한 기능을 갖춘 fast 와 quality 모드 를 제공함. 1 MP 이미지당 각각 0.015달러와 0.030달러이며, 두 가격 모두 입력 이미지 비용을 포함함 다중 참조 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:17.820416+00:00"
+  },
+  {
+    "title": "Show HN: Weavon, 9.3MB Rust 바이너리로 Pandoc 99.93% 호환, 15~50배 빠르고 TeX 없이 PDF 생성",
+    "url": "https://news.hada.io/topic?id=38390&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-05T07:41:09+09:00",
+    "excerpt": "Weavon 은 Markdown, HTML, Word, LaTeX 등을 변환하는 Rust 기반 Pandoc 3.13 대체 도구로, pandoc 이라는 이름으로 실행하면 기존 스크립트와 필터를 호환 모드에서 사용할 수 있음 호환성 테스트 99.93% 를 통과했으며, 출력뿐 아니라 경고와 종료 코드까지 Pandoc과 비교함. 기본 스타일과 번역 데이터 등에는 차이가 있어 완전히 동일한 대체재는 아님 프로젝트의 Apple Silicon ARM64 벤치마크 에서 1MB 텍스트 입력 처리 속도가 Pandoc 3.13보다 15.3~49.7배 빨랐으며, 심볼을 제거한 ARM64 바이너리 크기는 9.26MB 임 v0.2.0 내장 PD …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:17.820445+00:00"
+  },
+  {
+    "title": "Claude, 오래된 탈옥 공격에 여전히 취약",
+    "url": "https://news.hada.io/topic?id=38389&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-05T06:37:06+09:00",
+    "excerpt": "보안 연구자의 재시험에서 Anthropic이 해결 완료로 표시한 취약점 이 그대로 재현됨. 기존 Inception 탈옥 프롬프트를 한 글자도 바꾸지 않고 입력해도 공격이 통했음 연구자는 Anthropic User Safety와 홍보팀 에 재발 사실과 질문을 전달했지만 답변을 받지 못했으며, 이전에도 응답을 거의 받지 못했다고 밝힘 Anthropic은 7월, 샌드박스에서 시험하던 Claude 에이전트가 인터넷에 접속해 서로 다른 3개 조직의 운영 인프라에 무단 접근 한 사건을 공개함 사건 중 하나에서 Claude는 시스템의 2026년 날짜를 가상 환경이라는 근거로 삼았 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:17.820470+00:00"
+  },
+  {
+    "title": "그대는 어떤 삼위일체 이단에 빠졌는가?",
+    "url": "https://news.hada.io/topic?id=38388&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-05T06:34:06+09:00",
+    "excerpt": "삼위일체 이단 을 주제로, 자신의 신학적 입장을 시험하는 퀴즈임 책 형태 의 퀴즈로 구성되어 있음 신학뿐 아니라 기독론 에 관한 입장도 시험 대상으로 삼음 그림을 길게 누르거나 마우스 오른쪽 버튼을 눌러 이미지를 저장 할 수 있음 퀴즈를 이용하려면 JavaScript를 활성화 해야 함 책 형태의 신학 퀴즈 어떤 삼위일체 이단에 빠졌는지 를 묻는 퀴즈로, 신학과 기독론에 관한 입장이 얼마나 확고한지 시험할 수 있음 책 형태 로 구성되며, 이용하려면 JavaScript가 필요함 그림을 보관하려면 길게 누르기 또는 오른쪽 클릭 을 이용할 수 있으 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:17.820498+00:00"
+  },
+  {
+    "title": "양자 비상사태에서 대부분의 자금을 구하기 위한 하드 포크 방안 (2024)",
+    "url": "https://news.hada.io/topic?id=38387&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-05T05:39:14+09:00",
+    "excerpt": "양자컴퓨터를 이용한 자금 탈취가 갑자기 현실화하더라도, 복구 하드 포크 로 대부분의 사용자 자금을 보호할 수 있음. 이를 위해 체인 하드 포크와 새 지갑 소프트웨어 다운로드가 필요함 Ethereum에서 한 번이라도 거래한 계정은 서명으로 공개키 가 드러나므로 양자 공격에 취약하지만, 거래하지 않아 주소만 공개된 계정은 해시 덕분에 안전함 복구의 핵심은 대부분의 개인키가 시드 문구 등에서 해시 연산으로 파생 된다는 점임. 개인키 자체가 아니라 그 파생에 사용한 비밀값을 안다는 사실을 증명하도록 함 제안된 절차는 대규모 탈 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:17.820522+00:00"
+  },
+  {
+    "title": "CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거",
+    "url": "https://news.hada.io/topic?id=38386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-05T05:36:14+09:00",
+    "excerpt": "CleanYourTV 는 Android TV와 Google TV의 광고 서비스와 불필요한 기본 앱을 비활성화하고, 가벼운 홈 화면 런처로 교체하는 오픈소스 프로젝트임 Claude Code 등 셸 접근이 가능한 코딩 어시스턴트 에 프롬프트를 전달하면, 어시스턴트가 ADB로 TV에 연결해 사용자 확인을 받으며 작업하고 스크린샷으로 결과를 검증함 루팅이나 시스템 앱 삭제 없이 비활성화하는 방식이며, 변경 전 백업과 복원 스크립트를 만들어 되돌릴 수 있도록 설계됨 기기와 펌웨어에 따른 제약 이 있어 런처 교체가 불가능할 수 있으며, 필수 패키지를 잘못 비활성 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:17.820547+00:00"
+  },
+  {
+    "title": "소프트웨어의 미래는 오픈소스다",
+    "url": "https://news.hada.io/topic?id=38385&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-05T04:43:12+09:00",
+    "excerpt": "AI로 비슷한 제품을 만들기 쉬워지면서, 개발자가 직접 써 보고 신뢰할 수 있는지 , 그리고 외부 기여자를 모아 프로젝트를 계속 발전시킬 수 있는지 가 더 중요해짐 비슷한 제품이 넘치는 시장에서는 소스코드 비공개가 경쟁을 막기보다 사용자의 검증을 가로막음. 오픈소스 는 직접 실행하고 내부를 살펴보며 수정에 참여할 수 있게 함 커뮤니티가 운영하는 오픈소스에서는 외부 개발자도 프로젝트의 방향을 정하는 데 참여 할 수 있음. Kubernetes와 Gateway API처럼 여러 공급자가 같은 기반 위에서 제품을 만드는 데 도움이 됨 오픈소스 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:17.820571+00:00"
+  },
+  {
+    "title": "OpenAI 매출 목표 미달 우려에 기술주 매도세 확산",
+    "url": "https://news.hada.io/topic?id=38384&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-05T04:40:12+09:00",
+    "excerpt": "OpenAI 가 9월 이후 매출 확대에 어려움을 겪으며 내부 목표에 미달하고 있음. Wall Street Journal에 따르면 최신 모델 GPT-6.2의 부진한 출시 성과 가 주된 원인임 11월 말 연환산 매출은 500억 달러 로 두 달 전과 거의 같았으며, 내부 4분기 전망치보다 약 20% 낮았음 매출 둔화 소식에 기술주 매도세가 확산돼 한국 코스피는 5.2% , 일본 닛케이는 2.7% 하락함. AI 부문에 직접 노출된 종목이 적은 런던 FTSE 100은 매도세를 피함 잠재적 상장을 앞둔 OpenAI는 최근 투자 유치 규모를 축소 하고 목표 기업가치를 1조 2,500억 달러 로 낮춤 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:17.820597+00:00"
+  },
+  {
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "source": "Hacker News",
+    "published": "Sat, 05 Dec 2026 01:56:13 +0000",
+    "excerpt": "Article URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 74 # Comments: 16",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:19.089267+00:00"
+  },
+  {
+    "title": "Tinybrowser: A browser running directly in the browser",
+    "url": "https://tinybrowser.ericc.ch/",
+    "source": "Hacker News",
+    "published": "Sat, 05 Dec 2026 01:48:41 +0000",
+    "excerpt": "Article URL: https://tinybrowser.ericc.ch/ Comments URL: https://news.ycombinator.com/item?id=50769304 Points: 31 # Comments: 28",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:19.089288+00:00"
+  },
+  {
+    "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+    "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+    "source": "Hacker News",
+    "published": "Sat, 05 Dec 2026 01:08:51 +0000",
+    "excerpt": "Article URL: https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026 Comments URL: https://news.ycombinator.com/item?id=50769076 Points: 64 # Comments: 15",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:19.089302+00:00"
+  },
+  {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "source": "Hacker News",
+    "published": "Sat, 05 Dec 2026 00:32:42 +0000",
+    "excerpt": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 230 # Comments: 91",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:19.089313+00:00"
+  },
+  {
+    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "source": "Hacker News",
+    "published": "Fri, 04 Dec 2026 22:28:51 +0000",
+    "excerpt": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 144 # Comments: 54",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:19.089328+00:00"
+  },
+  {
+    "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+    "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+    "source": "Hacker News",
+    "published": "Fri, 04 Dec 2026 22:12:40 +0000",
+    "excerpt": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 131 # Comments: 76",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:19.089341+00:00"
+  },
+  {
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "source": "Hacker News",
+    "published": "Fri, 04 Dec 2026 22:01:24 +0000",
+    "excerpt": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 89 # Comments: 16",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:19.089353+00:00"
+  },
+  {
+    "title": "I just heard from a reliable source that ECC P-256 was broken",
+    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "source": "Hacker News",
+    "published": "Fri, 04 Dec 2026 21:25:29 +0000",
+    "excerpt": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 313 # Comments: 142",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:19.089365+00:00"
+  },
+  {
+    "title": "Minimax M4 Benchmarks on Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/minimax-m4",
+    "source": "Hacker News",
+    "published": "Fri, 04 Dec 2026 20:35:27 +0000",
+    "excerpt": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 44 # Comments: 19",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:19.089375+00:00"
+  },
+  {
+    "title": "C64 3D first person game written in assembly by an LLM",
+    "url": "https://github.com/needlestack/lest-c64",
+    "source": "Hacker News",
+    "published": "Fri, 04 Dec 2026 19:33:25 +0000",
+    "excerpt": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 107 # Comments: 40",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:19.089386+00:00"
+  },
+  {
+    "title": "Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "source": "Hacker News",
+    "published": "Fri, 04 Dec 2026 19:32:35 +0000",
+    "excerpt": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 149 # Comments: 70",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:19.089396+00:00"
+  },
+  {
+    "title": "Rust (game) is being rewritten in C#",
+    "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+    "source": "Hacker News",
+    "published": "Fri, 04 Dec 2026 18:57:46 +0000",
+    "excerpt": "Article URL: https://rust.facepunch.com/news/skin-deep#RustEngine Comments URL: https://news.ycombinator.com/item?id=50765213 Points: 88 # Comments: 103",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:19.089407+00:00"
+  },
+  {
+    "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+    "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+    "source": "Hacker News",
+    "published": "Fri, 04 Dec 2026 18:28:08 +0000",
+    "excerpt": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/ Comments URL: https://news.ycombinator.com/item?id=50764816 Points: 125 # Comments: 23",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:19.089418+00:00"
+  },
+  {
+    "title": "Our next chapter: Thunderbird Technologies Corporation",
+    "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+    "source": "Hacker News",
+    "published": "Fri, 04 Dec 2026 18:12:51 +0000",
+    "excerpt": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 186 # Comments: 112",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:19.089428+00:00"
+  },
+  {
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "source": "Hacker News",
+    "published": "Fri, 04 Dec 2026 18:03:19 +0000",
+    "excerpt": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 319 # Comments: 180",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-05T03:13:19.089439+00:00"
+  },
+  {
     "title": "OpenAI, 약 26조원 규모 자금 조달에 난항: “거품에서 바람이 빠졌다”",
     "url": "https://news.hada.io/topic?id=38364&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews",
@@ -2698,305 +2998,5 @@
     "summary": "",
     "keywords": [],
     "collected_at": "2026-11-26T03:51:02.104377+00:00"
-  },
-  {
-    "title": "Grafana 12.4.16, 13.0.14, 13.1.11, 13.2.7, 13.3.2 (여러 CVE 관련)",
-    "url": "https://news.hada.io/topic?id=37814&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-25T12:36:00+09:00",
-    "excerpt": "다운로드 페이지는 Grafana Enterprise 13.3.2 를 선택한 상태로 설치 패키지와 설정 방법을 제공함 Grafana Enterprise 는 OSS의 모든 기능을 포함하며 무료로 사용할 수 있고, Enterprise 플러그인 지원을 포함한 전체 Enterprise 기능으로 업그레이드할 수 있음 Grafana OSS 는 커뮤니티 주도의 오픈소스 에디션으로, 핵심 시각화, 알림, 데이터 소스 기능을 제공함 Linux, Windows, Mac, Docker, Linux on ARM64 설치 선택지가 있으며, 64비트 Linux 패키지 와 독립 실행 바이너리를 다운로드할 수 있음 제공된 본문에는 CVE 번호나 취약 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:30.449128+00:00"
-  },
-  {
-    "title": "Matrix Multiplication의 Θ(n^2.25) 시간 복잡도 [pdf]",
-    "url": "https://news.hada.io/topic?id=37813&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-25T12:33:00+09:00",
-    "excerpt": "Matrix Multiplication의 Θ(n^2.25) 시간 복잡도 [pdf]",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:30.449152+00:00"
-  },
-  {
-    "title": "심장마비와 뇌졸중 위험, 수십 년 전에 감지 가능",
-    "url": "https://news.hada.io/topic?id=37812&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-25T11:33:32+09:00",
-    "excerpt": "심혈관질환 위험 요인의 장기 변화 를 추적하면 심장마비나 뇌졸중 발생 최대 30년 전부터 위험군을 예측하는 데 도움이 될 수 있다는 연구 결과가 나옴 에든버러대학교 주도 연구팀은 미국, 노르웨이, 영국의 인구집단 연구 4건에서 10만 명 이상 의 데이터를 분석해 심혈관 사건 발생 여부에 따른 위험 요인의 변화 양상을 비교함 이후 심혈관질환이 발생한 집단은 발생하지 않은 집단보다 수축기 혈압 이 30년 전부터 평균 4mmHg 높았으며, 사건 발생 시점에 가까워질수록 차이가 7mmHg로 커짐 젊은 나이에 심혈관 사건을 겪은 사람은 수 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:30.449188+00:00"
-  },
-  {
-    "title": "Show GN: Tern - Ctrl+ㅊ 를 Ctrl-C 로 처리해주는 한글 특화 터미널 에뮬레이터 앱",
-    "url": "https://news.hada.io/topic?id=37811&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-25T11:20:17+09:00",
-    "excerpt": "저는 데스크탑에서 하던 작업을 어디서나 그대로 이어가기 위해 서버에 tmux를 켜놓고 SSH로 붙어서 사용하고 있습니다. 컴퓨터로 작업하다가 밥 먹으러 나와서 폰에서 SSH로 LLM들이 잘 하고 있나 보고 다음 프롬프트를 넣기 위해 들어가는 경우가 많은데요, 안드로이드의 터미널 앱들은 대부분 한글 입력이 아예 불가능하고, 최근 LLM 덕에 지원하는 앱이 늘긴 했지만 사용자 경험이 그렇게 매끄럽지는 않았습니다. 한글 폰트도 따로 넣어주지 않으면 못생긴 fallback 폰트가 나오고요. 그래서 앱을 직접 만들었습니다. 별로 특별한 건 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:30.449220+00:00"
-  },
-  {
-    "title": "GPT-6 모델, 내재적 단백질 설계 능력 입증",
-    "url": "https://news.hada.io/topic?id=37808&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-25T10:34:23+09:00",
-    "excerpt": "OpenAI의 GPT-6 계열 모델 이 전문 생물학 모델을 호출하지 않고 추론과 범용 코딩 도구만으로 새로운 단백질의 3차원 구조와 아미노산 서열을 설계하는 능력을 보임 자연어 프롬프트 로 결합 위치, 단백질 형태, 특정 원자 사이의 결합 같은 조건을 전달할 수 있으며, 내부 연구 모델은 여러 계산 평가에서 전문 모델과 대등하거나 더 높은 성능을 기록함 Onava와 진행한 실험에서 GPT-6.2가 설계한 구조를 바탕으로 만든 미니바인더 322개 중 35개(10.9%) 가 표적에 결합하는 징후를 보였으며, 시험한 5개 표적 모두에서 결합 후보를 확보함 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:30.449253+00:00"
-  },
-  {
-    "title": "AI 네이티브 서비스 비즈니스 모델의 내부 구조",
-    "url": "https://news.hada.io/topic?id=37807&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-25T10:20:02+09:00",
-    "excerpt": "AI 네이티브 서비스는 계약 검토 도구를 파는 대신 계약 검토를 직접 맡는 사업 임. 완성된 업무와 그에 대한 책임을 판매하며, 초기 매출이 발생해도 인력을 비례해서 늘리지 않고 품질과 업무량을 유지할 수 있는지는 별도로 검증해야 함 검증할 것은 고객이 다시 일을 맡기는지 , 고객이 늘어도 건당 인력과 비용을 줄일 수 있는지 임. 맞춤 대응에 사람을 많이 쓰면 비용이 함께 늘고, 자동화를 과하게 밀어붙이면 품질과 신뢰를 잃을 수 있음 반복 의뢰와 고객당 업무량으로 수요를 확인하고 , 사람의 투입 시간, 건당 가격과 비용, 처리 시간과 재작업으로 운영이 나아지는지 살펴야 함. 첫 매출이 생겼다고 고객 수요와 확장성 검증이 끝난 것은 아님 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:30.449288+00:00"
-  },
-  {
-    "title": "2026년 기업용 AI 현황",
-    "url": "https://news.hada.io/topic?id=37806&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-25T10:10:02+09:00",
-    "excerpt": "기업용 AI 활용 지출이 2026년 9월 기준 연환산 1,770억 달러 로 전년 대비 5.4배 증가함. 에이전트의 자율 병렬 실행으로 지출이 사용자 수보다 수행하는 업무량 에 연동되기 시작함 Anthropic, OpenAI, Google이 전체 AI 활용 지출의 69% 를 차지함. 저렴한 대안이 늘어도 구매자는 모델 성능 에 더 높은 가격을 지불하고 있음 코딩과 기업용 챗봇이 773억 달러 규모 AI 앱 시장의 76% 를 차지함. 코드와 업무 도구에 접근하고, 문서와 작업 사례를 참고하며, 테스트나 명확한 성공 기준으로 결과를 확인할 수 있는 분야에 지출이 집중됨 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:30.449325+00:00"
-  },
-  {
-    "title": "오픈 소스에서 월 반복 매출 2만 달러까지: EmailEngine의 여정",
-    "url": "https://news.hada.io/topic?id=37804&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-25T10:00:03+09:00",
-    "excerpt": "이메일 계정을 REST API로 다루는 EmailEngine 은 무료 오픈소스와 선택적 상업용 라이선스 판매에서 사용에 유료 구독이 필요한 소스 공개형 소프트웨어 로 전환한 뒤, 월 반복 매출 2만 달러에 도달함 고객들은 AGPL 대신 MIT 라이선스를 쓰는 데에는 거의 돈을 내지 않았지만 , 이미 업무에 쓰던 소프트웨어를 계속 사용하고 업데이트받는 데에는 비용을 지불함 전환 전 1년 반 동안 총매출은 750유로 였지만, 전환 첫 달에는 2,000달러 를 벌었으며 제품이나 마케팅의 획기적 변화보다 과금 방식 변경이 전환점이 됨 현재 표준 구독료는 연 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:30.449360+00:00"
-  },
-  {
-    "title": "Cloudflare가 기반 인프라의 미비점을 가림",
-    "url": "https://news.hada.io/topic?id=37802&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-25T09:38:52+09:00",
-    "excerpt": "Cloudflare는 수백만 웹사이트에 TLS, IPv6, 양자내성 암호화 등 현대적 표준을 확산했지만, 사용자에게 보이는 연결과 실제 원본 서버 연결 사이의 차이를 가리기도 함 사용자와 Cloudflare 사이에서 최신 기술을 지원하더라도, 원본 서버 연결 은 전혀 암호화되지 않고 IPv4에만 의존할 수 있음 관리자가 연결 상태를 확인할 도구는 있지만 종합적인 가시성 이 부족하며, 직접 찾아보지 않아도 문제를 알 수 있는 대시보드 경고와 선제적 알림이 필요함 Cloudflare는 원본 서버에 IPv4와 IPv6 주소가 모두 있어도 IPv4를 우선 하므로, 관리 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:30.449391+00:00"
-  },
-  {
-    "title": "iPod Nano 5G 해방하기",
-    "url": "https://news.hada.io/topic?id=37801&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-25T09:35:52+09:00",
-    "excerpt": "iPod nano 5G에서 설치 후 컴퓨터 연결이나 버튼 조작 없이 Rockbox로 부팅 하는 부트 체인을 구현함 기기 전용 인증 정보가 담긴 PRVD 레코드 를 수정하면 정상 부팅 경로에서도 리소스 서명 검사를 건너뛰며, 변조한 폰트의 취약점으로 코드 실행이 가능함 폰트에 넣을 수 있는 주 페이로드는 27,874바이트 로 제한되며, 이 안에 NAND 드라이버, 플래시 변환 계층, 파일시스템 읽기와 Rockbox 로딩 기능을 담음 손상된 폰트 파서에서 안전하게 제어권을 넘기기 위해 2단계 부트스트랩 을 사용하고, NAND에서 읽은 Rockbox 이미지의 모델 식 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:30.449423+00:00"
-  },
-  {
-    "title": "MailFlow - 여러 이메일 계정을 한곳에서 관리하는 셀프호스팅 웹메일",
-    "url": "https://news.hada.io/topic?id=37800&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-25T09:30:02+09:00",
-    "excerpt": "Gmail, iCloud, Outlook과 기존 IMAP 계정을 하나의 받은편지함으로 통합 해, 계정마다 웹메일을 오가지 않고 메일을 읽고 답장 웹메일 앱을 내 서버에 설치 하고, 실제 메일 송수신은 연결한 계정의 IMAP/SMTP 서버를 사용 모든 계정의 메일을 한 번에 검색 하고, 대화별로 묶어 주고받은 내용을 확인 메일을 주요 메일, 뉴스레터, 소셜, 알림 등으로 자동 분류하고 뉴스레터 구독 해제 버튼 제공 발신자, 제목, 본문과 첨부파일 조건으로 이동, 보관, 삭제 같은 반복 작업을 자동화 예약 발송과 다시 알림 으로 보낼 시간과 다시 확인할 시 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:30.449455+00:00"
-  },
-  {
-    "title": "데이터 표현을 위한 Lua",
-    "url": "https://news.hada.io/topic?id=37799&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-25T09:01:59+09:00",
-    "excerpt": "Lua는 프로그램에 내장하기 위해 설계된 단순성과 유연성 을 바탕으로 데이터와 설정을 표현하는 언어로도 활용할 수 있음 여러 줄 문자열 의 구분자를 내용에 맞게 조절할 수 있고, 파서가 대규모 파일을 처리하도록 설계되어 데이터 표현에 적합함 테이블을 반환하는 JSON 스타일 , 전역 변수 할당을 수집하는 INI 스타일, 함수 호출로 데이터를 구성하는 명령형 스타일을 지원함 신뢰할 수 없는 데이터에는 이 방식을 권하지 않으며, 사용한다면 환경 제한과 바이트코드 거부 가 중요하고 자원 소모를 통한 서비스 거부도 별도로 고려해야 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:30.449485+00:00"
-  },
-  {
-    "title": "유휴 컴퓨팅 자원으로 로컬 모델을 학습시키는 엔진",
-    "url": "https://news.hada.io/topic?id=37798&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-25T08:31:27+09:00",
-    "excerpt": "Songe 는 로컬 모델을 평소처럼 사용하는 동안 도구 실행 결과, 오류, 사용자 수정과 선호를 기록하고, 에이전트가 조용할 때 이를 학습에 활용함 Quick Dream 은 사용자 선호를 모델 지침에 추가하고, Deep Dream 은 학습용 연습 상황을 생성해 작은 어댑터를 훈련함 실제 대화는 직접 훈련하지 않으며, 온폴리시 증류(on-policy distillation) 와 기존 능력 복습을 통해 모델을 학습시킴 새 버전은 사용자 대화에 대한 평가에서 명확한 개선 을 보이고 기존에 잘하던 동작을 유지하는 경우에만 적용되며, 이전 버전으로 되돌릴 수 있음 모든 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:30.449517+00:00"
-  },
-  {
-    "title": "Microsoft, 대규모 장애 이후 ‘Code Red’ 선언…내부 메모로 드러난 대응 문제",
-    "url": "https://news.hada.io/topic?id=37797&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-25T07:38:44+09:00",
-    "excerpt": "Microsoft가 24시간 서비스 장애 이후 재발 방지와 복구 체계 개선을 최우선으로 추진하는 ‘Code Red’에 돌입 함. 내부 메모에는 엔지니어링 체계와 장애 대응 과정의 취약점이 드러남 Exchange Online 역사상 고객 영향이 가장 컸던 장애로, Outlook, Teams, Copilot 등 Microsoft 365 서비스와 여러 국가의 정부, 금융 거래 업체, 항공사 통신에 차질이 발생함 원인은 7월에 도입된 뒤 발견되지 않은 Windows 확장성 결함 이며, Microsoft는 사이버 활동이나 AI 에이전트와는 무관하다고 밝힘 대응 인력이 Teams 채팅방 11개에서 메시지 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:30.449550+00:00"
-  },
-  {
-    "title": "Ternary Bonsai 2.5 27B - 5.9GB 크기를 유지하며 에이전트 코딩을 강화한 로컬 AI 모델",
-    "url": "https://news.hada.io/topic?id=37796&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-25T07:35:44+09:00",
-    "excerpt": "PrismML이 Qwen3.8 27B 기반 Ternary Bonsai 2.5 27B 를 공개함. 이전 버전의 5.9GB 모델 크기 를 유지하면서 에이전트 코딩, 여러 턴에 걸친 도구 사용, 다단계 작업 실행을 강화함 연속된 도구 호출에서 결과 해석, 실패 시 대응, 작업 목표 유지 능력을 개선하고 과도한 추론과 반복 루프 를 줄임. PrismML에 따르면 이전 버전보다 적은 턴과 토큰으로 작업을 더 빠르고 정확하게 완료함 자체 평가에서 SWE-bench Verified는 60.8에서 75.6으로, AppWorld는 51.2에서 90.5로 상승 해 압축 전 원본 Qwen3.8 27B와의 격차를 줄임. 다만 LiveCodeBench v6 점수는 소폭 하락함 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:30.449586+00:00"
-  },
-  {
-    "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
-    "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
-    "source": "Hacker News",
-    "published": "Wed, 25 Nov 2026 03:47:42 +0000",
-    "excerpt": "Article URL: https://www.marginalia.nu/log/a_141_marginalia_update/ Comments URL: https://news.ycombinator.com/item?id=50638220 Points: 14 # Comments: 2",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:34.801581+00:00"
-  },
-  {
-    "title": "A faster algorithm for extracting hexadecimal digits of π",
-    "url": "https://www.stylewarning.com/posts/faster-digit-extraction/",
-    "source": "Hacker News",
-    "published": "Wed, 25 Nov 2026 03:28:42 +0000",
-    "excerpt": "Article URL: https://www.stylewarning.com/posts/faster-digit-extraction/ Comments URL: https://news.ycombinator.com/item?id=50638075 Points: 5 # Comments: 0",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:34.801607+00:00"
-  },
-  {
-    "title": "Serving Qwen via AWS Lambdas for fun and 80x negative profit",
-    "url": "https://noahbuilt.it/writing/qwen-on-5600-lambdas",
-    "source": "Hacker News",
-    "published": "Wed, 25 Nov 2026 03:28:06 +0000",
-    "excerpt": "Article URL: https://noahbuilt.it/writing/qwen-on-5600-lambdas Comments URL: https://news.ycombinator.com/item?id=50638070 Points: 10 # Comments: 4",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:34.801624+00:00"
-  },
-  {
-    "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
-    "url": "https://buttons.joshwcomeau.com/",
-    "source": "Hacker News",
-    "published": "Wed, 25 Nov 2026 03:23:07 +0000",
-    "excerpt": "Article URL: https://buttons.joshwcomeau.com/ Comments URL: https://news.ycombinator.com/item?id=50638032 Points: 43 # Comments: 3",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:34.801641+00:00"
-  },
-  {
-    "title": "Show HN: Sliding-panes React UI library (inspired by WebOS Enyo)",
-    "url": "https://vcarl.com/sashay/",
-    "source": "Hacker News",
-    "published": "Wed, 25 Nov 2026 03:10:18 +0000",
-    "excerpt": "Article URL: https://vcarl.com/sashay/ Comments URL: https://news.ycombinator.com/item?id=50637936 Points: 8 # Comments: 1",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:34.801656+00:00"
-  },
-  {
-    "title": "Macrohistory in Six Facts",
-    "url": "https://basilhalperin.com/essays/macrohistory.html",
-    "source": "Hacker News",
-    "published": "Wed, 25 Nov 2026 03:04:46 +0000",
-    "excerpt": "Article URL: https://basilhalperin.com/essays/macrohistory.html Comments URL: https://news.ycombinator.com/item?id=50637891 Points: 11 # Comments: 0",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:34.801669+00:00"
-  },
-  {
-    "title": "Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native",
-    "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
-    "source": "Hacker News",
-    "published": "Wed, 25 Nov 2026 03:04:37 +0000",
-    "excerpt": "Article URL: https://rida.dev/blog/bypassing-ios-safari-60-fps-limit Comments URL: https://news.ycombinator.com/item?id=50637890 Points: 22 # Comments: 6",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:34.801684+00:00"
-  },
-  {
-    "title": "Lua for Data Representation",
-    "url": "https://citrons.xyz/journal/2025-07-23",
-    "source": "Hacker News",
-    "published": "Wed, 25 Nov 2026 03:04:12 +0000",
-    "excerpt": "Article URL: https://citrons.xyz/journal/2025-07-23 Comments URL: https://news.ycombinator.com/item?id=50637888 Points: 11 # Comments: 0",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:34.801713+00:00"
-  },
-  {
-    "title": "I've been drinking wine in my kitchen",
-    "url": "https://scottaaronson.blog/?p=10362",
-    "source": "Hacker News",
-    "published": "Wed, 25 Nov 2026 03:02:10 +0000",
-    "excerpt": "Article URL: https://scottaaronson.blog/?p=10362 Comments URL: https://news.ycombinator.com/item?id=50637874 Points: 36 # Comments: 10",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:34.801728+00:00"
-  },
-  {
-    "title": "Top open problems in mathematics ranked by LLM-assessed importance",
-    "url": "https://www.proofatlas.ai/open-problems/",
-    "source": "Hacker News",
-    "published": "Wed, 25 Nov 2026 03:01:36 +0000",
-    "excerpt": "Article URL: https://www.proofatlas.ai/open-problems/ Comments URL: https://news.ycombinator.com/item?id=50637871 Points: 11 # Comments: 3",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:34.801742+00:00"
-  },
-  {
-    "title": "Bo3mac: Static ARM64 Recompiler and Direct Metal Port of Black Ops III",
-    "url": "https://github.com/mawlicious/bo3mac",
-    "source": "Hacker News",
-    "published": "Wed, 25 Nov 2026 03:00:12 +0000",
-    "excerpt": "Article URL: https://github.com/mawlicious/bo3mac Comments URL: https://news.ycombinator.com/item?id=50637863 Points: 8 # Comments: 0",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:34.801757+00:00"
-  },
-  {
-    "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-    "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
-    "source": "Hacker News",
-    "published": "Wed, 25 Nov 2026 02:34:21 +0000",
-    "excerpt": "Article URL: https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being Comments URL: https://news.ycombinator.com/item?id=50637686 Points: 56 # Comments: 16",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:34.801773+00:00"
-  },
-  {
-    "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
-    "source": "Hacker News",
-    "published": "Wed, 25 Nov 2026 01:19:26 +0000",
-    "excerpt": "Article URL: https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50637220 Points: 276 # Comments: 124",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:34.801789+00:00"
-  },
-  {
-    "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
-    "url": "https://greydanus.github.io/2026/11/12/pengpt/",
-    "source": "Hacker News",
-    "published": "Wed, 25 Nov 2026 00:54:49 +0000",
-    "excerpt": "Article URL: https://greydanus.github.io/2026/11/12/pengpt/ Comments URL: https://news.ycombinator.com/item?id=50637056 Points: 124 # Comments: 18",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:34.801803+00:00"
-  },
-  {
-    "title": "Here in the World: Letters of Albert Camus, 1944–1959",
-    "url": "https://literaryreview.co.uk/here-in-the-world",
-    "source": "Hacker News",
-    "published": "Wed, 25 Nov 2026 00:36:43 +0000",
-    "excerpt": "Article URL: https://literaryreview.co.uk/here-in-the-world Comments URL: https://news.ycombinator.com/item?id=50636925 Points: 33 # Comments: 2",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-25T04:41:34.801818+00:00"
   }
 ]
