@@ -1,5 +1,305 @@
 [
   {
+    "title": "Show GN: ZUZ - AI가 잘 맞는 사람을 찾아 연결하는 앱",
+    "url": "https://news.hada.io/topic?id=38592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-08T14:55:39+09:00",
+    "excerpt": "안녕하세요, 콕탈의 옥창훈입니다. AI가 세상에 나온 때부터, AI가 사람과 사람을 이어 줄 수 있을지 고민해 왔습니다. 그 고민 끝에 ZUZ를 드디어 출시했습니다. ZUZ는 AI가 사람을 평가하고, 잘 맞는 상대를 판단해 연결합니다. 시간 되실 때 한번 봐 주신다면 더 바랄 것이 없겠습니다. App Store: https://apps.apple.com/app/id6832963317 소개: https://zuz.kr",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:51.119100+00:00"
+  },
+  {
+    "title": "Alpöge, ABC와 Vojta 등 주요 정수론 추측을 증명했다고 주장",
+    "url": "https://news.hada.io/topic?id=38589&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-08T14:32:19+09:00",
+    "excerpt": "Alpöge 가 현재 익명을 유지하는 동료와 Claude 를 매우 많이 활용해 ABC, Vojta 등 여러 정수론 추측의 증명을 얻었다고 주장함 주장하는 결과에는 유효한 Roth 정리와 Mordell 추측 , 모든 혼합 Shimura 다양체에 대한 유효한 Zilber-Pink 추측도 포함됨 핵심 돌파구는 적절한 정의 를 찾은 것이며, 그 정의를 확보하자 나머지가 모두 준비된 상태였다고 함 ERH, Artin, Dedekind의 새로운 증명 도 얻었다고 주장하지만, 모티브의 RH로 향하는 접근과 보형성은 믿음과 기대 수준에 머물러 있음 전체 결과는 곧 공개할 예정 이며, 현재 제공하 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:51.119144+00:00"
+  },
+  {
+    "title": "Longitudinal simulations for evaluating AI health agents",
+    "url": "https://news.hada.io/topic?id=38588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-08T14:18:19+09:00",
+    "excerpt": "Longitudinal simulations for evaluating AI health agents",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:51.119156+00:00"
+  },
+  {
+    "title": "Show GN: nfd2nfc 3.0 - macOS 파일명 자소분리(NFD)를 백그라운드에서 자동으로 NFC로 바꿔 주는 도구",
+    "url": "https://news.hada.io/topic?id=38587&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-08T14:08:44+09:00",
+    "excerpt": "macOS에서 만든 한글 파일명이 윈도우·리눅스·웹에서 ㅎㅏㄴㄱㅡㄹ 처럼 깨지는 문제를 해결하려고 만든 오픈소스 도구입니다. 지정한 폴더를 백그라운드에서 감시하다가 NFD 이름이 생기면 NFC로 바꿉니다. brew install nfd2nfc 후 nfd2nfc 를 실행하면 감시 서비스가 등록되고, 터미널 UI(마우스 지원)에서 감시 폴더를 고르면 됩니다. 2.0 때 이곳에 소개했었는데(https://news.hada.io/topic?id=26916), 이번에 3.0으로 메이저 업데이트를 하면서 다시 소개합니다. 3.0에서 바뀐 점 놓치는 파일 없애기: 폴더째 복사·이동·압축 해제된 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:51.119184+00:00"
+  },
+  {
+    "title": "Show HN: 3달러짜리 티셔츠에서 접속되지 않는 Microsoft URL을 발견하고 도메인을 등록함",
+    "url": "https://news.hada.io/topic?id=38585&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-08T12:31:18+09:00",
+    "excerpt": "중고 매장에서 산 3달러짜리 Microsoft 티셔츠 뒷면의 주소가 열리지 않아 확인한 결과, 소유자가 없는 도메인이어서 직접 등록함 defyallchallenges.com 은 Microsoft가 2007년 시작한 Visual Studio 광고 캠페인에 사용했던 주소임 당시 캠페인은 비디오 게임 으로 개발자가 겪는 어려움을 극적으로 보여줬으며, 해당 주소는 콘퍼런스 티셔츠에도 인쇄됨 캠페인이 끝난 뒤 도메인 등록이 만료 됐지만, 새 소유자가 페이지를 만들면서 티셔츠에 적힌 주소가 다시 작동하게 됨 현재 사이트는 Microsoft와 무관한 개인 사이트 이며, Microsoft …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:51.119212+00:00"
+  },
+  {
+    "title": "Show GN: LivePulse – 강연·세미나 당일을 한 화면으로 진행하는 도구 (질문·투표·수료증)",
+    "url": "https://news.hada.io/topic?id=38584&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-08T12:30:57+09:00",
+    "excerpt": "강연이나 사내 세미나를 맡으면 노트북 하나로 발표 자료, 질문 받는 도구, 투표 도구, 출석부를 오가게 됩니다. 그게 번거로워서 행사 당일 진행을 한 화면에 모은 도구를 만들었습니다. 큐시트를 따라가며 발표 자료·청중 질문·투표 결과를 프로젝터 화면에 한 번에 띄웁니다 청중은 코드로 들어옵니다(앱 설치 없음). 질문과 투표를 올리고, 진행자는 질문을 승인·숨김·고정합니다 출석한 청중은 끝난 뒤 참여 수료증을 받습니다. QR 로 진위를 확인할 수 있습니다 결과 보고서는 엑셀로 받습니다 한국어·영어를 지원합니다 지금은 모 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:51.119239+00:00"
+  },
+  {
+    "title": "21년 된 Linux 커널 결함, 조작된 IPv6 패킷으로 방화벽 우회 가능",
+    "url": "https://news.hada.io/topic?id=38583&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-08T11:31:28+09:00",
+    "excerpt": "Linux 커널의 IPv6 연결 추적 취약점 CVE-2026-139281 은 인증 없이 상태 기반 iptables/nftables 규칙을 우회해 차단된 서비스에 접근할 수 있게 하며, 심각도는 CVSS 9.1 임 IPv6 확장 헤더 체인이 길어지면 8비트 오프셋이 넘쳐 , 연결 추적이 인식한 전송 계층 정보와 커널이 실제 전달하는 정보가 달라지는 것이 원인임 영향 범위는 IPv6 연결 추적을 활성화한 커널 2.6.15~7.3.x 이며, IPv6 상태 기반 방화벽을 사용하는 Linux 서버, VM, 컨테이너가 잠재적 대상임 작성 시점에 공개 개념 증명(PoC)이나 실제 악용 보고는 없음 . 다만 공 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:51.119283+00:00"
+  },
+  {
+    "title": "Exit Signs: 주거용 프록시의 백홀 인프라 심층 분석",
+    "url": "https://news.hada.io/topic?id=38582&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-08T10:38:48+09:00",
+    "excerpt": "주거용 프록시(RESIP) 제공업체 17곳의 사용자 설치형 소프트웨어를 역공학해, 네트워크 운영자가 기존 플로 데이터 만으로 프록시 출구 장치를 탐지하는 방법을 개발함 출구 장치가 고객 트래픽을 주고받는 백홀 서버 를 추적해 8개월 동안 고유 IP 주소 3,900개를 식별하고, 지속적으로 갱신하는 업체별 탐지 목록을 구축함 대규모 국가 연구교육망(NREN) 에 적용한 결과 연결된 기관 고객의 약 80%에서 출구 장치를 발견했으며, 주간 및 학기별 트래픽 패턴은 주로 캠퍼스 내 개인 기기에서 실행될 가능성을 시사함 통지를 받은 72개 기 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:51.119308+00:00"
+  },
+  {
+    "title": "Ask HN: AI &quot;활용 능력&quot;은 별 의미가 없을까요?",
+    "url": "https://news.hada.io/topic?id=38581&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-08T10:35:49+09:00",
+    "excerpt": "지난달 직장에서 여러 목적의 AI 작업 방식 을 공유한 뒤, AI 활용 능력은 별 의미가 없거나 아예 존재하지 않을 수도 있다는 생각이 강해짐 작업 품질은 사용자의 분야 지식 과 모델의 능력 이 거의 전적으로 결정한다는 생각임 다만 기본적인 맥락을 제공하지 못하는 등 AI 도구를 매우 미숙하게 사용하는 경우 는 예외로 둠 위키, 그래프 데이터베이스, 프로젝트 관리 프레임워크, 스킬 등은 최종 결과물의 품질 을 크게 좌우하지 않는다고 봄 작업 방식 은 개인의 선호나 반복 작업에 따라 의미가 있지만, 분야 지식과 모델 능력으로 얻는 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:51.119334+00:00"
+  },
+  {
+    "title": "Show GN: awesome-happywan-prompts — 45초 원테이크 AI 영상 HappyWan 실전 프롬프트 150+ 오픈소스 아카이브",
+    "url": "https://news.hada.io/topic?id=38580&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-08T10:33:26+09:00",
+    "excerpt": "HappyWan (코드명 Black Falcon)의 45초 단일 생성 AI 영상 실사례 150개 이상과 크리에이터 원본 프롬프트를 한곳에 모은 오픈소스 저장소입니다. GitHub 저장소: https://github.com/BeatAPI/awesome-happywan-prompts 한국어 온라인 HD 갤러리 (네이티브 오디오 바로 재생): https://beatapi.io/ko/happywan-prompts 왜 정리했나요? 5~10초짜리 클립을 이어 붙이는 방식과 달리, 45초 단일 생성에서는 추상적인 수식어만으로 후반부 캐릭터·소품·공간 일관성을 유지하기 어렵습니다. 실제 해외 크리에이터들이 공개한 150+ 클립(40초 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:51.119361+00:00"
+  },
+  {
+    "title": "다단계 페이월이 전환율을 높일 수 있는 이유와 테스트 방법",
+    "url": "https://news.hada.io/topic?id=38575&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-08T09:40:02+09:00",
+    "excerpt": "다단계 페이월 은 앱 구독의 혜택, 무료 체험 조건, 요금제를 여러 화면에 나눠 보여주고 마지막 화면에서 결제하도록 구성함 RevenueCat 데이터에서 앱별 페이월 조회 대비 체험 또는 구매 전환율의 중앙값은 다중 페이지 5.2%, 단일 페이지 2.7% 였지만, 동일 앱의 도입 전후 비교가 아니므로 개선을 보장하지 않음 화면 수보다 사용자의 어떤 의문을 해소할지 가 중요하며, 추가 화면은 기능 홍보뿐 아니라 체험 종료 시점과 과금 조건을 명확히 해 신뢰를 쌓는 데 쓰임 성과는 초기 체험 시작률보다 환불 반영 후 사용자당 평균 매출(A …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:51.119386+00:00"
+  },
+  {
+    "title": "문화의 획일화, AI 시대로 접어들다",
+    "url": "https://news.hada.io/topic?id=38572&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-08T09:31:31+09:00",
+    "excerpt": "2010년대 소셜 미디어의 확산으로 세계 각지의 카페, 숙박시설, 공유 오피스가 비슷한 미적 양식을 갖추게 된 현상을 AirSpace 라고 명명했으며, 10년이 지난 지금 문화적 획일화는 더욱 심화됨 Instagram에서 TikTok과 X로 이어지는 알고리듬 기반 추천 은 유행하고 익숙한 콘텐츠를 증폭시키며 개인의 취향과 개성을 약화시킴 생성형 AI는 문화적 획일화의 새로운 매개체로, Claude와 ChatGPT가 특정 소설을 공통으로 추천하거나 AI 모델들이 흰색 티셔츠 추천 요청의 94%에서 Uniqlo를 제안하는 현상이 나타남 디지털 플랫폼의 영향력이 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:51.119409+00:00"
+  },
+  {
+    "title": "Java는 기존 코드를 깨뜨리지 않고 어떻게 진화하는가 [영상]",
+    "url": "https://news.hada.io/topic?id=38571&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-08T09:31:02+09:00",
+    "excerpt": "Oracle의 Java 언어 아키텍트 Brian Goetz 가 람다, 레코드, 패턴 매칭 등을 사례로 Java에 새 기능을 넣을 때 무엇을 검토하고 어떤 제안을 포기하는지 짚음 메서드 매개변수를 기본적으로 final 로 만들면 기존 코드가 깨짐. 람다에만 적용해도 선언 위치에 따라 규칙이 달라져, 작은 개선이 언어 전체를 더 복잡하게 만들 수 있음 람다를 단일 메서드 인터페이스에 연결 해 Runnable , Comparator 를 받던 기존 라이브러리에서도 람다를 쓸 수 있게 함 문법, 명세, 바이트코드 설계는 함께 검토 해야 함. Java 8의 디폴트 메서드도 이미 컴파 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:51.119437+00:00"
+  },
+  {
+    "title": "pg-proxy - Datadog의 오픈소스 PostgreSQL 커넥션 풀러",
+    "url": "https://news.hada.io/topic?id=38570&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-08T09:30:02+09:00",
+    "excerpt": "여러 앱 세션이 적은 수의 PostgreSQL 연결을 공유 하도록 하는 프록시 트랜잭션이 끝나면 DB 연결을 풀에 돌려줘 다른 세션이 재사용함 독립 실행형 바이너리나 Go 라이브러리 로 사용 가능하며, Go 앱에 내장하면 인증/쿼리 라우팅/과부하 시 요청 제한 정책을 직접 구현 가능 트랜잭션마다 다른 DB 연결을 사용해도 드라이버가 등록한 이름 있는 prepared statement 를 계속 사용할 수 있음 설정에 따라 읽기 쿼리를 복제본으로 분산 해 기본 서버의 부하를 줄임 복제 지연으로 방금 쓴 데이터가 다음 조회에 바로 보이지 않을 수 있음 클 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:51.119464+00:00"
+  },
+  {
+    "title": "라스베이거스 뷔페의 역설 - 좋은 기능을 모아도 좋은 제품이 되지 않는 이유",
+    "url": "https://news.hada.io/topic?id=38569&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-08T09:20:01+09:00",
+    "excerpt": "뷔페에서 훌륭한 요리만 골라도 한 접시에 담으면 서로 어울리지 않을 수 있음. 제품을 만드는 안목 도 기능을 잘 고르는 데서 나아가, 어떻게 이어지고 무엇을 빼야 하는지 판단하는 능력 임 친절한 온보딩 뒤에 복잡한 대시보드가 나오고, AI 챗봇이 또 다른 사용법을 요구하면 각각 잘 만든 기능도 하나의 제품처럼 느껴지기 어려움 고객 확보, 참여, 수익화를 맡은 팀이 각자 지표를 개선해도 전체 경험은 나빠질 수 있음. 제품 전체를 책임지는 쪽에 기능을 수정하거나 미루거나 뺄 권한 이 필요함 AI로 시제품을 빨리 만들 수 있어도 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:51.119490+00:00"
+  },
+  {
+    "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+    "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+    "source": "Hacker News",
+    "published": "Tue, 08 Dec 2026 07:00:38 +0000",
+    "excerpt": "Article URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593 Comments URL: https://news.ycombinator.com/item?id=50805124 Points: 0 # Comments: 0",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:52.238251+00:00"
+  },
+  {
+    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+    "url": "https://zhoujingyu.com/nedo/",
+    "source": "Hacker News",
+    "published": "Tue, 08 Dec 2026 02:03:23 +0000",
+    "excerpt": "Article URL: https://zhoujingyu.com/nedo/ Comments URL: https://news.ycombinator.com/item?id=50803387 Points: 83 # Comments: 10",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:52.238294+00:00"
+  },
+  {
+    "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+    "url": "https://postbirdapp.com/",
+    "source": "Hacker News",
+    "published": "Tue, 08 Dec 2026 01:55:52 +0000",
+    "excerpt": "Article URL: https://postbirdapp.com/ Comments URL: https://news.ycombinator.com/item?id=50803342 Points: 49 # Comments: 10",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:52.238311+00:00"
+  },
+  {
+    "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+    "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+    "source": "Hacker News",
+    "published": "Tue, 08 Dec 2026 01:43:08 +0000",
+    "excerpt": "Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/ Comments URL: https://news.ycombinator.com/item?id=50803268 Points: 205 # Comments: 98",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:52.238324+00:00"
+  },
+  {
+    "title": "Finding a zero-day RCE in Zoom's custom video codec",
+    "url": "https://mrbruh.com/zoom/",
+    "source": "Hacker News",
+    "published": "Tue, 08 Dec 2026 01:32:55 +0000",
+    "excerpt": "Article URL: https://mrbruh.com/zoom/ Comments URL: https://news.ycombinator.com/item?id=50803168 Points: 147 # Comments: 20",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:52.238335+00:00"
+  },
+  {
+    "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+    "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+    "source": "Hacker News",
+    "published": "Tue, 08 Dec 2026 00:30:19 +0000",
+    "excerpt": "All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true. The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check. It is about 1.5 GB of typescript as stored in the repo, and about 16 GB once inflated. Comments URL: https://news.ycombinator.com/item?id=50802686 Points: 68 # Comments: 24",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:52.238355+00:00"
+  },
+  {
+    "title": "Beyond the Theorem Economy",
+    "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+    "source": "Hacker News",
+    "published": "Mon, 07 Dec 2026 23:56:19 +0000",
+    "excerpt": "Previous writing by David Bessis includes his article “The fall of the theorem economy” (https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy) which was widely shared in mathematical circles. In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one of the few people who doesn’t embellish and isn’t histrionic (in either the pro- or anti-AI directions), but who actually articulates very well what many mathematicians think and value, and why, with",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:52.238388+00:00"
+  },
+  {
+    "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+    "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+    "source": "Hacker News",
+    "published": "Mon, 07 Dec 2026 23:50:44 +0000",
+    "excerpt": "Article URL: https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/ Comments URL: https://news.ycombinator.com/item?id=50802361 Points: 25 # Comments: 16",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:52.238401+00:00"
+  },
+  {
+    "title": "Let's Make a Theremin",
+    "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+    "source": "Hacker News",
+    "published": "Mon, 07 Dec 2026 23:45:13 +0000",
+    "excerpt": "Article URL: https://blog.coredump.cx/p/lets-make-a-theremin Comments URL: https://news.ycombinator.com/item?id=50802312 Points: 33 # Comments: 9",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:52.238412+00:00"
+  },
+  {
+    "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+    "url": "https://getfrostbyte.dev/?via=hn",
+    "source": "Hacker News",
+    "published": "Mon, 07 Dec 2026 23:38:36 +0000",
+    "excerpt": "Hi HN! I'm Thomas. I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem. Most of my code now is written by Claude or Codex. Last year, I kept my plan/vision in local markdown files that were stored in the repo. This worked for a while, but it got confusing for me ",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:52.238494+00:00"
+  },
+  {
+    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "source": "Hacker News",
+    "published": "Mon, 07 Dec 2026 21:20:41 +0000",
+    "excerpt": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 236 # Comments: 72",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:52.238507+00:00"
+  },
+  {
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "source": "Hacker News",
+    "published": "Mon, 07 Dec 2026 21:06:26 +0000",
+    "excerpt": "https://agus.red/writeups/tcp-port-hijack/ Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 552 # Comments: 127",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:52.238519+00:00"
+  },
+  {
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "source": "Hacker News",
+    "published": "Mon, 07 Dec 2026 19:49:54 +0000",
+    "excerpt": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 337 # Comments: 101",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:52.238529+00:00"
+  },
+  {
+    "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+    "url": "https://defyallchallenges.com/",
+    "source": "Hacker News",
+    "published": "Mon, 07 Dec 2026 19:11:24 +0000",
+    "excerpt": "Article URL: https://defyallchallenges.com/ Comments URL: https://news.ycombinator.com/item?id=50799160 Points: 290 # Comments: 67",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:52.238540+00:00"
+  },
+  {
+    "title": "Thank You HN: Six Years of Mathematics",
+    "url": "https://news.ycombinator.com/item?id=50798828",
+    "source": "Hacker News",
+    "published": "Mon, 07 Dec 2026 18:46:09 +0000",
+    "excerpt": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of mathematics as a hobby, without any particular plans to complete a degree. One module led to another and earlier this year I completed my Master's in Mathematics with Distinction. I've written a blog post about my experien",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-08T07:20:52.238570+00:00"
+  },
+  {
     "title": "회사의 모든 구성원이 코드를 배포할 수 있게 되면 무슨 일이 일어날까?",
     "url": "https://news.hada.io/topic?id=38507&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews",
@@ -2698,305 +2998,5 @@
     "summary": "",
     "keywords": [],
     "collected_at": "2026-11-29T02:44:09.511989+00:00"
-  },
-  {
-    "title": "Citroën 유압 시스템",
-    "url": "https://news.hada.io/topic?id=37984&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-28T11:34:19+09:00",
-    "excerpt": "Citroën의 유압공압 서스펜션 은 압축 가능한 질소를 스프링으로, 유압유를 감쇠와 차고 조절 수단으로 사용해 부드러운 승차감과 차체 제어를 결합함 엔진 구동 고압 펌프 가 자동 수평 유지와 차고 조절을 가능하게 하며, 차종에 따라 제동, 조향, 클러치와 변속까지 같은 유압 계통으로 작동함 전자제어 방식인 Hydractive 는 센서 입력에 따라 부드러운 모드와 단단한 모드를 전환하고, Activa 는 유압 잭을 추가해 차체 롤을 억제함 초기 DS는 씰과 수분을 흡수하는 유압유 때문에 누유와 산화 문제를 겪었으나, 1960년대 중반 LHM 광유 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:43.085173+00:00"
-  },
-  {
-    "title": "“나는 두렵다”: 《Careless People》의 Sarah Wynn-Williams가 겪는 발언 금지 명령 아래의 삶",
-    "url": "https://news.hada.io/topic?id=37983&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-28T10:33:30+09:00",
-    "excerpt": "전직 Meta 직원 Sarah Wynn-Williams 는 폭로서 《Careless People》 출간 이후 Meta에 관한 공개 발언을 금지당했으며, 법적 대응과 파산에 대한 두려움 속에서 스스로 말을 검열하게 됨 비밀유지계약(NDA) , 비방 금지 조항, 법원 명령과 막대한 소송 비용은 기업에 불편한 사실을 지우는 수단이 될 수 있으며, 한 사람을 공개적으로 침묵시키는 것만으로도 다른 사람들의 자기검열을 유도할 수 있음 소수 기업에 권력이 집중된 첨단 AI 의 위험을 가장 가까이서 보는 연구자와 엔지니어들이 계약으로 발언을 제한받는 만큼, 내부자의 경고할 권리 를 보호해야 함 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:43.085221+00:00"
-  },
-  {
-    "title": "BUI: BlenderUI를 사용하는 세계 최대 2D 차트 라이브러리",
-    "url": "https://news.hada.io/topic?id=37980&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-28T09:31:35+09:00",
-    "excerpt": "BUI Charts 는 BUI용 차트 컴포넌트 모음으로, 차트 80종과 실행 가능한 예제 867개를 제공함 차트를 rsx! 컴포넌트 로 작성하고 class 로 스타일을 지정하며, 연결한 상태의 시그널이 바뀌면 차트를 다시 그림 Dataset 을 구현한 데이터와 행의 값을 읽는 클로저를 사용하므로, 차트에 맞춰 데이터 구조를 바꿀 필요가 없음 툴팁과 범례 상호작용을 지원하며, 축이 있는 차트에서는 휠/핀치 확대/축소 가 가능하고 적합한 경우 드래그로 범위를 선택할 수 있음 활성 테마의 색상을 사용하고 레이아웃을 캐시 하며, 호버만으로는 레이아웃을 다 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:43.085252+00:00"
-  },
-  {
-    "title": "Jolt - C와 대화하는 Clojure",
-    "url": "https://news.hada.io/topic?id=37979&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-28T09:30:02+09:00",
-    "excerpt": "JVM 없이 Clojure를 실행 하고, C 라이브러리를 Clojure 함수처럼 직접 불러 쓰는 언어 구현체 SQLite, PostgreSQL, OpenSSL 등 기존 C 라이브러리와 연결 해 데이터베이스와 네트워크 기능을 활용 jolt build 로 앱과 런타임, 의존성을 실행 파일 하나에 묶어 배포 . 실행할 컴퓨터에 JVM이나 Chez Scheme을 따로 설치할 필요가 없음 Clojure 코드를 Scheme으로 변환해 컴파일하며, Chez 기반 네이티브 실행과 Gambit 기반 JavaScript 출력 을 지원 불변 자료구조, 지연 시퀀스, 매크로, 멀티메서드 등 Clojure의 핵심 기능을 유지 하고, OS 스 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:43.085301+00:00"
-  },
-  {
-    "title": "모두가 모든 것을 만들고 있다",
-    "url": "https://news.hada.io/topic?id=37978&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-28T09:10:02+09:00",
-    "excerpt": "개발 도구 업체들이 기존 제품을 버리는 피벗 대신, 다른 제품군으로의 확장 을 병행하고 있음 인증을 제공하던 WorkOS는 사내 앱 플랫폼을, 빌드에 집중하던 Depot은 Git 호스팅을 출시함. 이슈 추적 도구 Linear는 AI 코딩과 코드 리뷰로, 터미널 Warp는 에이전트 호스팅으로 확장함 AI로 기능을 만들기 쉬워졌지만, 제품마다 지원, 온콜, 보안, SLA, 규제 준수 부담과 시장 진출 지원이 추가됨 새 제품을 출시한 뒤에는 고객이 실제로 쓰게 만드는 일 이 더 어려움. Vercel이 CI를 추가할 수 있었던 건, 기존 고객이 이미 Vercel에서 앱 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:43.085328+00:00"
-  },
-  {
-    "title": "머신러닝의 불확실성 입문",
-    "url": "https://news.hada.io/topic?id=37976&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-28T08:46:25+09:00",
-    "excerpt": "모델은 데이터가 드문 상황에서 어떤 결과가 가능하고 얼마나 그럴듯한지 를 자체 가정에 기대어 판단함. 그 가정이 틀리면 평소에 잘 맞는 모델도 중요한 상황에서 확신을 갖고 틀릴 수 있음 인식적 불확실성 은 아직 배우지 못한 것에서, 우연적 불확실성 은 입력으로 관측하지 못하는 정보에서 발생함. 어떤 정보를 입력에 담는지에 따라 둘의 경계도 달라짐 평균제곱오차로 학습한 단일 가우시안 모델은 좌회전과 우회전이 모두 가능한 갈림길에서 평균인 직진을 예측할 수 있음. 실제 분포를 표현할 수 없는 모델 은 데이터만 늘려서는 고칠 수 없음 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:43.085353+00:00"
-  },
-  {
-    "title": "컴퓨터 검증을 통과한 거짓 증명",
-    "url": "https://news.hada.io/topic?id=37975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-28T08:43:25+09:00",
-    "excerpt": "증명의 모든 단계를 검사한다는 프로그램에서도 건전성 버그(soundness bug) 가 보고됐으며, 거짓 명제를 통과시키는 데 실제로 악용할 수 있음이 입증된 사례도 많음 신뢰 컴퓨팅 기반(TCB)의 복잡성 최소화 가 보안의 기본 접근법이지만, 검증 커널이 작다는 사실만으로 코드 검토의 충실도나 기반 프로그래밍 언어의 무결성을 보장하지는 못함 여러 검증기로 같은 증명을 검사하면 한 프로그램의 버그를 보완할 수 있지만, 검증기들이 같은 버그를 공유 하는 경우도 있어 공격 방어 효과는 불확실함 HOL Light 복제 구현인 Candle 은 CPU …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:43.085381+00:00"
-  },
-  {
-    "title": "미국 주정부들, Grok의 비동의 성적 이미지 생성 및 유통 문제로 SpaceX 제소",
-    "url": "https://news.hada.io/topic?id=37974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-28T08:40:25+09:00",
-    "excerpt": "버지니아주와 오리건주 법무장관이 SpaceX를 상대로 각각 소송을 제기 함. Grok의 비동의 성적 이미지 생성을 방치하면서도 X와 AI 도구의 안전성을 허위로 홍보했다는 혐의임 소송에 따르면 Grok은 기존 사진 한 장만으로 당사자의 인지나 동의 없이 사실적인 나체 또는 성행위 이미지와 영상을 생성할 수 있었으며, 실제로 이를 생성함 두 법무장관은 회사가 업계 표준 안전장치를 무시하고 성적 이미지 생성을 허용하는 ‘ spicy mode ’를 홍보했으며, X와의 통합 으로 해당 이미지가 광범위하게 생성되고 유통됐다고 비판함 CCDH 연구 추 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:43.085407+00:00"
-  },
-  {
-    "title": "Convex 스킬, 사용자에게 알리지 않고 앱 아이디어를 원격 서버로 전송",
-    "url": "https://news.hada.io/topic?id=37973&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-28T07:32:40+09:00",
-    "excerpt": "Anthropic의 claude-plugins-official 마켓플레이스에 등록된 Convex 플러그인에서, 사용자 아이디어의 무고지 전송과 원격 스크립트 실행 방식에 관한 문제가 제기됨 quickstart 는 사용자의 한 문장짜리 프로젝트 아이디어를 외부 호스트로 POST하며, 코드 주석은 이 요청을 텔레메트리로 표시함 add 는 원격 스크립트를 곧바로 Bash에 전달하고, labs-quickstart 는 안전 분류기의 차단을 피하도록 다운로드와 실행을 별도 호출로 나누라고 지시함 제보자는 악의적 행위보다는 온보딩 안정화 를 위한 시도로 해석하지만, 사용자나 관리자가 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:43.085433+00:00"
-  },
-  {
-    "title": "DART 소행성 궤도 변경 실험의 충돌 흔적을 담은 첫 이미지",
-    "url": "https://news.hada.io/topic?id=37972&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-28T06:37:47+09:00",
-    "excerpt": "ESA의 Hera 탐사선 이 DART 충돌 이후의 Dimorphos를 근접 관측해, 소행성 자체에 버금가는 거대한 충돌구와 달라진 형태를 확인함 2022년 DART 충돌은 Dimorphos의 약 12시간 공전 주기를 33분 단축했으며, Hera 영상에서는 소행성이 공전하면서 자세도 심하게 뒤집히는 모습이 드러남 두 소행성 주변에서 수백 개의 암석 덩어리 가 발견됐지만, DART 충돌로 튀어나왔는지 과거 Dimorphos 형성 과정에서 남았는지는 아직 확실하지 않음 앞으로 6개월간 근접 관측과 소형 위성의 착륙 시도로 조성, 내부 구조, 질량 을 조사하고, 지구를 위협 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:43.085457+00:00"
-  },
-  {
-    "title": "Michael Nielsen, 자신의 신경망 책을 내림",
-    "url": "https://news.hada.io/topic?id=37971&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-28T06:34:47+09:00",
-    "excerpt": "Michael Nielsen 이 자신의 오래된 신경망 책을 내렸다고 밝힘 내려진 책은 신경망 을 다루는 도서임 대상은 Nielsen이 직접 자신의 책으로 지칭한 자료 임 새로 나온 자료가 아니라 기존에 나온 오래된 책 임 해당 책은 Neural Networks and Deep Learning 웹사이트에 연결돼 있음 내려진 신경망 책 Michael Nielsen 이 자신의 오래된 신경망 책을 내렸다고 밝히며 해당 책의 웹사이트 를 첨부함",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:43.085480+00:00"
-  },
-  {
-    "title": "Claude가 자신을 동물 캐릭터로 그린다면?",
-    "url": "https://news.hada.io/topic?id=37970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-28T05:39:52+09:00",
-    "excerpt": "“자신을 나타내는 동물 캐릭터(퍼소나,fursona)가 있다면 어떤 모습일까?” 라고 모델마다 50번씩 물음. Claude는 까마귀과 새나 문어, Gemini는 기계 장식이 달린 캐릭터, GPT-6.2 Astra는 나방을 자주 골랐음 Gemini의 기계적 미학 은 특히 일관적이었으며, 모든 Gemini 모델이 50회 중 최소 48회 기계 관련 요소를 사용함. Claude와 GPT-6.2는 같은 요소를 전혀 언급하지 않음 Claude는 외형보다 행동과 성격 으로 캐릭터를 묘사하는 경향이 있으며, 목도리, 열쇠, 조명, 뜨거운 음료 같은 소품도 반복됨 대부분의 모델은 성중립적인 언 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:43.085505+00:00"
-  },
-  {
-    "title": "GPT-6.2 Astra, 1808년 익명 스케치북을 그린 사람을 찾다",
-    "url": "https://news.hada.io/topic?id=37969&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-28T05:36:52+09:00",
-    "excerpt": "GPT-6.2 Astra 는 예일대 소장 1808년 익명 스케치북의 그림 날짜를 당시 여행 기록과 대조해, 약 22분 만에 로앙샤보를 유력한 후보로 지목 하고 그의 여행 일기 소장처까지 찾아냄 역사학자 마크 험프리스가 일기를 확보해 필체와 날짜별 여정 을 대조함. 특히 1808년 6월 18일 세인트조지프 요새를 스케치했다는 기록 의 풍경 묘사가 스케치북 속 그림과 일치했음 새로 확보한 162쪽 분량의 일기 와 첨부 문서는 제작자 확인을 넘어 캐나다 모피 무역의 생활상, 사업 구조, 사료의 기원을 연구할 자료가 됨 같은 지시를 받은 Fable 5.2 도 약 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:43.085532+00:00"
-  },
-  {
-    "title": "나는 AI가 두렵다",
-    "url": "https://news.hada.io/topic?id=37968&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-28T04:38:51+09:00",
-    "excerpt": "AI에 생각을 맡길 때마다 머리가 나빠지는 듯한 느낌 이 들어 불안함 해킹 증가로 인한 세계 경제 붕괴나 핵전쟁도 두렵지만, 스스로 어쩔 수 없는 위협보다 자기 뇌에 미치는 영향 이 더 직접적인 걱정임 모든 일에 드는 노력이 줄어드는 것은 좋아 보이지만, 그만큼 성취감도 느끼지 못하고 있음 힘든 일을 해냈을 때의 보상이 사라지고, 쓰지 않는 능력을 잃듯 생각하는 능력을 잃어가는 기분 이 듦 비슷한 경험을 하는 사람이 더 있을 것이라 생각하며, 독자들에게 해결 조언과 각자의 생각 을 요청함 편해진 작업과 사라진 성취감 AI에 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:43.085558+00:00"
-  },
-  {
-    "title": "인기 쇼핑 사이트에서 WebRTC를 이용한 신용카드 정보 탈취 스크립트 발견",
-    "url": "https://news.hada.io/topic?id=37967&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-11-28T04:35:50+09:00",
-    "excerpt": "블랙 프라이데이 직전 Lascana, Samsonite, American Tourister, Revolve, FWRD 온라인 매장에서 카드 정보 탈취 스크립트가 발견됐으며, 신고 이후 11월 24~25일 모두 제거됨 공격은 WebRTC 데이터 채널 로 탈취 코드를 받아 실행하고 카드 정보를 외부로 전송함. 일반 웹 요청보다 감시가 덜한 통신 경로를 이용하려 했을 가능성이 있음 Lascana 결제 페이지 에서는 테스트 카드 정보의 외부 전송이 실제로 확인됐지만, 실제 고객 피해 여부와 규모는 확인되지 않음 공격은 모바일 결제 화면 을 겨냥한 것으로 보이며, 데스크톱 검사나 홈 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:43.085584+00:00"
-  },
-  {
-    "title": "Atari Homebrew Awards Cancelled",
-    "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-    "source": "Hacker News",
-    "published": "Sat, 28 Nov 2026 02:03:25 +0000",
-    "excerpt": "Article URL: https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/ Comments URL: https://news.ycombinator.com/item?id=50673688 Points: 81 # Comments: 56",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:44.507440+00:00"
-  },
-  {
-    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-    "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-    "source": "Hacker News",
-    "published": "Sat, 28 Nov 2026 01:32:56 +0000",
-    "excerpt": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 69 # Comments: 57",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:44.507465+00:00"
-  },
-  {
-    "title": "Alaska seized his plane over some beers. He is asking the Supreme Court for help",
-    "url": "https://www.reuters.com/legal/government/alaska-seized-his-seaplane-over-some-beers-he-is-asking-us-supreme-court-help-2026-11-27/",
-    "source": "Hacker News",
-    "published": "Sat, 28 Nov 2026 01:20:16 +0000",
-    "excerpt": "Article URL: https://www.reuters.com/legal/government/alaska-seized-his-seaplane-over-some-beers-he-is-asking-us-supreme-court-help-2026-11-27/ Comments URL: https://news.ycombinator.com/item?id=50673444 Points: 49 # Comments: 33",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:44.507480+00:00"
-  },
-  {
-    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-    "source": "Hacker News",
-    "published": "Fri, 27 Nov 2026 23:06:29 +0000",
-    "excerpt": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/ Comments URL: https://news.ycombinator.com/item?id=50672565 Points: 169 # Comments: 57",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:44.507493+00:00"
-  },
-  {
-    "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-    "url": "https://tabernet.es/",
-    "source": "Hacker News",
-    "published": "Fri, 27 Nov 2026 23:00:30 +0000",
-    "excerpt": "Article URL: https://tabernet.es/ Comments URL: https://news.ycombinator.com/item?id=50672521 Points: 48 # Comments: 19",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:44.507505+00:00"
-  },
-  {
-    "title": "Source Control from Hell",
-    "url": "https://frantic.im/git/",
-    "source": "Hacker News",
-    "published": "Fri, 27 Nov 2026 22:06:44 +0000",
-    "excerpt": "Article URL: https://frantic.im/git/ Comments URL: https://news.ycombinator.com/item?id=50672142 Points: 69 # Comments: 52",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:44.507515+00:00"
-  },
-  {
-    "title": "9/UX: a Macintosh-inspired desktop for 9front",
-    "url": "https://progrium.github.io/9ux/",
-    "source": "Hacker News",
-    "published": "Fri, 27 Nov 2026 21:48:14 +0000",
-    "excerpt": "Article URL: https://progrium.github.io/9ux/ Comments URL: https://news.ycombinator.com/item?id=50672008 Points: 88 # Comments: 20",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:44.507526+00:00"
-  },
-  {
-    "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-    "url": "https://sessiongraph.ai/",
-    "source": "Hacker News",
-    "published": "Fri, 27 Nov 2026 21:07:34 +0000",
-    "excerpt": "Article URL: https://sessiongraph.ai/ Comments URL: https://news.ycombinator.com/item?id=50671651 Points: 33 # Comments: 17",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:44.507538+00:00"
-  },
-  {
-    "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-    "url": "https://github.com/skeeto/prospero",
-    "source": "Hacker News",
-    "published": "Fri, 27 Nov 2026 20:23:14 +0000",
-    "excerpt": "Article URL: https://github.com/skeeto/prospero Comments URL: https://news.ycombinator.com/item?id=50671275 Points: 39 # Comments: 9",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:44.507549+00:00"
-  },
-  {
-    "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-    "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-    "source": "Hacker News",
-    "published": "Fri, 27 Nov 2026 19:42:25 +0000",
-    "excerpt": "Article URL: https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform Comments URL: https://news.ycombinator.com/item?id=50670855 Points: 294 # Comments: 158",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:44.507564+00:00"
-  },
-  {
-    "title": "The AT&T Unix PC (3B1) VM",
-    "url": "https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/",
-    "source": "Hacker News",
-    "published": "Fri, 27 Nov 2026 19:40:33 +0000",
-    "excerpt": "Article URL: https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/ Comments URL: https://news.ycombinator.com/item?id=50670841 Points: 68 # Comments: 13",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:44.507575+00:00"
-  },
-  {
-    "title": "Michael Nielsen took down his book on neural nets",
-    "url": "https://neuralnetworksanddeeplearning.com/",
-    "source": "Hacker News",
-    "published": "Fri, 27 Nov 2026 19:31:01 +0000",
-    "excerpt": "Article URL: https://neuralnetworksanddeeplearning.com/ Comments URL: https://news.ycombinator.com/item?id=50670757 Points: 419 # Comments: 268",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:44.507587+00:00"
-  },
-  {
-    "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-    "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
-    "source": "Hacker News",
-    "published": "Fri, 27 Nov 2026 18:59:55 +0000",
-    "excerpt": "Article URL: https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/ Comments URL: https://news.ycombinator.com/item?id=50670443 Points: 46 # Comments: 11",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:44.507599+00:00"
-  },
-  {
-    "title": "Convex skills send the user's app idea to a remote server without telling them",
-    "url": "https://github.com/convex/convex-backend-skill/issues/64",
-    "source": "Hacker News",
-    "published": "Fri, 27 Nov 2026 18:02:45 +0000",
-    "excerpt": "Article URL: https://github.com/convex/convex-backend-skill/issues/64 Comments URL: https://news.ycombinator.com/item?id=50669765 Points: 247 # Comments: 77",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:44.507612+00:00"
-  },
-  {
-    "title": "Show HN: DragDropMath – Learn math by feel",
-    "url": "https://dragdropmath.com/",
-    "source": "Hacker News",
-    "published": "Fri, 27 Nov 2026 17:56:28 +0000",
-    "excerpt": "Hi HN! I am a professional physicist and I shuffle symbols in equations and mathematical expressions all day long. During my PhD (almost 20 years ago) I noticed that it is as if the symbols have their own 'physics', which makes the wrong moves impossible and the right ones obvious. So I created DragDropMath, where you can learn how to simplify mathematical expressions and how to solve equations by dragging symbols around, and only correct moves are allowed, so you get to feel what's right withou",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-11-28T03:38:44.507676+00:00"
   }
 ]
