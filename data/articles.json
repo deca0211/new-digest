@@ -1,5 +1,305 @@
 [
   {
+    "title": "1983년산 터미널이 드러낸 systemd의 시스템 정보 노출 문제",
+    "url": "https://news.hada.io/topic?id=39264&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-19T09:08:23+09:00",
+    "excerpt": "1983년산 ADDS Viewpoint/3A+ 터미널로 Debian을 부팅하자 알 수 없는 문자열이 쏟아지고, 로그인한 뒤에는 Bash 프롬프트까지 뒤엉킴 원인은 systemd가 설치한 Bash 스크립트 로, 프롬프트를 표시하거나 명령을 실행할 때 시스템 식별자와 현재 작업 디렉터리 등을 터미널에 전달함 명령의 시작과 끝, 실행 환경을 알리는 OSC 3008 제어 코드를 이 터미널이 해석하거나 무시하지 못해 내용이 화면에 그대로 찍힘 같은 정보가 터미널 세션 로그에도 남을 수 있으며, 출력한 프로그램을 인증하지 않아 터미널이 표시하는 권한이나 작업 위치 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:39.785103+00:00"
+  },
+  {
+    "title": "ADHD 시뮬레이터",
+    "url": "https://news.hada.io/topic?id=39263&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-19T09:05:23+09:00",
+    "excerpt": "ADHD 당사자인 기자들의 경험과 20명과의 인터뷰 를 바탕으로 만든 시뮬레이터로, 커피 한 잔을 만들며 ADHD가 일상에 미치는 영향을 체험할 수 있음 ADHD의 핵심은 주의력 자체의 부족보다 원하는 대상에 주의를 기울이거나 그로부터 주의를 돌리기 어렵다 는 데 있음 평범한 일도 수많은 작은 과제로 느껴지고, 끊임없는 내면의 독백과 외부 자극 속에서 중요한 일보다 흥미로운 일 에 주의가 쏠리기 쉬움 거절당했다는 느낌이나 수치심이 감당하기 어려울 만큼 커지면, 해야 할 일을 알고 하고 싶어도 실행하지 못하는 과제 마비 상태에 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:39.785152+00:00"
+  },
+  {
+    "title": "Signal의 보안을 기계어 수준에서 정형 검증하기",
+    "url": "https://news.hada.io/topic?id=39262&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-19T08:33:21+09:00",
+    "excerpt": "Google DeepMind의 AlphaProof Code 가 Signal 프로토콜의 참조 구현체인 libsignal을 수정 없이 컴파일한 기계어가 주요 정확성 및 보안 요구사항을 만족함을 증명함 검증 범위에는 순방향 비밀성과 침해 후 보안 , 메시지의 기밀성과 진위성이 포함되며, 미래의 양자 공격자로부터도 기록된 대화의 비밀이 보호됨을 증명함 사람이 명세를 검토하고 승인한 뒤 자율 AI 에이전트들이 작성한 약 400만 줄의 증명 을 Lean 커널 이 검사함 검증 대상은 AArch64 Linux용 실행 파일이며, 실제 보안 보장은 실행 환경 모델의 건전성 과 기반 암호 기 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:39.785187+00:00"
+  },
+  {
+    "title": "Mathocalypse Tracker - 수학 난제 100개의 해결 현황과 AI 기여도를 추적하는 서비스",
+    "url": "https://news.hada.io/topic?id=39261&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-19T07:40:22+09:00",
+    "excerpt": "2026년 1월 기준 가장 많이 연구된 수학 난제 100개 중 41개에 증명 공개일이 기록됐으며, 이 중 40개에 AI가 관여함 리만 가설 , 지수 시간 가설, abc 추측, 나비에-스토크스 방정식의 정칙성 등도 해결 목록에 올라 있으며, P 대 NP 문제 는 여전히 미해결 상태임 순위는 zbMATH 데이터베이스에서 1996~2025년 논문의 제목이나 초록에 각 문제가 등장한 횟수를 집계하고, 최근 논문에 더 높은 가중치를 부여해 산정함 증명이나 반증 등 해결 결과를 공개한 시점 을 기준으로 집계하며, 발표만 하고 증명을 공개하지 않은 결과는 제외함 수 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:39.785222+00:00"
+  },
+  {
+    "title": "캐나다 C-22 법안으로 축적될 데이터, 정부가 자체 위협 평가에서 경고한 바로 그 공격 표적",
+    "url": "https://news.hada.io/topic?id=39260&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-19T07:37:22+09:00",
+    "excerpt": "캐나다에서 국왕 재가를 받은 C-22 법안 은 정부가 서비스 제공업체에 수백만 명의 메타데이터를 최대 6개월간 보관 하도록 명령할 수 있게 함 보관 대상에는 사업자가 현재 수집하지 않는 휴대전화와 기지국 간 신호 정보도 포함될 수 있어, 수백만 명의 과거 행적을 추적하는 감시 타임머신 이 될 수 있음 캐나다 사이버보안센터는 Salt Typhoon 해킹 사례를 통해 외국 정부의 지원을 받는 해커들이 통신사의 고객 데이터를 확보해 개인의 위치와 행적을 추적한다고 경고함 법안이 침해 사고 발생 가능성을 높이지 않더라도, 보관하는 데이 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:39.785255+00:00"
+  },
+  {
+    "title": "JPEG 라이브러리 libjpeg-turbo의 미래",
+    "url": "https://news.hada.io/topic?id=39259&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-19T06:48:42+09:00",
+    "excerpt": "AI로 버그 보고가 최소 10배 늘어나면서 유지보수 비용을 감당할 수 없게 된 libjpeg-turbo가 최소 2028년까지 신규 기능 개발을 동결 함 버그 발견과 보고는 빨라졌지만 검증에는 여전히 같거나 더 많은 인력이 필요해, 유지보수 담당자가 최근 6개월간 300시간의 무급 노동 을 부담함 기업들이 업스트림 기능 개발을 의뢰하는 대신 자체 용도에 맞는 AI 생성 포크 를 유지하는 쪽으로 돌아서면서 유료 개발 수입도 위협받고 있음 AI로 버그 검토를 자동화하자는 제안도 나왔으나, 구독료와 학습 비용을 댈 예산이 없고 수백 명의 버그 제보 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:39.785285+00:00"
+  },
+  {
+    "title": "Ask HN: 크리스마스 연휴에 사이버 공격이 폭증할까 봐 걱정되는 분 있나요?",
+    "url": "https://news.hada.io/topic?id=39258&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-19T06:45:42+09:00",
+    "excerpt": "사이버 공격 규모를 사실상 무한히 키울 수 있는 첫 크리스마스처럼 느껴짐 대부분의 서구 국가에서 보안팀이 연휴 동안 최소 인력 으로 운영됨 국가 차원의 공격자나 일반 사이버 범죄자들이 연휴를 틈타 어디까지 제지받지 않고 공격할 수 있을지 시험해 볼까 걱정됨 크리스마스 점심 식사 중에 어김없이 비상 호출 을 받을 생각에 벌써부터 마음이 무거움 평소처럼 “ 새해에 봐요 ” 라고 인사하는 것조차 이번에는 너무 낙관적이지 않을까 내심 불안함 크리스마스 연휴의 보안 공백 공격 규모를 거의 무한히 키울 수 있다고 느끼는 상황 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:39.785321+00:00"
+  },
+  {
+    "title": "영국 국세청, 해킹으로 850만 명의 개인정보를 도난당하고도 당사자에게 알리지 않아",
+    "url": "https://news.hada.io/topic?id=39257&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-19T06:42:41+09:00",
+    "excerpt": "영국 국세청(HMRC)은 2017년 공개된 Oracle WebLogic 취약점 을 뒤늦게 발견하고도 데이터센터 이전이 임박했다는 이유로 패치하지 않았고, 5개월 뒤 공격자가 이를 악용해 침입함 공격자는 콜센터 기록에서 850만 명의 이름과 주소, 통화 일시 를 여러 차례에 걸쳐 빼냈으며, HMRC는 외부 기관이 통보할 때까지 침입을 감지하지 못함 영국 개인정보 보호 감독기관(ICO)은 예방할 수 있었던 사고 라며 HMRC를 견책하고, 2018년부터 2024년까지 개인정보 보호법을 위반했다고 판단함 HMRC는 자체 사고 보고서에서 후속 피싱 공격과 유출 정보 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:39.785351+00:00"
+  },
+  {
+    "title": "Ask HN: HN에도 자체 /meet 페이지가 있어야 할까요?",
+    "url": "https://news.hada.io/topic?id=39256&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-19T04:45:52+09:00",
+    "excerpt": "meet.hn 이 다시 주목받으면서 제작자가 HN 자체에 /meet 페이지를 추가하는 방안을 다시 논의하길 원함 2024년 9월에 dang 에게 문의했을 당시 장기적으로는 이 아이디어에 열려 있다는 답변을 받음 AI 붐 으로 아이디어가 그 어느 때보다 중요해졌고, 좋은 아이디어를 찾으려면 다른 사람과 교류하며 받는 자극이 핵심이라고 봄 새롭고 흥미로운 사람들을 만나는 것도 그 과정의 일부이며, HN에 /meet 이 없다는 이유만으로 세상이 많은 기회를 놓치고 있다고 생각함 Zapier 공동 창업자들은 meet.hn과 비슷한 웹사이트를 통해 서로 만났다 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:39.785394+00:00"
+  },
+  {
+    "title": "Contabo가 털렸다. 피해가 얼마나 크냐고? Contabo도 그게 궁금하다",
+    "url": "https://news.hada.io/topic?id=39255&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-19T04:42:52+09:00",
+    "excerpt": "호스팅 업체 Contabo가 시스템 침입을 탐지한 지 33일 만에 한 고객에게 공격자가 고객의 서버 2대에 접근했을 가능성을 배제할 수 없다고 통보함 포렌식 조사 완료 를 선언한 지 3주 뒤 공격자가 이용했을 수 있는 추가 접근 경로를 발견했다고 알렸지만, 공개 사고 페이지는 여전히 [Resolved] 상태임 해당 고객의 Object Storage 접근 키 는 침입이 시작된 무렵부터 작동하지 않아 35일 연속 백업에 실패했으며, 침입과의 연관성은 확인되지 않음 관리 화면에는 기존 버킷 6개 가 보이지 않는데도 고객 지원 챗봇 ContaBro는 증상이 다른 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:39.785428+00:00"
+  },
+  {
+    "title": "Anna&#039;s Archive 토렌트 스웜 상태 진단 및 분류",
+    "url": "https://news.hada.io/topic?id=39254&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-19T04:39:52+09:00",
+    "excerpt": "ATor 는 Anna's Archive의 토렌트별 스웜 상태와 조각(fragments) 수를 한눈에 확인할 수 있는 대시보드임 목록에 나온 토렌트 300개 모두 상태가 dead 로 표시됨 잡지 컬렉션( aa_magazines )은 111개 토렌트로 구성되며, 토렌트별 조각 수는 2~22개임 Academia.edu 컬렉션( academia_edu )은 189개 토렌트로 구성되며, 토렌트별 조각 수는 1~25개임 각 .torrent 파일명에는 컬렉션 식별자 와 초 단위 UTC 타임스탬프가 포함됨 토렌트 스웜 상태 ATor 는 토렌트별 스웜 상태와 조각 수 , 수치 변동 내역을 컬렉션 이름, 파일명과 함께 표시함 두 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:39.785464+00:00"
+  },
+  {
+    "title": "OpenAI, 실시간 영상을 보면서 동시에 듣고 말하는 GPT-Live-1.2 공개",
+    "url": "https://news.hada.io/topic?id=39253&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-19T03:50:44+09:00",
+    "excerpt": "OpenAI가 사용자의 말을 듣고 답하는 동안에도 카메라 영상이나 공유한 휴대폰 화면 을 계속 볼 수 있는 음성 모델 GPT-Live-1.2 를 공개함 가구를 조립할 때 다음 단계를 안내하거나 요가 자세가 흐트러지는 순간에 먼저 알려 주는 등 화면 변화에 맞춰 피드백 을 줄 수 있음 ChatGPT의 Plus, Pro, Business, Enterprise 사용자는 iOS와 Android에서 실시간 영상과 화면 공유를 쓸 수 있으며, Free와 Go의 기본 음성 모델은 GPT-Live-1.2 Quip 임 개발자는 OpenAI API에서 영상 입력을 활용하고, 사용자가 말을 잠시 멈췄을 때 AI가 얼마나 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:39.785496+00:00"
+  },
+  {
+    "title": "Anna’s Archive 폐쇄의 아이러니",
+    "url": "https://news.hada.io/topic?id=39252&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-19T03:47:44+09:00",
+    "excerpt": "Anna’s Archive 운영진의 서버 접근이 차단되면서 사이트가 문을 닫음. 법 집행 조치로 추정되지만 누가 차단했는지는 밝혀지지 않음 학술 논문을 누구나 무료로 볼 수 있게 하려던 Aaron Swartz 는 최대 징역 35년에 처할 위기에 놓였고, 재판이 시작되기 전 스스로 목숨을 끊음 Meta 는 Llama 학습을 위해 Anna’s Archive에서만 81TB가 넘는 자료를 내려받았으며, 법원은 해당 소송에서 원고 측 논거의 한계를 들어 공정 이용 을 인정함 Anthropic 은 LibGen 자료 이용과 관련해 15억 달러 에 합의했지만, 해당 데이터로 학습한 모델은 여 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:39.785526+00:00"
+  },
+  {
+    "title": "Anthropic의 Rattle - x86 실행 파일까지 정형 검증하는 Rust 스타일 언어",
+    "url": "https://news.hada.io/topic?id=39251&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-19T03:44:43+09:00",
+    "excerpt": "Anthropic이 Rust와 유사한 의존 타입 언어 Rattle 을 공개함. 프로그램이 명세대로 동작하는지 x86-64 Linux 실행 파일 수준까지 정형 검증 할 수 있음 메모리 안전성을 기본으로 검증하며, AnTT 로 함수가 지켜야 할 조건을 기술함. 호출자가 벡터 인덱스의 유효성을 증명하면 실행 중 경계 검사를 생략할 수 있음 컴파일러가 중간 표현(MIR)을 기계어로 바꿔도 동작이 보존됨 을 증명하며, 소스 코드를 MIR로 옮기는 프런트엔드는 정확하다고 가정함 컴파일러, zlib, 레이 트레이서를 검증한 예제를 공개했으며, 자체 예비 측정에서 zlib의 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:39.785557+00:00"
+  },
+  {
+    "title": "Google, 대량 작업과 병렬 에이전트 실행에 최적화한 Gemini Helium 공개",
+    "url": "https://news.hada.io/topic?id=39250&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-19T03:41:43+09:00",
+    "excerpt": "Google이 대량 작업을 빠르게 처리하고 여러 하위 에이전트가 병렬로 일하는 환경에 맞춰 설계한 AI 모델 Gemini Helium 을 공개함 Google에 따르면 기본 추론 설정에서 Gemini Hydrogen의 최고 지능 평가 점수와 동률을 기록하면서 출력 토큰을 40% 넘게 절감 함 Google 내부 코딩 테스트에서 Hydrogen 대비 medium 설정의 추정 비용은 20~30% 감소 했고, xhigh 에서는 한 차례의 코딩 작업을 최대 2배 빠르게 마침 100만 토큰 의 컨텍스트를 지원하며, Gemini API 표준 요금은 100만 토큰당 입력 1.50달러, 출력 7.50달러 임 Gemini 앱에서 여 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:39.785592+00:00"
+  },
+  {
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "source": "Hacker News",
+    "published": "Fri, 18 Dec 2026 23:17:24 +0000",
+    "excerpt": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 160 # Comments: 32",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:46.220010+00:00"
+  },
+  {
+    "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+    "url": "https://arxiv.org/abs/2612.14168",
+    "source": "Hacker News",
+    "published": "Fri, 18 Dec 2026 23:14:46 +0000",
+    "excerpt": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 14 # Comments: 2",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:46.220035+00:00"
+  },
+  {
+    "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+    "url": "https://arxiv.org/abs/2612.28930",
+    "source": "Hacker News",
+    "published": "Fri, 18 Dec 2026 22:32:29 +0000",
+    "excerpt": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 20 # Comments: 0",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:46.220050+00:00"
+  },
+  {
+    "title": "Immich v4.0",
+    "url": "https://immich.app/blog/v4.0.0-release",
+    "source": "Hacker News",
+    "published": "Fri, 18 Dec 2026 21:51:46 +0000",
+    "excerpt": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 130 # Comments: 39",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:46.220062+00:00"
+  },
+  {
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "url": "https://portwatch-vi.xyz/",
+    "source": "Hacker News",
+    "published": "Fri, 18 Dec 2026 21:47:17 +0000",
+    "excerpt": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 177 # Comments: 139",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:46.220075+00:00"
+  },
+  {
+    "title": "Muse Glimmer 1.5",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "source": "Hacker News",
+    "published": "Fri, 18 Dec 2026 21:24:54 +0000",
+    "excerpt": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 263 # Comments: 92",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:46.220088+00:00"
+  },
+  {
+    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "source": "Hacker News",
+    "published": "Fri, 18 Dec 2026 20:56:56 +0000",
+    "excerpt": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 156 # Comments: 57",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:46.220101+00:00"
+  },
+  {
+    "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+    "url": "https://subjective.work/blog/piskuit/en.html",
+    "source": "Hacker News",
+    "published": "Fri, 18 Dec 2026 20:51:03 +0000",
+    "excerpt": "Article URL: https://subjective.work/blog/piskuit/en.html Comments URL: https://news.ycombinator.com/item?id=50957129 Points: 29 # Comments: 1",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:46.220116+00:00"
+  },
+  {
+    "title": "New versions of CockroachDB are going to be closed source",
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "source": "Hacker News",
+    "published": "Fri, 18 Dec 2026 20:50:26 +0000",
+    "excerpt": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 194 # Comments: 122",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:46.220129+00:00"
+  },
+  {
+    "title": "Bongo Cat",
+    "url": "https://bongo.cat/",
+    "source": "Hacker News",
+    "published": "Fri, 18 Dec 2026 20:06:49 +0000",
+    "excerpt": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 112 # Comments: 11",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:46.220140+00:00"
+  },
+  {
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "source": "Hacker News",
+    "published": "Fri, 18 Dec 2026 19:57:18 +0000",
+    "excerpt": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 191 # Comments: 68",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:46.220153+00:00"
+  },
+  {
+    "title": "M 7.1 – East of Hokkaido, Japan",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+    "source": "Hacker News",
+    "published": "Fri, 18 Dec 2026 18:48:12 +0000",
+    "excerpt": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 150 # Comments: 32",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:46.220168+00:00"
+  },
+  {
+    "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "source": "Hacker News",
+    "published": "Fri, 18 Dec 2026 18:20:59 +0000",
+    "excerpt": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 341 # Comments: 68",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:46.220182+00:00"
+  },
+  {
+    "title": "Anna's Archive Torrent Swarm Triage",
+    "url": "https://project-elyx.github.io/ATor/",
+    "source": "Hacker News",
+    "published": "Fri, 18 Dec 2026 18:06:01 +0000",
+    "excerpt": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 840 # Comments: 269",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:46.220194+00:00"
+  },
+  {
+    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "url": "https://github.com/emberian/swarmholler",
+    "source": "Hacker News",
+    "published": "Fri, 18 Dec 2026 18:04:36 +0000",
+    "excerpt": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\" Comments URL: https://news.ycombinator.com/item?id=50954980 Points: 191 # Comme",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-19T00:57:46.220232+00:00"
+  },
+  {
     "title": "Google 데스크톱 검색, 이제 31번째 결과부터 로그인 필수",
     "url": "https://news.hada.io/topic?id=39193&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews",
@@ -2698,305 +2998,5 @@
     "summary": "",
     "keywords": [],
     "collected_at": "2026-12-10T10:04:46.771289+00:00"
-  },
-  {
-    "title": "Show GN: 하루치 - Claude Code 세션, 커밋, 브라우저 기록을 모아 일일 보고로 정리하는 로컬 도구",
-    "url": "https://news.hada.io/topic?id=38658&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-09T14:58:12+09:00",
-    "excerpt": "하루치는 내 컴퓨터에 남은 Claude Code 대화 기록, git 커밋, 크롬 방문 기록을 날짜별로 모아 캘린더에 쌓고, 그날 한 일을 프로젝트별 일일 보고로 정리해 주는 오픈소스 도구예요. 제가 직접 만들어서 매일 쓰고 있어요. Node 22.13 이상이 있으면 아래 명령어 한 줄로 설치 가능해요 npx -y github:Mode1221/haruchi install Node가 없거나 터미널이 낯설면, README의 \"Node가 없거나 터미널이 낯설다면\"에 있는 글을 Claude Code에 붙여 넣으면 대신 설치해 줘요 사용방법 : 날짜 칸을 누르면 정리본과, 그 근거가 된 요청, 커밋, …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:45.194689+00:00"
-  },
-  {
-    "title": "Show GN: hometty - 안드로이드 홈 화면을 터미널로 바꿔주는 런처",
-    "url": "https://news.hada.io/topic?id=38657&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-09T14:50:13+09:00",
-    "excerpt": "안드로이드 홈 런쳐를 GUI가 아니라 터미널로 바꿔주는 CLI 런쳐입니다. T-UI Console Launcher 를 2016년부터 10년째 사용하고 있는데, 7년 가까이 유지보수가 끊겨서 플레이스토어에서도 사라진 지 오래라 LLM으로 새로 작성했습니다. 실제로 BusyBox ash 쉘을 런쳐 안에서 실행하여 앱 이름과 명령을 입력해 실행하는 방식입니다. 자주 쓰는 명령은 alias를 걸어두면 한두 글자만으로 실행할 수 있습니다. 탭 자동완성도 가능합니다. alias cr='chrome' alias kk='카카오톡' alias gf='call 여자친구' cr # Chrome 실행 kk # 카카오톡 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:45.194731+00:00"
-  },
-  {
-    "title": "Australia Post 해킹, 고객 500만 명 데이터에 무단 접근 발생",
-    "url": "https://news.hada.io/topic?id=38655&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-09T14:36:35+09:00",
-    "excerpt": "Australia Post 에서 고객 약 500만 명 과 전현직 직원 33만 5,000명의 데이터에 무단 접근이 발생함 고객의 이름, 주소, 이메일 주소 가 접근 대상에 포함됐으며, 직원 데이터에는 연락처와 생년월일, 일부 급여 정보 등이 포함됐을 수 있음 회사에 따르면 은행 및 신용카드 정보 와 납세자 번호, 여권, 운전면허증 같은 신원 확인 정보는 접근 대상 데이터에 포함되지 않음 회사는 금요일에 해킹을 확인하고 화요일 밤 공개했으며, 확산을 차단했고 운영과 상품 및 서비스에는 영향이 없다 고 밝힘 연방 야당은 공개까지 나흘이 걸린 이유 를 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:45.194762+00:00"
-  },
-  {
-    "title": "Show HN: 파란 Morpho Didius 나비의 가우시안 스플랫",
-    "url": "https://news.hada.io/topic?id=38654&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-09T14:33:35+09:00",
-    "excerpt": "파란 Morpho Didius 나비 를 가우시안 스플랫(Gaussian Splat)으로 구현한 장면을 공개함 장면 학습에는 Postshot 을 사용함 나비를 178개 시점 에서 촬영함 시점마다 약 60장의 이미지 를 포커스 스태킹에 사용함 OpenFocus 에서 이미지를 스태킹함 촬영과 장면 제작 Morpho Didius 는 파란 모르포 나비를 담은 가우시안 스플랫 장면임 촬영은 178개 시점 에서 진행했으며, 시점마다 약 60장 의 이미지를 포커스 스태킹함 이미지 스태킹에는 OpenFocus , 장면 학습에는 Postshot 을 사용함",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:45.194792+00:00"
-  },
-  {
-    "title": "Zig, C, Rust, Go: 어떤 작업에 어떤 언어를 쓸까",
-    "url": "https://news.hada.io/topic?id=38653&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-09T14:02:15+09:00",
-    "excerpt": "언어 선택은 기존 프로젝트, 하드웨어 제약, 보안 요구, 유지보수 기간 에 따라 달라짐. Zig를 자주 선택하더라도 모든 작업의 답으로 삼지는 않음 C 는 기존 C 프로젝트에 코드를 추가하거나 대상 하드웨어가 C 컴파일러만 제공할 때 선택함. 언어 변화가 느려 오랫동안 손대지 않을 프로그램에도 고려함 Rust 는 신뢰할 수 없는 입력을 처리하고 메모리 버그가 보안 문제로 이어질 때 선택함. 가비지 컬렉터 없이도 해제 후 사용을 컴파일 시점에 막는 보장이 빌림 검사기의 추가 부담을 감수할 이유가 됨 Go 는 네트워크 서비스와 복잡한 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:45.194820+00:00"
-  },
-  {
-    "title": "GameStop, 매입가보다 낮은 가격에 비트코인 포지션 전량 정리",
-    "url": "https://news.hada.io/topic?id=38652&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-09T13:32:51+09:00",
-    "excerpt": "GameStop 이 2026년 8~10월 분기에 비트코인 매각과 옵션 결제로 보유분을 모두 처분하며, 5억 달러($500m) 규모의 투자 를 2년도 안 돼 종료함 약 3,858개를 3억 2,870만 달러 에 매각했으며, 역산한 평균 매각가는 개당 약 8만 5,200달러로 매입가보다 거의 20% 낮음 나머지 약 864개는 커버드콜 옵션 결제 를 위해 인도했으며, 이 거래에서는 현금 수입이 발생하지 않음 해당 분기에 옵션 계약 손실과 디지털 자산 관련 이익을 각각 기록했지만, 이 회계 수치만으로는 최초 투자 전체 수익률 을 확정할 수 없음 이번 공시로 잔여 비트코인 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:45.194848+00:00"
-  },
-  {
-    "title": "Ask GN: ai 사용하실 때(특히 코딩 특화 모델) 가이드를 어떻게, 얼마나 활용하시는지 궁금합니다.",
-    "url": "https://news.hada.io/topic?id=38651&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-09T13:09:10+09:00",
-    "excerpt": "이게...각 개인의 노하우를 묻는 거라서 좀 조심스럽긴 합니다만 다른 분들의 생각이나 대안이 궁금해서 질문 올립니다. 최근에 클로드 코드를 사용하면서 계속 제 머리속에 남는 고민 같은 게 생겼거든요. '규칙을 더 빡빡하게 만들어서 모델의 행동에 더 강한 제약을 가하는 방식으로 예측 가능성을 높여야 하나, 아니면 확 풀어서 최대한 할 수 있는 걸 다 하게 만든 후에 결과물을 재조정하는 과정을 반복해야 하나' 하는 고민이요. 어설픈 제 생각에는 후자가 더 맞는 것 같은데... 이게 토큰 비용이 있다보니, 계속 고민만 하고 결 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:45.194877+00:00"
-  },
-  {
-    "title": "한국어권 Vim 사용자 모임 VIMRC 2026 발표자료 공유",
-    "url": "https://news.hada.io/topic?id=38649&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-09T12:21:36+09:00",
-    "excerpt": "한국어권 Vim 사용자 커뮤니티 vim.kr이 2026년 12월 5일 래블업 오피스에서 연 VIMRC 2026의 발표 영상 6편 올해 주제는 \"Vim 주변의 생태계 / CLI 특집\"으로, 터미널·셸·CLI 도구·코딩 에이전트를 다룸 재생목록: https://www.youtube.com/playlist?list=PLaXpx2Jn5O1g 채널: https://www.youtube.com/@vim-kr GitHits로 모범사례 리서치하기 - @kecan0406 에이전트에게 웹 검색을 시키면 반복 호출로 시간과 컨텍스트가 소모되고, 버전이 맞지 않는 문서 위주의 결과가 돌아옴 GitHits는 코딩 에이전트를 오픈소스 생태계에 연결하는 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:45.194902+00:00"
-  },
-  {
-    "title": "오래 다니고 싶은 22살 개발자의 네 번째 회사",
-    "url": "https://news.hada.io/topic?id=38648&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-09T12:16:23+09:00",
-    "excerpt": "열아홉에 첫 회사에 들어갔을 때는 한 회사에 10년 넘게 다니고 싶었습니다. 스물두 살인 지금은 네 번째 회사의 첫 출근을 기다리고 있어요. 새 회사를 앞두고 그동안의 일을 돌아봤습니다. 고객사 DB를 옮기다 새벽에 퇴근한 일, 연구원들이 실제로 쓰는 도구를 만든 일, 마케팅 영상을 찍고 댓글에 답하다 다시 코드를 쓰게 된 일을 담았습니다. 재밌었던 경험과 함께, 일이 안 풀릴 때 다른 사람에게서 이유를 먼저 찾았던 제 모습도 돌아봤어요. 지금이라면 첫 회사에 더 오래 남았을 것 같다는 생각이 들더라고요. 회사를 옮긴 뒤에 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:45.194925+00:00"
-  },
-  {
-    "title": "업스테이지 Solar Mini 4.5 (34B-A3B) AA 종합점수 24.45점, 150B 이하 최상위권",
-    "url": "https://news.hada.io/topic?id=38646&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-09T11:55:11+09:00",
-    "excerpt": "업스테이지의 34B MoE 모델로, 토큰마다 3B만 활성화해 A100 80GB 한 장(FP8)으로 구동 가능함 Artificial Analysis Intelligence Index v5.0.2에서 24.45점을 기록함. 같은 체급의 중국 모델 Qwen4-35B-A3B(24.7)와 0.25점 차이임 Qwen3.8-27B, Inkling 2 Mini(20.1)와 120B 규모의 Nemotron 3.5 Super(13.6)보다 높은 점수임 자체 설계한 하이브리드 어텐션 구조 linear attention 3층과 softmax attention 1층을 묶은 하이브리드 구조임 Solar Delta Attention: gate를 group 단위로 공유해 계산 전체를 GEMM으로 처리함. KDA 공개 커 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:45.194953+00:00"
-  },
-  {
-    "title": "OpenAI, AI로 Exchange·SharePoint 공통 취약점의 영향 범위를 분석하고 공동 대응한 사례 공개",
-    "url": "https://news.hada.io/topic?id=38645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-09T11:02:47+09:00",
-    "excerpt": "Searchlight Cyber 연구원 Adam Kues가 Codex와 OpenAI의 Daybreak 모델을 써서, Microsoft Exchange Server와 SharePoint Server가 함께 쓰는 Windows용 .NET 소프트웨어에서 여러 논리 결함이 이어진 취약점 체인을 발견함 같은 코드를 공유해도 제품마다 쓰는 방식이 달라, 한 제품이 취약하다는 확인만으로는 다른 제품의 위험을 거의 알 수 없었음 여러 버전 설치·설정, 버전별 동작 비교, 영향받는 버전과 설정 확인 같은 조사 작업을 AI가 맡을 수 있는 영역으로 제시 OpenAI는 Codex로 두 제품의 바이너리를 분석하고, 자사 소유 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:45.194978+00:00"
-  },
-  {
-    "title": "암호학계의 절박한 호소: 암호 연구에서 LLM 사용을 제한하는 것은 해롭다",
-    "url": "https://news.hada.io/topic?id=38642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-09T10:34:30+09:00",
-    "excerpt": "AI를 활용한 암호 분석 성과 이후 정부와 AI 기업이 암호 연구용 LLM 접근 제한 을 확대하고 있음. 안전 우려는 정당하지만, 광범위한 제한은 독립적인 공개 암호 연구를 위축시킬 수 있음 암호 설계와 암호 분석은 분리할 수 없음 . 안전성 증명에도 공격 구성이 필요하므로, 암호 해독을 막는 보호 장치가 정상적인 수학 연구와 안전한 프로토콜 설계까지 차단할 수 있음 제한은 단기적으로 취약한 시스템 식별과 대체 암호 설계를 방해하고, 장기적으로 학계의 상대적 연구 생산성 을 떨어뜨려 인력, 연구비, 교육 기반이 함께 줄어드는 악순환을 일으킬 수 있음 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:45.195004+00:00"
-  },
-  {
-    "title": "KpqC 구현, &quot;어느 판&quot;인지부터 확인해야 합니다",
-    "url": "https://news.hada.io/topic?id=38641&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-09T10:10:06+09:00",
-    "excerpt": "KpqC 최종 배포(2026년 1월) 뒤에 네 알고리즘 가운데 세 개의 참조 구현 KAT가 바뀌었습니다. 같은 이름의 'SMAUG-T 구현'이나 'AIMer 구현'이라도 판에 따라 키, 암호문, 서명 가운데 일부가 다르게 나옵니다. 라이브러리를 고르거나 직접 구현할 때 알고리즘 이름만 맞추면, 다른 판을 따르는 쪽과 결과가 어긋날 수 있습니다. 바뀐 것 아래 내용은 KAT 목록을 2026-11-19에 확인한 내용입니다. '최신 참조판'은 각 팀이 가장 나중에 낸 판이라는 뜻이고, 국내 표준화에서 어느 판을 채택할지는 이 글에서 다루지 않습니다. SMAUG-T 1 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:45.195029+00:00"
-  },
-  {
-    "title": "Node.js 2026년 12월 9일 이후 보안업데이트 예정",
-    "url": "https://news.hada.io/topic?id=38640&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-09T10:08:20+09:00",
-    "excerpt": "가장 심각한 문제는 HIGH 라고 하고 2026년 12월 9일 수요일 또는 그 직후에 출시될 예정이라네요. 내용은 아직없습니다. …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:45.195042+00:00"
-  },
-  {
-    "title": "AGI 이후 데이터 분석은 어떻게 될까?",
-    "url": "https://news.hada.io/topic?id=38639&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-09T10:00:04+09:00",
-    "excerpt": "AI가 대부분의 지식 업무를 사람보다 잘하게 된다고 가정하면, 데이터 분석에서 AI가 맡는 일은 분석 실행 → 실험과 의사결정 → 탐구할 질문 선택 으로 넓어질 수 있음 에이전트가 쿼리와 대시보드를 만들면, 사람은 팀마다 다른 지표 정의와 집계 기준을 맞추고 분석을 검증 하는 데 집중함. 가입자 수가 줄었을 때 실제 감소인지, 집계 방식이 바뀐 탓인지 구분할 수 있어야 함 두 번째 단계에서는 에이전트 팀이 가설과 실험을 운영하고 의사결정까지 맡음. 개별 정답 검사 대신 맥락의 일관성과 결론의 신뢰성 을 검증하고, 위험에 따라 권한을 관리해야 함 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:45.195066+00:00"
-  },
-  {
-    "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-    "url": "https://daemonless.io/",
-    "source": "Hacker News",
-    "published": "Wed, 09 Dec 2026 04:05:02 +0000",
-    "excerpt": "Article URL: https://daemonless.io/ Comments URL: https://news.ycombinator.com/item?id=50818260 Points: 13 # Comments: 0",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:57.556907+00:00"
-  },
-  {
-    "title": "Anneal – Formal verification for Rust programs in Lean 4",
-    "url": "https://github.com/google/anneal",
-    "source": "Hacker News",
-    "published": "Wed, 09 Dec 2026 03:30:24 +0000",
-    "excerpt": "Article URL: https://github.com/google/anneal Comments URL: https://news.ycombinator.com/item?id=50818064 Points: 161 # Comments: 52",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:57.556932+00:00"
-  },
-  {
-    "title": "GameStop exits its entire Bitcoin position at below purchase price",
-    "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-    "source": "Hacker News",
-    "published": "Wed, 09 Dec 2026 00:32:14 +0000",
-    "excerpt": "https://investor.gamestop.com/news-releases/news-details/202... Comments URL: https://news.ycombinator.com/item?id=50816784 Points: 214 # Comments: 122",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:57.556946+00:00"
-  },
-  {
-    "title": "After the Lead Detonation in Iowa",
-    "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-    "source": "Hacker News",
-    "published": "Tue, 08 Dec 2026 20:58:32 +0000",
-    "excerpt": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 324 # Comments: 209",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:57.556959+00:00"
-  },
-  {
-    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-    "source": "Hacker News",
-    "published": "Tue, 08 Dec 2026 20:39:37 +0000",
-    "excerpt": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/ Comments URL: https://news.ycombinator.com/item?id=50814250 Points: 135 # Comments: 45",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:57.556972+00:00"
-  },
-  {
-    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "source": "Hacker News",
-    "published": "Tue, 08 Dec 2026 19:57:30 +0000",
-    "excerpt": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 294 # Comments: 108",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:57.556986+00:00"
-  },
-  {
-    "title": "Vega",
-    "url": "https://www.nianticspatial.com/blog/vega",
-    "source": "Hacker News",
-    "published": "Tue, 08 Dec 2026 19:19:10 +0000",
-    "excerpt": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 359 # Comments: 87",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:57.556996+00:00"
-  },
-  {
-    "title": "I am curious about the anti-AI motivations",
-    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-    "source": "Hacker News",
-    "published": "Tue, 08 Dec 2026 18:25:27 +0000",
-    "excerpt": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 80 # Comments: 117",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:57.557008+00:00"
-  },
-  {
-    "title": "Copilot Fusion",
-    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-    "source": "Hacker News",
-    "published": "Tue, 08 Dec 2026 17:50:55 +0000",
-    "excerpt": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 188 # Comments: 113",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:57.557019+00:00"
-  },
-  {
-    "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-    "source": "Hacker News",
-    "published": "Tue, 08 Dec 2026 17:19:39 +0000",
-    "excerpt": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 141 # Comments: 92",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:57.557030+00:00"
-  },
-  {
-    "title": "Frank Miller has died",
-    "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
-    "source": "Hacker News",
-    "published": "Tue, 08 Dec 2026 17:15:28 +0000",
-    "excerpt": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news.ycombinator.com/item?id=50811152 Points: 290 # Comments: 131",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:57.557041+00:00"
-  },
-  {
-    "title": "Nano Banana 3",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    "source": "Hacker News",
-    "published": "Tue, 08 Dec 2026 17:03:55 +0000",
-    "excerpt": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 960 # Comments: 476",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:57.557053+00:00"
-  },
-  {
-    "title": "State of AI, 2026",
-    "url": "https://openrouter.ai/state-of-ai/2026",
-    "source": "Hacker News",
-    "published": "Tue, 08 Dec 2026 17:00:16 +0000",
-    "excerpt": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 398 # Comments: 137",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:57.557063+00:00"
-  },
-  {
-    "title": "The EU is sneaking Chat Control through the backdoor",
-    "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-    "source": "Hacker News",
-    "published": "Tue, 08 Dec 2026 16:59:41 +0000",
-    "excerpt": "Article URL: https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance Comments URL: https://news.ycombinator.com/item?id=50810882 Points: 756 # Comments: 290",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:57.557075+00:00"
-  },
-  {
-    "title": "Life has seven secrets but I can only remember one at a time",
-    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-    "source": "Hacker News",
-    "published": "Tue, 08 Dec 2026 16:36:12 +0000",
-    "excerpt": "Article URL: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can Comments URL: https://news.ycombinator.com/item?id=50810573 Points: 243 # Comments: 89",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-09T06:16:57.557087+00:00"
   }
 ]
