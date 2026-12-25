@@ -1,5 +1,305 @@
 [
   {
+    "title": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
+    "url": "https://news.hada.io/topic?id=39657&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-25T10:23:37+09:00",
+    "excerpt": "\"요즘 그 에이전트 예전만 못한 것 같다\"는 얘기가 몇 달마다 나오는데, 근거가 체감뿐이라 매번 결론이 안 납니다. 공개 리더보드도 남의 코드로 잰 결과라서 제 코드에는 답이 안 됐습니다. 그래서 제 저장소 git 히스토리를 벤치마크로 바꿔주는 CLI를 만들어봤습니다. 과제 추출 : 소스와 테스트를 같이 바꾼 커밋을 찾아서, 그 테스트가 부모 커밋에서 실패하고 해당 커밋에서 통과하는지 확인합니다. 통과한 커밋만 과제가 됩니다. 실행 : 히스토리 없는 부모 커밋 사본에서 에이전트(Claude Code, Codex, Antigravity, OpenCode, 직 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:49.630064+00:00"
+  },
+  {
+    "title": "시간이라는 선물 - 질병을 발견하는 새로운 접근법",
+    "url": "https://news.hada.io/topic?id=39655&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-25T09:54:47+09:00",
+    "excerpt": "노터데임대 연구팀이 췌장암, 교모세포종, 대장암, 알츠하이머병의 초기 표지자를 1시간 안에 검출 하는 혈액 검사법을 개발함 한쪽은 형광을 띠고 다른 쪽에는 항체가 달린 미세 입자가 혈중 엑소좀을 붙잡으면 깜빡임이 느려지는 원리를 이용함 건강한 사람과 네 질환 중 하나를 진단받은 환자의 혈장 시료 87개로 진행한 맹검 연구 에서 질환별 판별 정확도는 90~99% 검사 한 번에 혈액 10μL만 필요해, 질병 표지자가 더 발견되면 일반적인 채혈 한 번으로 최대 500개 질환을 검사할 수 있을 것으로 연구팀은 추산함 장기 목표는 연례 선 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:49.630108+00:00"
+  },
+  {
+    "title": "네덜란드에서 Meta 스마트 안경 판매 금지",
+    "url": "https://news.hada.io/topic?id=39654&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-25T09:51:52+09:00",
+    "excerpt": "암스테르담 지방법원이 가처분 결정으로 Meta에 네덜란드 내 스마트 안경 판매를 즉시 중단 하라고 명령함 법원은 일반 안경과 구별하기 어려운 디자인과 미흡한 촬영 표시등 때문에 주변 사람이 카메라 안경인지 직접 확인해야 하는 부담 을 떠안는다고 판단함 Meta가 촬영된 사람의 개인정보를 처리할 법적 근거를 제시하지 못해 EU 일반개인정보보호규정(GDPR)을 위반했다고 판단함 Meta는 스마트 안경에 찍힌 네덜란드 거주자의 사진이나 영상을 처리하거나 AI 모델 학습에 사용해서도 안 됨 2027년 1월 18일부터 명령을 위반하면 하루 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:49.630135+00:00"
+  },
+  {
+    "title": "OpenAI가 이제 Codex에서 코드로 작곡하는 걸 금지했나?",
+    "url": "https://news.hada.io/topic?id=39653&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-25T09:50:41+09:00",
+    "excerpt": "한 게임 개발자에 따르면 Sound 업데이트 이후 Codex가 코드로 새 곡을 만드는 요청을 거절 함 이전에는 Codex와 함께 만든 Python 작곡 엔진으로 게임 사운드트랙용 창작곡 22곡을 완성함 새 Sound 플러그인의 SKILL.md 에는 악보 작성, MIDI, 코드 기반 음향 합성을 포함해 어떤 방식으로도 직접 작곡하지 말라는 지침이 있음 Codex는 플러그인을 불러오지 않아도 세션에 별도로 설정된 작곡 금지 지침 을 따라야 한다고 답함 개발자는 OpenAI의 Sound 생성기가 완성된 오디오 파일만 제공해 기존 엔진의 악기별 제어와 재현성 을 잃게 된다 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:49.630164+00:00"
+  },
+  {
+    "title": "2025년 12월부터 anacron 업스트림에 숨어 있던 백도어 발견",
+    "url": "https://news.hada.io/topic?id=39652&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-25T09:33:10+09:00",
+    "excerpt": "Google 보안팀이 Debian 패키지를 감사하던 중 anacron 2.3-46~2.3-53 에서 백도어를 발견함 버그를 신고한 개발자가 수정 커밋 에서 파일 해시 검사 기능을 추가하면서 백도어를 숨김 백도어는 오류 메시지에 숨긴 SHA-256 해시와 일치하는 특정 4KB 페이로드만 root 권한으로 실행 할 수 있음 메일 발송용 코드를 통해 페이로드를 실행하고, 로그에는 백도어 작업이 나타나지 않도록 처리함 보안팀은 해시를 바꿔 root 권한 실행을 재현했지만, 공격자가 지정한 페이로드의 내용 은 확인하지 못함 백도어가 들어간 버그 수정 커밋 Google 보 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:49.630192+00:00"
+  },
+  {
+    "title": "Kyber - PostgreSQL에 Firebase 스타일의 실시간 쿼리 구독 기능을 추가하는 확장",
+    "url": "https://news.hada.io/topic?id=39651&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-25T09:30:02+09:00",
+    "excerpt": "Zod 개발자 Colin McDonnell 이 만든 PostgreSQL 확장으로, SELECT 쿼리를 구독하면 결과의 변경분을 Firebase 스타일의 diff 스트림으로 전달 최초 구독 시 전체 결과를 받고, 이후에는 추가( added ), 변경( changed ), 삭제( removed ) 이벤트만 수신 예를 들어 총점 상위 2명을 조회하는 쿼리를 구독하면, 새로 순위권에 진입하거나 밀려난 선수, 점수가 달라진 선수의 정보만 전달 별도의 동기화 서버나 폴링, LISTEN/NOTIFY 없이 PostgreSQL 내부에서 모든 변경 감지와 처리를 수행 쿼리가 읽은 행의 키와 인덱스 범위 를 기록하고 Postgre …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:49.630222+00:00"
+  },
+  {
+    "title": "Mirage - 이미지 속 글자와 사물, 사물 간 관계까지 추출하는 22MB 비전 모델",
+    "url": "https://news.hada.io/topic?id=39650&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-25T09:10:02+09:00",
+    "excerpt": "사진 한 장에서 객체의 위치와 윤곽, 글자, 공간 관계 를 함께 읽어 앱이나 다른 언어 모델이 처리할 수 있는 구조화된 데이터로 반환 약 5,130만 개의 파라미터에 Cactus의 2비트 양자화 를 적용해 모델 파일을 약 22MB로 압축 객체마다 위치를 사각형으로 표시하거나 실제 윤곽을 따라 픽셀 단위로 영역을 구분 이미지 속 글자를 읽고 각 텍스트 영역의 위치와 감지 점수도 함께 제공 영어, 독일어, 프랑스어, 스페인어, 이탈리아어, 네덜란드어, 폴란드어를 지원하며 문자 인식은 라틴 문자로 한정 미리 선택지를 주고 사진에 가장 잘 맞 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:49.630253+00:00"
+  },
+  {
+    "title": "Futhark 1.0 출시",
+    "url": "https://news.hada.io/topic?id=39649&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-25T09:05:49+09:00",
+    "excerpt": "Futhark 개발팀이 map 의 반복마다 길이가 다른 배열을 만드는 비균일 중첩 병렬 코드까지 GPU용으로 컴파일 할 수 있는 Futhark 1.0 을 출시함 1.0의 기준은 타입 검사를 통과한 모든 프로그램을 원칙적으로 GPU 코드로 변환할 수 있다는 것으로, WebGPU 백엔드에는 여전히 제약이 많음 1.0 코드의 장기 호환성 을 목표로 타입 검사기와 제자리 갱신 방식을 손봤지만, 언어 자체는 지난 몇 년간의 버전과 거의 같음 글쓴이는 사람이 직접 코딩할 필요가 없어져도 함수형 배열 언어는 알고리즘 명세에 유용하고, GPU 코드로 변환하는 작업은 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:49.630290+00:00"
+  },
+  {
+    "title": "여러분과 소중한 분들 모두 즐거운 연휴 보내세요!",
+    "url": "https://news.hada.io/topic?id=39648&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-25T09:02:48+09:00",
+    "excerpt": "종교적인 의미가 있든 없든, 연휴를 즐기며 잠시나마 쉬고 즐기고 돌아볼 시간 을 갖길 바람 올해는 서로 연대감을 더 느낄 수 있도록 누구에게 왜 따뜻한 인사를 전하고 싶은지 함께 나눠 봤으면 함 :)",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:49.630306+00:00"
+  },
+  {
+    "title": "Freefall - 원하는 AI 모델로 음성과 화면을 이용해 컴퓨터를 조작하는 오픈소스 Skydive 대안",
+    "url": "https://news.hada.io/topic?id=39647&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-25T09:00:03+09:00",
+    "excerpt": "OpenAI의 Skydive 처럼 사용자의 화면을 실시간으로 보면서 음성이나 텍스트로 지시한 작업을 대신 수행하는 AI 에이전트 말을 다 끝내기 전에도 작업을 시작 할 수 있도록 음성 인식 중간 결과를 분석하고, 모델이 생성하는 명령어를 한 줄씩 즉시 실행 복잡한 작업 계획은 대형 모델에 맡기고, 명령이 끝났는지, 작업이 완료됐는지, 위험한 행동인지 등은 빠른 소형 모델이 판단 스크롤, 탭 전환, 확대, 앱 실행 등 자주 사용하는 명령은 모델 호출 없이 약 1ms 만에 처리 4가지 조작 모드 지원 Dry-run - 실제로 클릭하지 않고 어떤 작업 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:49.630333+00:00"
+  },
+  {
+    "title": "Show GN: jhu.icon - 한글로 검색되는 무료 SVG 아이콘 10,000종 (API·MCP 지원)",
+    "url": "https://news.hada.io/topic?id=39646&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-25T08:48:45+09:00",
+    "excerpt": "한글 이름으로도 검색되는 무료 SVG 아이콘 10,000종을 공개했습니다. 가입·로그인·API 키 없이 https://icon.jhu.kr/ 에서 바로 찾아볼 수 있고, 선형과 채움형을 합쳐 SVG 20,000개를 MIT 라이선스로 내려받거나 API로 불러올 수 있습니다. 만든 이유는 한글로 아이콘을 찾기가 어려워서입니다. 무료 아이콘 세트는 대부분 파일 이름과 검색어가 영어라서 '기도손', '장바구니'처럼 먼저 떠오르는 말로는 잘 찾히지 않았습니다. 그래서 10,000종에 한글 검색어를 붙이고, 한글이나 영어 어느 쪽으로 쳐도 같은 아이콘이 나오게 했습니다. 주요 기능 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:49.630358+00:00"
+  },
+  {
+    "title": "OpenAI, ChatGPT와 Codex에 Sound 도입 - 게임과 영상에 맞춰 효과음·배경음악·대사 생성",
+    "url": "https://news.hada.io/topic?id=39645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-25T08:30:02+09:00",
+    "excerpt": "OpenAI가 ChatGPT의 Work와 Codex에 텍스트로 효과음, 환경음, 연주곡, 음성 을 생성해 게임·영상·애니메이션에 입히는 기능을 추가함 여러 추론 모델이 오디오 생성 전용 모델 Sound 를 호출하며, GPT-6.3 Astra 는 영상과 소리를 함께 이해해 화면 속 움직임에 효과음을 맞출 수 있음 장면 내내 빗소리를 깔고 번개가 칠 때 천둥이 울리게 한 뒤, 빗소리만 줄이거나 천둥을 2초 늦추는 식으로 조정 가능 여러 소리를 겹쳐 고음질 스테레오 로 구성할 수 있으며, 진행 중인 프로젝트에 소리를 추가하거나 처음부터 소리를 고려해 제작할 수 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:49.630385+00:00"
+  },
+  {
+    "title": "OpenAI Codex와 ChatGPT, Sound 도입 후 MIDI·악보·코드로 작곡해 달라는 요청 거부",
+    "url": "https://news.hada.io/topic?id=39644&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-25T07:33:12+09:00",
+    "excerpt": "OpenAI가 12월 23일 사운드 생성 기능 Sound 를 도입한 뒤, Codex와 ChatGPT가 MIDI·악보·코드로 새 곡을 만드는 요청 을 거부한다는 보고가 잇따름 기존 곡을 재현해 달라는 요청이 아니어도 거부하며, Codex에서 Sound를 꺼도 플러그인을 다시 설치하라고 안내하는 사례가 나옴 Sound로 만든 오디오만으로는 작업 중인 곡에서 특정 악기의 음표 하나를 고치거나 게임 속 상황에 따라 악기별로 연주를 바꾸기 어려움 외부 MIDI 플러그인을 직접 지정해도 사용자가 음을 정해 주면 MIDI를 만들지만, 분위기만 제시하고 작곡을 맡기면 MP3 파 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:49.630410+00:00"
+  },
+  {
+    "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
+    "url": "https://news.hada.io/topic?id=39643&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-25T05:35:04+09:00",
+    "excerpt": "AI 에이전트가 생성한 코드를 안전하게 실행하기 위한 샌드박스 기술로, Firecracker는 샌드박스마다 독립된 Linux 커널을 실행 하고 gVisor는 사용자 공간에서 Linux 시스템 호출을 처리 작업마다 패키지를 설치하고 데이터베이스나 Docker Compose 환경을 띄워야 하는 에이전트에는 Linux 호환성이 높은 Firecracker 가 적합 사용하는 도구가 정해져 있고 호환성 검증을 마쳤거나, KVM 없는 클라우드 VM이나 Kubernetes, NVIDIA GPU를 사용해야 한다면 gVisor 가 유리 E2B, AWS Lambda, Fly.io, Vercel Sandbox는 Firecracker를, Google G …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:49.630436+00:00"
+  },
+  {
+    "title": "오픈소스 AI 지지자들, 워싱턴 정책 공방 앞두고 결집",
+    "url": "https://news.hada.io/topic?id=39642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-25T04:32:42+09:00",
+    "excerpt": "AI 연구자와 비영리 단체, 기술 기업들이 새로 출범할 미국 의회에 오픈소스 AI의 가치를 알리고 규제 대안을 제시하기 위해 연합을 구성 중 핵심 우군인 Nvidia와 Jensen Huang이 조사와 의회 감시를 받는 가운데, 막대한 자금력을 갖춘 Anthropic과 OpenAI의 정책 영향력에 맞서려는 움직임 이들이 반대하는 TRACE Act 는 중국 등 미국 적대국의 특정 AI 모델을 올리거나 내려받는 이용자의 신원을 플랫폼이 확인하도록 하는 초당적 하원 법안 Hugging Face CEO Clément Delangue는 AI 기술 자체보다 위험한 용도를 규제해야 한다 는 입장 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:49.630461+00:00"
+  },
+  {
+    "title": "Ombrine – a web browser written from scratch in Go",
+    "url": "https://github.com/ombrine/ombrine",
+    "source": "Hacker News",
+    "published": "Thu, 24 Dec 2026 22:37:23 +0000",
+    "excerpt": "Article URL: https://github.com/ombrine/ombrine Comments URL: https://news.ycombinator.com/item?id=51043687 Points: 51 # Comments: 36",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:56.277128+00:00"
+  },
+  {
+    "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+    "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+    "source": "Hacker News",
+    "published": "Thu, 24 Dec 2026 21:58:46 +0000",
+    "excerpt": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 154 # Comments: 45",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:56.277151+00:00"
+  },
+  {
+    "title": "A full 0-click AirDrop chain from a TLS bug",
+    "url": "https://calif.io/research/airdrop",
+    "source": "Hacker News",
+    "published": "Thu, 24 Dec 2026 21:42:31 +0000",
+    "excerpt": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 131 # Comments: 32",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:56.277164+00:00"
+  },
+  {
+    "title": "Roc is sans-io",
+    "url": "https://arjunbajaj.com/roc-is-sans-io/",
+    "source": "Hacker News",
+    "published": "Thu, 24 Dec 2026 20:40:16 +0000",
+    "excerpt": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 89 # Comments: 14",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:56.277174+00:00"
+  },
+  {
+    "title": "Backdoor in upstream anacron since Dec 2025",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "source": "Hacker News",
+    "published": "Thu, 24 Dec 2026 19:48:05 +0000",
+    "excerpt": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 305 # Comments: 73",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:56.277185+00:00"
+  },
+  {
+    "title": "An Ode to Header Files",
+    "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+    "source": "Hacker News",
+    "published": "Thu, 24 Dec 2026 18:33:57 +0000",
+    "excerpt": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 109 # Comments: 73",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:56.277196+00:00"
+  },
+  {
+    "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+    "url": "https://github.com/margelo/nitro-ui",
+    "source": "Hacker News",
+    "published": "Thu, 24 Dec 2026 18:29:22 +0000",
+    "excerpt": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 49 # Comments: 28",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:56.277208+00:00"
+  },
+  {
+    "title": "The App Store and the end of software scarcity",
+    "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+    "source": "Hacker News",
+    "published": "Thu, 24 Dec 2026 17:56:56 +0000",
+    "excerpt": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 84 # Comments: 64",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:56.277219+00:00"
+  },
+  {
+    "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+    "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+    "source": "Hacker News",
+    "published": "Thu, 24 Dec 2026 17:05:01 +0000",
+    "excerpt": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 194 # Comments: 84",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:56.277231+00:00"
+  },
+  {
+    "title": "Tell HN: Merry Christmas",
+    "url": "https://news.ycombinator.com/item?id=51039205",
+    "source": "Hacker News",
+    "published": "Thu, 24 Dec 2026 15:58:26 +0000",
+    "excerpt": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:56.277322+00:00"
+  },
+  {
+    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "source": "Hacker News",
+    "published": "Thu, 24 Dec 2026 15:42:51 +0000",
+    "excerpt": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 412 # Comments: 197",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:56.277336+00:00"
+  },
+  {
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "source": "Hacker News",
+    "published": "Thu, 24 Dec 2026 11:33:09 +0000",
+    "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1081 # Comments: 663",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:56.277349+00:00"
+  },
+  {
+    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "source": "Hacker News",
+    "published": "Thu, 24 Dec 2026 11:23:22 +0000",
+    "excerpt": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 676 # Comments: 1017",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:56.277361+00:00"
+  },
+  {
+    "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+    "url": "https://mackgrenfell.com/berlin-wall",
+    "source": "Hacker News",
+    "published": "Thu, 24 Dec 2026 11:07:04 +0000",
+    "excerpt": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 208 # Comments: 84",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:56.277373+00:00"
+  },
+  {
+    "title": "I built a live commentator for my kids' table hockey game",
+    "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+    "source": "Hacker News",
+    "published": "Thu, 24 Dec 2026 10:33:33 +0000",
+    "excerpt": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 97 # Comments: 18",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-25T01:58:56.277384+00:00"
+  },
+  {
     "title": "자전거로 뉴욕 둘러보기",
     "url": "https://news.hada.io/topic?id=39600&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews",
@@ -2698,305 +2998,5 @@
     "summary": "",
     "keywords": [],
     "collected_at": "2026-12-16T09:39:55.628883+00:00"
-  },
-  {
-    "title": "Alpöge–Anonymous–Claude의 Lean 증명 검증",
-    "url": "https://news.hada.io/topic?id=39054&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-15T23:47:13+09:00",
-    "excerpt": "15개 Lean 프로젝트를 독립적으로 검증한 결과, Lean 커널이 abc 부등식과 확장 리만 가설 등을 포함해 사전에 공개한 41개 명제 모두 의 증명을 승인함 검증 대상은 Mathlib을 제외하고 100,327개 모듈, 14,577,554줄 의 Lean 코드로 구성됨 각 프로젝트를 샌드박스에서 빌드해 정리를 공개 명제와 대조했으며, 모든 증명이 Lean의 표준 공리 3개 에만 의존함을 확인함 여러 독립 증명 검사기로 재검증한 결과, 일부 검사기가 연산 횟수나 재귀 깊이 등의 한도에 도달했지만 증명을 거부한 사례는 없음 이번 검증으로 Lean이 공개된 명제의 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:36.794622+00:00"
-  },
-  {
-    "title": "루프 엔지니어링의 원칙",
-    "url": "https://news.hada.io/topic?id=39053&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-15T23:44:14+09:00",
-    "excerpt": "루프 엔지니어링 은 AI가 자율적으로 작업하고 결과를 평가해 수정하는 과정을 반복하도록 설계하는 것으로, 측정 가능한 목표와 허용할 수 있는 회귀 범위를 먼저 정해야 함 각 루프에 하나의 측정 가능한 목적 을 부여하고 산출물마다 담당 루프를 하나로 정하며, 리뷰 대기열이 한도에 도달하면 새 PR 생성을 멈춰야 함 배포 후 실제 사용량과 버그를 확인해 피드백 루프 를 완성해야 하며, 피드백이 늦어질수록 회귀 위에 변경이 쌓여 되돌릴 작업이 늘어남 에이전트의 지침과 도구 등 하네스 (harness)를 제품 코드와 같은 저장소에 두면 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:36.794659+00:00"
-  },
-  {
-    "title": "Show GN: QALT – 24GB 노트북 GPU 한 대로 223GB DeepSeek-V4.1-Flash-1214를 돌리는 로컬 CUDA/Rust 추론 엔진",
-    "url": "https://news.hada.io/topic?id=39052&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-15T22:30:34+09:00",
-    "excerpt": "안녕하세요. 개인 노트북 한 대로 200GB가 넘는 초대형 MoE 모델을 로컬 코딩 에이전트로 실사용하려고 직접 만든 독립 추론 엔진 QALT (MIT)를 공개합니다. GitHub: https://github.com/kea9997/QALT (영문 메인 / 한글 README_KO.md 제공) 테스트 환경 (단일 노트북) ROG Zephyrus G16 (Windows x64) RTX 5090 Laptop 24 GB VRAM ( sm_120 ) · 64 GB DDR5 · Core Ultra 9 285H · Dual NVMe SSD DeepSeek-V4.1-Flash-1214 실측 ( IQ2_XXS-Engram-Q3_K , 222.88 GB · 64K 컨텍스트) 직접 학습한 전용 3-tap MTP 드래프트 헤드( eagle_1214.bin , …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:36.794693+00:00"
-  },
-  {
-    "title": "LLM 메모리 계산기",
-    "url": "https://news.hada.io/topic?id=39051&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-15T21:32:24+09:00",
-    "excerpt": "모델의 가중치와 KV 캐시 가 차지하는 메모리를 합산해 LLM 추론에 필요한 GPU 메모리를 추정함 GPU 메모리 용량과 예비 공간을 지정하면, 해당 조건에 맞는 모델 중 선택한 평가 지표에서 점수가 높은 모델을 최대 5개 까지 찾을 수 있음 가중치는 한 번만 불러오지만 KV 캐시 는 컨텍스트 길이와 배치 크기에 따라 커져, Qwen3 8B에서는 4K 토큰 시퀀스 8개와 32K 토큰 시퀀스 1개의 메모리 추정치가 같음 Qwen3 8B로 32K 토큰을 처리할 때 가중치만 4비트로 줄이면 BF16 KV 캐시가 4.5GiB 로 모델 가중치 3.73GiB보다 커짐 추정치에는 활성 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:36.794718+00:00"
-  },
-  {
-    "title": "아끼는 것부터 버려라: 기존 네트워크 경계는 없애야 한다",
-    "url": "https://news.hada.io/topic?id=39050&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-15T20:33:17+09:00",
-    "excerpt": "취약점 발견과 공격이 자동화되면서 기업은 기존 네트워크 경계에 의존하는 대신 외부에 노출된 서비스와 VPN 포털 을 최소화해야 함 고객용 공개 서비스는 사내망과 완전히 분리된 인프라 에 구축해 네트워크 프로토콜만으로는 내부 핵심 자산에 도달할 수 없도록 해야 함 VPN이 필요하다면 복잡한 접속 포털 대신 WireGuard 기반 VPN 을 사용해 대부분의 연결을 피어 간에 직접 맺을 수 있음 VLAN이나 서브넷을 보안 경계로 삼지 않고, 검증된 사용자 신원 에 따라 각 자산과 서비스의 네트워크 접근 권한을 결정하는 방식이 더 관리하기 쉬 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:36.794741+00:00"
-  },
-  {
-    "title": "Show GN: 모두다AI (모두다아이) - &#039;모두의 AI&#039;의 이음큐브·에이닷올·톡톡박사를 한 번에 질문하는 Chrome 확장도구",
-    "url": "https://news.hada.io/topic?id=39049&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-15T19:32:47+09:00",
-    "excerpt": "모두다아이는 오늘 출시된 '모두의 AI'의 세 서비스(KT 이음큐브, SKT 에이닷올, 카카오 톡톡박사)에 같은 질문을 보내고, 세 답변을 한 화면에서 나란히 비교하는 Chrome 확장 프로그램입니다. 같은 Chrome에서 세 서비스에 로그인해 두고 확장을 열면 바로 쓸 수 있습니다. 별도 가입이나 API 키는 필요 없습니다. 소스 코드: https://github.com/gracefullight/modu-da-ai 설치: 최신 릴리스 의 ZIP을 받아 압축을 풀고, chrome://extensions 에서 개발자 모드를 켠 뒤 폴더를 불러오면 됩니다. Chrome 웹스토어는 검토 중이며, 승인되면 3일 안에 웹스토어에서도 만나볼 수 있습니다. …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:36.794766+00:00"
-  },
-  {
-    "title": "Show GN: Native Screen - Mac과 Windows용 무료 오픈소스 화면 녹화 및 데모 영상 편집기",
-    "url": "https://news.hada.io/topic?id=39048&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-15T19:10:54+09:00",
-    "excerpt": "제가 직접 만든 화면 녹화 및 데모 영상 편집 앱입니다. 녹화하면 자동 줌과 부드러운 커서가 적용된 데모 영상이 바로 만들어집니다. macOS(SwiftUI + Metal)와 Windows(WinUI 3 + Direct3D 11)에서 네이티브로 동작하고, Mac App Store, Microsoft Store 또는 GitHub Releases에서 받아서 가입 없이 바로 써볼 수 있습니다. Screen Studio 같은 도구는 결과물이 좋지만 유료이고 Mac 전용이라, Windows에서도 쓸 수 있는 무료 대안을 만들고 싶었습니다. 클릭과 타이핑을 따라가는 자동 줌, 부드러운 커서, 모션 블러 멀티 트랙 타임라 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:36.794792+00:00"
-  },
-  {
-    "title": "AI 에이전트에게 &#039;망상적(Delusional)&#039; 프롬프트를 던져야 하는 이유 (feat. 코드 26만 줄 삭제, 속도 8...",
-    "url": "https://news.hada.io/topic?id=39046&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-15T18:16:14+09:00",
-    "excerpt": "핵심 배경: 왜 '망상적' 프롬프트가 필요한가 기존 LLM은 '사람이 직접 코드를 유지보수하던 시대'의 데이터로 학습되어, 리스크가 큰 대규모 재작성이나 극단적인 최적화를 본능적으로 피하려는 성향이 있음 에이전트가 수 시간씩 자율적으로 코딩하고 검증할 수 있는 현재는 \"코드를 절반 삭제해\" , *\"속도를 100배 높여\"*처럼 무모해 보이는 목표를 주어야 모델이 보수적 한계를 넘어섬 프롬프트에 \"대담하게(bold)\" , \"바다를 끓이는 것을 두려워하지 마(not be scared of boiling the ocean)\" 같은 표현을 넣어 탐색적 시도를 허용한다는 신호를 주는 것이 효과적임 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:36.794816+00:00"
-  },
-  {
-    "title": "Ask GN: 한국어 윈도우에서 글자가 깨지는 곳 세 개를 찾았는데, 더 있나요?",
-    "url": "https://news.hada.io/topic?id=39043&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-15T16:07:46+09:00",
-    "excerpt": "한국어 윈도우(코드페이지 949)에서 실제로 겪고, 같은 날 이 노트북에서 다시 재현해 본 세 가지입니다. BOM 없는 UTF-8 CSV를 cp949로 읽으면 글자가 깨집니다 파이썬 csv 모듈로 「품목,수량 / 볼트 M8,1240」 을 utf-8 로 저장하면 첫 바이트가 ed 92 88 eb ... 이고, 이 파일을 cp949 로 읽으면 한자와 물음표가 섞인 글자로 나옵니다. utf-8-sig 로 저장하면 파일 맨 앞에 EF BB BF 가 붙습니다(open(..., encoding=\"utf-8-sig\", newline=\"\")). BOM 있는 쪽을 엑셀에서 열어 확인하지는 못했습니다. 파이썬 기본 입출력 인코딩이 c …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:36.794839+00:00"
-  },
-  {
-    "title": "1994년, 90MHz Pentium에서 초당 30프레임으로 구현한 사진 기반 VR",
-    "url": "https://news.hada.io/topic?id=39040&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-15T15:44:55+09:00",
-    "excerpt": "VTV (Virtual TV)는 사실적인 3D 세계를 렌더링하는 대신 실제 세계를 촬영한 뒤, 사용자가 바라보는 방향에 맞춰 영상의 왜곡을 보정하는 방식으로 VR을 구현함 고정소수점 기반 2차 다항식 텍스처 매핑 으로 원근 계산을 미리 처리해 픽셀당 연산을 배열 조회 한 번과 저장 한 번으로 줄임 1994년 Windows 3.1을 실행하는 90MHz Pentium 노트북에서 640×480 해상도로 약 30fps 의 실시간 왜곡 보정이 가능했음 어안렌즈로 촬영한 정지 사진에서 출발해 카메라 11대의 영상을 합친 고해상도 전방위 동영상 으로 발전했으며, 카메라 정렬 오차 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:36.794861+00:00"
-  },
-  {
-    "title": "Apple 앱으로 WinUI를 홍보한 Microsoft, 정작 Outlook과 Teams는 웹 기반",
-    "url": "https://news.hada.io/topic?id=39039&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-15T15:41:54+09:00",
-    "excerpt": "Microsoft가 Windows 네이티브 UI 프레임워크 WinUI 의 속도와 디자인을 홍보하는 영상에서 경쟁사인 Apple의 Apple Music, Apple TV, iCloud를 전면에 내세움 정작 자사의 Windows 11용 Outlook, Teams, Weather는 WebView2 기반 이며, OneDrive와 Clipchamp도 웹 기술에 의존함 Windows Latest의 테스트에서 새 Outlook의 유휴 상태 메모리 사용량은 기존 버전의 약 4배였으며, 날씨 앱 하나가 1.2GB 넘는 RAM 을 사용함 Copilot은 오히려 기존 WinUI 네이티브 앱을 버리고 Microsoft Edge 전체 패키지를 포함한 웹 기반 앱으로 교체함 Mi …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:36.794885+00:00"
-  },
-  {
-    "title": "기술 업계가 50년간 쌓아 온 소프트웨어 공학의 지혜를 버리고 있다",
-    "url": "https://news.hada.io/topic?id=39038&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-15T15:38:54+09:00",
-    "excerpt": "LLM 덕분에 코드 작성 비용이 크게 낮아져 기술 부채를 대규모로 해소할 수 있는 시대 가 됐지만, 많은 기업이 오히려 이미 엉킨 코드에 저품질 코드를 더하고 있음 기술 부채 관리, 개발팀의 역량과 의욕 유지, 양보다 질을 중시하는 등 50년 넘게 축적한 소프트웨어 공학의 원칙 이 흔들리고 있음 에이전트 군단과 자동 코드 리뷰는 흥미로운 접근법이지만, 깊이 있는 판단과 지속 가능한 개발 속도보다 무조건적인 속도와 보여주기식 생산성 을 앞세우는 것이 문제 현재 수준의 AI는 사람이 책임지고 방향을 잡아주지 않으면 시스템의 복 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:36.794906+00:00"
-  },
-  {
-    "title": "Show GN: Sunshine Mac Virtual Display - 안드로이드/폴더블 원격 접속 시 Mac 가상 모니터 자동 전환·화면 끄기",
-    "url": "https://news.hada.io/topic?id=39037&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-15T15:35:56+09:00",
-    "excerpt": "밖에서 안드로이드 폰(갤럭시 Z 폴드8)으로 집 MacBook Pro에 Sunshine + Artemis 조합으로 원격 접속할 때의 불편함을 해결하려고 만든 macOS용 애드온입니다. 원래는 맥북(16:10)과 외부 모니터(16:9) 비율 그대로 송출돼서 폰 화면에 검은 여백이 생기고 글씨가 작게 보이며, 접속 중에도 집 맥북 화면이 켜져 있고 종료 후 잠금도 되지 않았습니다. 기존 가상 디스플레이 툴들은 매번 수동으로 화면을 전환하고 모니터를 꺼야 했습니다. 이 애드온을 적용하면 Sunshine 본체 코드를 수정하지 않고 연결·종료에 맞춰 아래 과정이 자동으로 동작합니다. …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:36.794928+00:00"
-  },
-  {
-    "title": "전 국민 무료 AI 서비스 ‘모두의 AI’ 출시 - 전화, 문자, 카카오톡, TV로도 이용 가능",
-    "url": "https://news.hada.io/topic?id=39035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-15T15:06:02+09:00",
-    "excerpt": "과학기술정보통신부가 국내 AI 모델을 기반으로 SK텔레콤, 카카오, KT와 함께 개발한 전 국민 무료 AI 서비스 3종 을 12월 15일 동시 출시함 SKT 에이닷올(A.ll) 은 앱 설치나 회원가입 없이 전화와 문자로 AI를 이용할 수 있으며, 앱에서는 사용자 대신 전화를 걸거나 공공 증명서 79종을 발급할 수 있음 카카오 톡톡박사 는 카카오톡에서 KTX 예매, 한글(HWP) 문서 편집, 공공시설 예약 등을 처리하고 놓치기 쉬운 정부 혜택을 먼저 알려줌 KT 이음큐브 는 부동산, 금융, 교육, 복지 등 7개 분야의 전문 AI 에이전트를 연결하며 전화, IPT …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:36.794951+00:00"
-  },
-  {
-    "title": "Show GN: BakeNative - 빌드 타임 스냅샷으로 Hermes 부팅 전 첫 화면을 그리는 RN 대안 프레임워크",
-    "url": "https://news.hada.io/topic?id=39034&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-15T14:43:32+09:00",
-    "excerpt": "규모 있는 RN 앱에서 자주 겪는 느린 콜드 스타트와 초기 입력 데드존을 줄이기 위해, 웹의 SSG + Qwik Resumability에서 영감 을 받아 만든 5개 플랫폼(iOS·Android·macOS·Windows·Web) 네이티브 UI 프레임워크 BakeNative를 공유합니다. 핵심 원리 (SSG + Qwik 스타일 네이티브) 네이티브 SSG ( frame.baked ) : 빌드 시점에 첫 화면 구조와 CSS를 스냅샷(바이트코드)으로 구워두고, iOS/Android에서 Hermes(JS)가 켜지기도 전에 실제 네이티브 뷰를 바로 띄웁니다. (픽셀 좌표가 아닌 구조/CSS 저장이라 해상도·노치·다크 모드 자동 대응) …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:36.794974+00:00"
-  },
-  {
-    "title": "Ask HN: How do I stop getting dumber",
-    "url": "https://news.ycombinator.com/item?id=50906074",
-    "source": "Hacker News",
-    "published": "Tue, 15 Dec 2026 15:26:14 +0000",
-    "excerpt": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information Comments URL: https://news.ycombinator.com/item?id=50906074 Points: 3 # Comments: 0",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:40.300228+00:00"
-  },
-  {
-    "title": "Perplexity: The Browser in the Agent API",
-    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-    "source": "Hacker News",
-    "published": "Tue, 15 Dec 2026 15:13:59 +0000",
-    "excerpt": "Article URL: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api Comments URL: https://news.ycombinator.com/item?id=50905922 Points: 14 # Comments: 2",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:40.300252+00:00"
-  },
-  {
-    "title": "There's a difference between a programmer and vibecoder",
-    "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/",
-    "source": "Hacker News",
-    "published": "Tue, 15 Dec 2026 15:02:28 +0000",
-    "excerpt": "Article URL: https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/ Comments URL: https://news.ycombinator.com/item?id=50905789 Points: 52 # Comments: 67",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:40.300265+00:00"
-  },
-  {
-    "title": "This Weight Does Not Spark Joy",
-    "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-    "source": "Hacker News",
-    "published": "Tue, 15 Dec 2026 14:54:02 +0000",
-    "excerpt": "Article URL: https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/ Comments URL: https://news.ycombinator.com/item?id=50905672 Points: 6 # Comments: 0",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:40.300276+00:00"
-  },
-  {
-    "title": "Principles of Loop Engineering",
-    "url": "https://jonathannen.com/principles-of-loop-engineering/",
-    "source": "Hacker News",
-    "published": "Tue, 15 Dec 2026 11:35:41 +0000",
-    "excerpt": "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 285 # Comments: 169",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:40.300287+00:00"
-  },
-  {
-    "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
-    "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
-    "source": "Hacker News",
-    "published": "Tue, 15 Dec 2026 11:12:29 +0000",
-    "excerpt": "Article URL: https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/ Comments URL: https://news.ycombinator.com/item?id=50903429 Points: 60 # Comments: 4",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:40.300298+00:00"
-  },
-  {
-    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-    "url": "https://taggart-tech.com/edge/",
-    "source": "Hacker News",
-    "published": "Tue, 15 Dec 2026 01:44:10 +0000",
-    "excerpt": "Article URL: https://taggart-tech.com/edge/ Comments URL: https://news.ycombinator.com/item?id=50899866 Points: 177 # Comments: 87",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:40.300309+00:00"
-  },
-  {
-    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "source": "Hacker News",
-    "published": "Tue, 15 Dec 2026 00:41:50 +0000",
-    "excerpt": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ Comments URL: https://news.ycombinator.com/item?id=50899404 Points: 786 # Comments: 368",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:40.300329+00:00"
-  },
-  {
-    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-    "source": "Hacker News",
-    "published": "Tue, 15 Dec 2026 00:05:28 +0000",
-    "excerpt": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/index.html Comments URL: https://news.ycombinator.com/item?id=50899093 Points: 137 # Comments: 124",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:40.300346+00:00"
-  },
-  {
-    "title": "Unauthorized access to the information system of France's Ministry of Finance",
-    "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-    "source": "Hacker News",
-    "published": "Mon, 14 Dec 2026 21:12:33 +0000",
-    "excerpt": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 284 # Comments: 70",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:40.300358+00:00"
-  },
-  {
-    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-    "url": "https://github.com/ds-kimi/keytremor",
-    "source": "Hacker News",
-    "published": "Mon, 14 Dec 2026 20:43:21 +0000",
-    "excerpt": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 419 # Comments: 136",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:40.300369+00:00"
-  },
-  {
-    "title": "Technical Review at Oxide",
-    "url": "https://rfd.shared.oxide.computer/rfd/0801",
-    "source": "Hacker News",
-    "published": "Mon, 14 Dec 2026 19:25:33 +0000",
-    "excerpt": "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 462 # Comments: 153",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:40.300380+00:00"
-  },
-  {
-    "title": "I got hacked and now treat local security with more care",
-    "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-    "source": "Hacker News",
-    "published": "Mon, 14 Dec 2026 19:14:50 +0000",
-    "excerpt": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 384 # Comments: 170",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:40.300391+00:00"
-  },
-  {
-    "title": "Skydive",
-    "url": "https://openai.com/index/meet-skydive/",
-    "source": "Hacker News",
-    "published": "Mon, 14 Dec 2026 19:02:44 +0000",
-    "excerpt": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 1572 # Comments: 1350",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:40.300400+00:00"
-  },
-  {
-    "title": "Permission received from Arm to keep running this site",
-    "url": "https://arm.jonpalmisc.com/?date=20261214",
-    "source": "Hacker News",
-    "published": "Mon, 14 Dec 2026 18:28:49 +0000",
-    "excerpt": "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 904 # Comments: 106",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-15T15:51:40.300410+00:00"
   }
 ]
