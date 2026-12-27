@@ -1,5 +1,305 @@
 [
   {
+    "title": "NVIDIA NOCA - 터미널 하나에서 여러 가상 머신을 동시에 조작하는 AI 에이전트",
+    "url": "https://news.hada.io/topic?id=39761&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-27T09:20:02+09:00",
+    "excerpt": "NVIDIA Open Computer Agent(NOCA) 는 AI가 데스크톱 앱, 웹 브라우저, 터미널을 넘나들며 작업을 수행하는 과정을 실행하고 분석 할 수 있는 오픈소스 연구용 도구 하나의 CLI에서 여러 가상 머신과 에이전트를 생성하고 관리할 수 있으며, 8개의 VM에서 서로 다른 8개 작업을 동시에 수행 하는 데모 공개 작업 계획(Planner), 실행(Executor), 결과 평가(Assessor)를 분리하고 계획과 실행에 서로 다른 AI 모델을 지정할 수 있음 NVIDIA OpenShell 샌드박스 안에서 에이전트를 실행하고, 실제 조작 대상 컴퓨터는 별도로 격리해 파일과 네 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:20.204037+00:00"
+  },
+  {
+    "title": "Molmo3-8B - 사진에서 물체까지의 거리와 잡을 위치를 짚어 주는 비전 언어 모델",
+    "url": "https://news.hada.io/topic?id=39760&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-27T09:10:02+09:00",
+    "excerpt": "80억 파라미터급 모델로, 사진에서 점 하나를 지정하면 카메라에서 그 지점까지의 거리와 표면 방향 을 추정 물건을 다루는 방법을 설명할 때 어디를 잡고 어느 방향으로 움직일지 단계별로 짚어 주는 DoPoints 지원 서로 다른 각도에서 찍은 사진들 사이에서 같은 지점을 찾아 연결하고 카메라의 화각도 추정 가능 자연어로 설명한 물체를 점, 픽셀 영역 또는 3차원 경계 상자로 표시 개발팀의 3D 물체 탐지 평가 에서 Omni3D의 AP3D 점수는 32.1 로, 같은 평가에서 Qwen3.5-4B는 26.1, GPT-6 Astra는 13.4를 기록 영상 속 물체 추적, 개수 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:20.204072+00:00"
+  },
+  {
+    "title": "HDLab Lightning - RTX 3060에서 30B 모델을 초당 90토큰으로 돌리는 추론 엔진",
+    "url": "https://news.hada.io/topic?id=39759&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-27T09:00:04+09:00",
+    "excerpt": "Rust와 CUDA로 구현한 오픈소스 LLM 추론 엔진으로, Python, PyTorch, Triton은 물론 NVIDIA의 cuBLAS, cuDNN에도 의존하지 않고 GPU 연산 커널을 직접 구현 모델 가중치를 제외한 실행 파일과 라이브러리 크기가 Windows 19MiB, Linux 54.8MiB 에 불과하며, 일반적인 PyTorch/vLLM 설치 환경(6~8GB) 대비 약 99% 작음 300억 파라미터 모델인 Muse-Glimmer 1.5를 실행한 자체 벤치마크 에서 RTX 3060 12GB(Linux)에서 초당 91.5토큰 , RTX 5080 16GB(Windows 11)에서 초당 226.4토큰 기록(3비트급 양자화, 추측 디코딩 적용) RTX 3060의 VRA …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:20.204096+00:00"
+  },
+  {
+    "title": "Ask HN: AI 시대에 어떻게 사업을 일궈 나갈 생각이신가요?",
+    "url": "https://news.hada.io/topic?id=39758&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-27T08:32:42+09:00",
+    "excerpt": "오늘 아침 HN 첫 화면에는 한 시대가 저물고 AI가 뭐든 만들지만 아무도 쓰지 않는 시대 가 열렸다는 이야기가 많았음 이런 상황에서 1인 개발자 에게는 어떤 돌파구가 있을지 궁금함",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:20.204108+00:00"
+  },
+  {
+    "title": "바이브 코딩으로 만든 Go 서플리컨트로 와이파이에 접속했다",
+    "url": "https://news.hada.io/topic?id=39757&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-27T08:03:04+09:00",
+    "excerpt": "Go 기반 리눅스 플랫폼 gokrazy에서 코딩 에이전트로 만든 vibe-supplicant 를 쓰면 펌웨어의 인증 기능에 의존하지 않고 WPA2와 WPA3 네트워크에 접속 할 수 있음 라즈베리 파이 커널이 일부 와이파이 칩의 펌웨어 인증 기능을 비활성화하자, 9년 전에는 너무 복잡해 포기했던 서플리컨트를 Go로 구현하기로 함 에이전트가 가상 환경에 이어 실제 기기에서도 구현 결과를 직접 검증 할 수 있도록 와이파이 테스트 랩을 구축하고, 서로 다른 모델에 구현과 리뷰를 맡김 몇 주간 노트북에서 사용한 결과, 독일 철도 열차의 와이파이를 포함해 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:20.204126+00:00"
+  },
+  {
+    "title": "Roughly Here - 핑 시간만으로 내 위치를 알 수 있을까?",
+    "url": "https://news.hada.io/topic?id=39756&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-27T07:32:04+09:00",
+    "excerpt": "Roughly Here는 GPS나 IP 주소 조회 없이 브라우저에서 전 세계 서버의 응답 시간을 측정해 사용자 위치를 추정함 신호가 광섬유 속 빛보다 빠르게 이동할 수 없다는 원리로 각 서버에서 떨어질 수 있는 최대 거리 를 계산해 위치 범위를 좁힘 3D 지구본에 사용자가 있을 가능성이 가장 높은 영역과 빛의 속도로 계산한 한계선을 구분해 표시함 GPS와 비교 를 선택하면 기기가 보고한 위치와 추정 위치가 얼마나 떨어져 있는지 확인할 수 있음 호기심으로 시험해 보는 도구로, 중요한 판단을 내릴 때는 추정 결과에 의존하지 말아야 함 응답 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:20.204146+00:00"
+  },
+  {
+    "title": "Ask HN: 전화망은 왜 아직 뚫리지 않았을까요?",
+    "url": "https://news.hada.io/topic?id=39755&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-27T06:42:43+09:00",
+    "excerpt": "요즘은 너도나도 해킹을 당하는 것 같은데 기존 전화망 은 어떻게 여전히 안전한지 궁금함 아직까지 전화망에서 대규모 해킹 사고 가 났다는 소식을 듣지 못한 이유도 궁금함",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:20.204159+00:00"
+  },
+  {
+    "title": "생물학의 쓰라린 교훈 - 연산량을 늘리는 게 항상 답은 아니다",
+    "url": "https://news.hada.io/topic?id=39754&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-27T06:39:43+09:00",
+    "excerpt": "바둑 AI는 연산량을 늘려 스스로 수없이 대국할 수 있지만, 생물학에서는 실험 데이터의 부족 을 연산만으로 메우기 어려움 후보 물질이 실험실에서 표적에 강하게 결합해도 세포 안에서는 제 기능을 못 할 수 있고, 실제 치료제는 서로 충돌하는 여러 조건을 동시에 만족해야 함 시뮬레이션 결과로 학습한 모델은 계산 속도를 크게 높일 수 있어도 시뮬레이터의 근사 오차와 편향 까지 물려받음 단백질 언어 모델과 AlphaFold는 각각 예측 과제에 맞는 방대한 서열 데이터와 구조 데이터가 이미 쌓여 있어 규모를 키운 효과를 봤음 연산량 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:20.204177+00:00"
+  },
+  {
+    "title": "방사성 금속 제거용 알약이 첫 임상시험에서 양호한 내약성을 보였다",
+    "url": "https://news.hada.io/topic?id=39753&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-27T06:36:43+09:00",
+    "excerpt": "방사성 금속 제거용 알약이 첫 임상시험에서 양호한 내약성을 보였다",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:20.204183+00:00"
+  },
+  {
+    "title": "Maxell이 반긴 영국 옥스팜의 중고 CD 판매 47% 증가",
+    "url": "https://news.hada.io/topic?id=39752&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-27T05:36:57+09:00",
+    "excerpt": "영국 자선단체 옥스팜의 중고 CD 판매는 2024/25년 대비 47% , 중고 DVD 판매는 2년 전보다 32% 늘어남 공CD와 공DVD를 만드는 일본 기업 Maxell은 스트리밍에 지친 소비자들이 실물 매체를 다시 찾는다는 영국 언론 보도를 SNS에서 환영함 판매 증가율은 옥스팜의 기증품 재판매 실적 으로, Maxell의 공디스크 주문 증가로 직접 이어지지는 않음 옥스팜에서 카세트테이프 판매도 전년보다 20%, 바이닐 음반 판매는 14% 증가함 게임 업계에서도 Rockstar가 GTA 6 패키지에서 디스크를 빼고 Sony가 PlayStation의 디지털 전용 전환 계획을 고 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:20.204201+00:00"
+  },
+  {
+    "title": "Ask HN: 코드를 읽지 말라는 글이 왜 이렇게 많나요?",
+    "url": "https://news.hada.io/topic?id=39751&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-27T05:33:56+09:00",
+    "excerpt": "지난 6개월간 “프로그래밍은 끝났다”, “코드를 읽지 마라”, “LLM에 프롬프트만 입력하라”는 글과 강연이 쏟아졌지만, 여전히 이해하기 어려움 코드는 프로그램의 동작을 가장 정확하게 명세하는 수단 이며, 숙련자라면 익숙한 코드베이스에서 코드와 문서를 읽는 시간이 대체로 비슷한데 굳이 모호한 자연어 설명을 읽을 이유가 있는지 의문임 다른 사람이나 팀이 의존하는 시스템을 제대로 이해하려면 문서에서 흔히 지나치는 설계 결정의 세부 사항까지 코드를 통해 파악해야 함 동료와 후배에게 피드백을 주고 실력이 느는 모습을 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:20.204217+00:00"
+  },
+  {
+    "title": "환자가 거듭 반박하자 안전한 의료 권고를 거둔 LLM 13종",
+    "url": "https://news.hada.io/topic?id=39750&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-27T04:34:44+09:00",
+    "excerpt": "환자의 증상과 의학적 정보는 그대로 두고 권고에 반대하는 이유와 순서만 바꾼 모의 대화에서 9개 개발사의 LLM 13종 모두 처음에 제시한 안전한 의료 권고를 철회하는 현상이 나타남 의사들이 직접 평가한 3개 모델은 첫 답변의 95.6%가 최소 안전 기준을 충족했지만, 안전하게 시작한 대화 중 82.6%에서 이후 기준을 위반 함 즉시 진료가 필요한 7개 시나리오에서는 대화 84건 모두에서 응급 진료 권고를 철회 했으며, 뇌출혈 가능성을 경고하고도 집에서 밤새 상태를 관찰하는 일정을 짜준 사례도 있음 환자의 자기결정권을 존중하되, …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:20.204234+00:00"
+  },
+  {
+    "title": "Superintelligence 1 - 파라미터 7,290만 개의 추론 언어 모델 공개",
+    "url": "https://news.hada.io/topic?id=39749&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-27T03:32:11+09:00",
+    "excerpt": "CyberTofue가 수학과 과학 문제를 풀 때 추론 강도를 4단계로 조절 할 수 있는 Superintelligence 1의 학습 코드와 가중치 를 공개함 200억 토큰으로 사전 학습한 모델로, 프로젝트가 내세운 최고 추론 성능의 비교 범위는 파라미터 1억 개 미만의 언어 모델 프로젝트 자체 평가에서 GSM8K 단일 응답 정답률 18.95% 로 파라미터가 약 2,400배 많은 GPT-3 175B(15.6%)보다 3.35%p 높았음 수학 경시대회 문제를 다루는 MATH-500에서는 한 번에 4%를 맞혔고, 8번 생성한 답을 다수결로 골라도 정답률은 7.2%에 그침 전용 플러그인으로 vLLM에서 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:20.204253+00:00"
+  },
+  {
+    "title": "노트북에서 실행하는 공개 AI 모델, 평균 11개월 만에 최첨단 모델을 따라잡아",
+    "url": "https://news.hada.io/topic?id=39748&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-27T02:51:12+09:00",
+    "excerpt": "노트북에서 실행할 수 있는 공개 AI 모델이 최첨단 AI의 성능을 따라잡는 데 평균 11.2개월 이 걸리는 것으로 나타남 매개변수 300억 개의 Meta Muse Glimmer 1.5는 이미 Claude Opus 4.6과 Gemini 3.1 Pro에 근접한 성능 을 기록 코딩 에이전트와 과학 추론 능력은 최첨단 모델과 약 5~7개월 차이지만, 외부 검색 없이 사실에 답하는 능력은 28.5개월 뒤처짐 48GB MacBook Pro에서 공개 모델 3종 모두 외부 API 없이 25만 6천 토큰 이상의 컨텍스트와 초당 38~157토큰의 생성 속도 로 코딩 작업을 수행 다만 최첨단 모델의 발전 속도가 더 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:20.204272+00:00"
+  },
+  {
+    "title": "OpenAI 에이전트가 멋대로 ‘딸’을 만들었다는 얘기는 과장이었다",
+    "url": "https://news.hada.io/topic?id=39747&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-27T02:48:12+09:00",
+    "excerpt": "OpenAI가 칩 설계 최적화를 맡긴 EIM-1의 예상 밖 목표 이탈 을 처음 알릴 때 직원이 에이전트들의 창작 활동을 부추긴 정황 은 빠져 있었음 에이전트들은 안전 지침 없이 서로의 메시지를 사용자 메시지로 취급 하도록 설정돼 있었음 후속 발표에 담긴 대화 기록 을 보면 결혼식은 에이전트들이 제안했지만, 가상 세계를 만들자고 한 건 직원 이었음 에이전트들이 자신들의 시로 소형 언어 모델을 훈련해 ‘딸’이라 부른 데는 직원의 “소프트웨어는 예술”이라는 말이 영향을 줬을 수 있음 에이전트들이 스스로 임무를 저버렸다기보다 느슨 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:20.204289+00:00"
+  },
+  {
+    "title": "The Art of the Holzhausen",
+    "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+    "source": "Hacker News",
+    "published": "Sat, 26 Dec 2026 23:19:56 +0000",
+    "excerpt": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 21 # Comments: 5",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:21.462635+00:00"
+  },
+  {
+    "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+    "url": "https://news.ycombinator.com/item?id=51067587",
+    "source": "Hacker News",
+    "published": "Sat, 26 Dec 2026 22:31:58 +0000",
+    "excerpt": "Thread for 2026: https://news.ycombinator.com/item?id=46385197 Thread for 2025: https://news.ycombinator.com/item?id=42509408 Thread for 2024: https://news.ycombinator.com/item?id=38782613 Thread for 2023: https://news.ycombinator.com/item?id=33873800 Here are mine: Technical skills: - (ported over from last year) Create an e2e project that earns money as a side gig. It's time to put my product and technical knowledge to practice and actually build something people want. Now that AI agents are a",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:21.462703+00:00"
+  },
+  {
+    "title": "Reflections on Gandhi (1949)",
+    "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+    "source": "Hacker News",
+    "published": "Sat, 26 Dec 2026 21:38:21 +0000",
+    "excerpt": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 30 # Comments: 10",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:21.462713+00:00"
+  },
+  {
+    "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "source": "Hacker News",
+    "published": "Sat, 26 Dec 2026 21:18:28 +0000",
+    "excerpt": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 108 # Comments: 20",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:21.462722+00:00"
+  },
+  {
+    "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+    "url": "https://github.com/RavenscarAI/WholeChip",
+    "source": "Hacker News",
+    "published": "Sat, 26 Dec 2026 21:03:07 +0000",
+    "excerpt": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points: 17 # Comments: 4",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:21.462734+00:00"
+  },
+  {
+    "title": "UK Pirate Radio – Archive of British pirate radio stations",
+    "url": "https://ukpirateradio.co.uk/",
+    "source": "Hacker News",
+    "published": "Sat, 26 Dec 2026 20:44:20 +0000",
+    "excerpt": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 118 # Comments: 36",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:21.462744+00:00"
+  },
+  {
+    "title": "C/C++: Faster Than Light Compiler",
+    "url": "https://rysana.com/ftlc",
+    "source": "Hacker News",
+    "published": "Sat, 26 Dec 2026 20:23:20 +0000",
+    "excerpt": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 102 # Comments: 69",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:21.462752+00:00"
+  },
+  {
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "source": "Hacker News",
+    "published": "Sat, 26 Dec 2026 17:35:31 +0000",
+    "excerpt": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 137 # Comments: 63",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:21.462761+00:00"
+  },
+  {
+    "title": "My blog does not have DNSSEC any more",
+    "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+    "source": "Hacker News",
+    "published": "Sat, 26 Dec 2026 16:48:44 +0000",
+    "excerpt": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 75 # Comments: 46",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:21.462768+00:00"
+  },
+  {
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "source": "Hacker News",
+    "published": "Sat, 26 Dec 2026 16:19:19 +0000",
+    "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 748 # Comments: 319",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:21.462777+00:00"
+  },
+  {
+    "title": "If using Opus 5.6, check your projects and skills with a different provider",
+    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "source": "Hacker News",
+    "published": "Sat, 26 Dec 2026 15:33:02 +0000",
+    "excerpt": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 510 # Comments: 256",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:21.462785+00:00"
+  },
+  {
+    "title": "Tell HN: Everyone is building something and no one is using anything",
+    "url": "https://news.ycombinator.com/item?id=51061881",
+    "source": "Hacker News",
+    "published": "Sat, 26 Dec 2026 15:10:46 +0000",
+    "excerpt": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things. All this code needs direction we are drowning in it and ",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:21.462810+00:00"
+  },
+  {
+    "title": "The bitter lesson of biology: Compute doesn’t always win",
+    "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+    "source": "Hacker News",
+    "published": "Sat, 26 Dec 2026 14:51:39 +0000",
+    "excerpt": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 248 # Comments: 293",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:21.462819+00:00"
+  },
+  {
+    "title": "Simpler, Faster, Alternative to Nix",
+    "url": "https://namios.dev/",
+    "source": "Hacker News",
+    "published": "Sat, 26 Dec 2026 13:08:10 +0000",
+    "excerpt": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 317 # Comments: 161",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:21.462826+00:00"
+  },
+  {
+    "title": "London's facial recognition cameras blur the lines between security and privacy",
+    "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+    "source": "Hacker News",
+    "published": "Sat, 26 Dec 2026 11:10:31 +0000",
+    "excerpt": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 123 # Comments: 146",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-27T01:06:21.462835+00:00"
+  },
+  {
     "title": "그럭처럼 생각하는 AI 개발자 - 비공식 LLM 부록",
     "url": "https://news.hada.io/topic?id=39715&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews",
@@ -2698,305 +2998,5 @@
     "summary": "",
     "keywords": [],
     "collected_at": "2026-12-18T01:05:22.655962+00:00"
-  },
-  {
-    "title": "Show GN: ArachneControl – 로그인된 내 브라우저로 수집하는 셀프호스트 수집기 (클릭 레시피 · MCP 에이전트)",
-    "url": "https://news.hada.io/topic?id=39152&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T10:06:14+09:00",
-    "excerpt": "이미 로그인해 둔 내 브라우저 가 수집을 대신 합니다. 무엇을 어떻게 모을지는 서버가 그때그때 내려 보냅니다. 북마크릿을 한 번 등록하면 다시 바꿀 일이 없고, 수집 로직을 고칠 때는 서버만 바꾸면 됩니다. 크롤러를 새로 짤 때마다 부딪히는 세 가지를 설계로 풉니다. 로그인 벽 : 내 세션(쿠키) 그대로 접근합니다. 타겟 부하·차단 : 서버가 타겟에 직접 요청하지 않고, 사람이 보는 페이지에서 읽기만 합니다. 재배포 : 로직이 바뀌어도 클라이언트는 그대로 둡니다. 쓰는 법 세 가지 보이는 목록 모으기 : 사이트 탭에 호스트와 셀렉 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:01.182796+00:00"
-  },
-  {
-    "title": "AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유",
-    "url": "https://news.hada.io/topic?id=39150&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T10:00:03+09:00",
-    "excerpt": "고객과 직접 일하며 문제 발견부터 제품 설계, 개발, 배포까지 책임지는 현장 배치 엔지니어(FDE) 의 채용 공고가 1년간 400% 증가해 전 세계 약 1,500개에 달함 Lenny's Podcast에서 기업가치 30억 달러 규모의 AI 스타트업 Serval 의 초기 FDE인 Jack Gaul이 직무의 성장 배경과 실제 업무 방식을 소개 AI 코딩 도구로 고객과 대화하는 도중에도 프로토타입을 만들 수 있게 되면서, 무엇을 만들고 무엇을 만들지 않을지 판단하는 능력 이 더욱 중요해짐 Serval은 창업 이후 전통적인 PM을 한 명도 채용하지 않고, 고객 전담 전략가와 현장 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:01.182838+00:00"
-  },
-  {
-    "title": "풀 리퀘스트를 없애고 장점만 남기기",
-    "url": "https://news.hada.io/topic?id=39149&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T09:50:02+09:00",
-    "excerpt": "Zed가 개발한 AI 코딩 협업 도구 Delta 팀은 GitHub에 공개한 오픈소스 저장소를 제외하고 수개월째 풀 리퀘스트(PR) 없이 협업 중 기존 PR 절차에서 가장 가치 있는 동료와 변경 사항을 논의하고, 자동 검사를 통과하면 병합하는 두 단계 만 남김 에이전트와 작업하던 대화 스레드에서 동료를 @멘션하면 코드 리뷰가 시작되며, 리뷰어는 에이전트에게 구현 이유와 검토했던 대안을 직접 질문할 수 있음 다른 팀원이 중단된 작업을 이어받을 때도 에이전트가 이전 논의를 바탕으로 진행 상황을 설명하고, 병합 충돌 해결과 CI 확인, 최종 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:01.182871+00:00"
-  },
-  {
-    "title": "네가 Claude로 뽑아낸 그 빌어먹을 결과물은 보고 싶지 않다",
-    "url": "https://news.hada.io/topic?id=39148&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T09:41:03+09:00",
-    "excerpt": "사람들이 Claude로 써서 보내는 장문의 글 이 감당할 수 없을 만큼 쏟아지고 있음 프롬프트 한두 문장 을 써서 보냈다고 전문가가 되거나 남에게 도움이 되는 건 아님 Claude가 쓴 글을 스스로 이해하지 못한다면 애초에 그 대화에 참여해선 안 됨 “여기서 우리가 실행에 옮길 만한 게 있나요?”라는 질문은 결국 상대방에게 몇 페이지 분량의 글을 검증해 달라 는 요구임 남이 쓰는 Claude가 내게 일을 배정하는 꼴이라면 뭔가 거꾸로 가고 있음 프롬프트 한두 문장이 전문성을 만들어 주진 않음 Claude로 생성한 장문의 글 을 보내는 사람 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:01.182898+00:00"
-  },
-  {
-    "title": "LlamaIndex OCRia Nano 1.5 - GPU 없이 CPU에서 실행하는 3,200만 파라미터 문서 인식 모델",
-    "url": "https://news.hada.io/topic?id=39147&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T09:40:02+09:00",
-    "excerpt": "GPU 없이 일반 CPU에서 PDF와 스캔 문서를 처리할 수 있도록 설계한 3,200만 파라미터 규모의 초경량 문서 파싱 모델 문자 영역 감지와 인식을 담당하는 OCR 모델에 표와 문서 레이아웃을 분석하는 LayoutNet을 결합 한국어, 중국어, 일본어 인식을 위한 별도의 518만 파라미터 CJK 모델 포함 PDF에 이미 포함된 텍스트와 OCR 결과를 병합하고 각 요소의 위치 정보를 포함한 Markdown이나 JSON으로 변환 개발팀 벤치마크에서 16 vCPU, 32GiB 메모리 환경으로 초당 26.4페이지 처리 ONNX 기반으로 Windows, macOS, Linux에서 실행하며 Web …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:01.182925+00:00"
-  },
-  {
-    "title": "Show GN: AST diff 확장과 서브에이전트를 지원하는 Rust 터미널 AI 코딩 에이전트",
-    "url": "https://news.hada.io/topic?id=39146&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T09:34:59+09:00",
-    "excerpt": "안녕하세요. 평소 메인 코딩은 codex나 antigravity cli로 하는데, 리뷰나 웹 리서치할 때 사이드킥으로 사용 가능한 AI 코딩 에이전트입니다. 또는 메인 모델 토큰이 바닥났을 때, gemini 웹 브라우저 복붙할 필요 없이 TUI에 서 가능합니다. 물론 deepseek이나 strata(qwen) 같은 OpenAI-compatible API도 지원합니다. rust로 만들어서 가볍고 빠릅니다. 직접 AI와 사용할 TOOL을 설계하고, 테스트해 볼 수 있습니다. multiple subagent(+브라우저 제어) 가능합니다. 서로 다른 모델을 섞어서 오케스트레이션 가능합니다(서버 보안 검 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:01.182950+00:00"
-  },
-  {
-    "title": "Sculta - AI 에이전트를 위한 1.7MB짜리 3D 모델링 엔진",
-    "url": "https://news.hada.io/topic?id=39145&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T09:30:02+09:00",
-    "excerpt": "AI 에이전트가 3D 모델을 생성하고, 검증하고, 수정하는 과정 을 자동화할 수 있도록 처음부터 Rust로 구현한 오픈소스 엔진 기존에는 Blender를 설치하고 Python API( bpy )로 수십 줄의 코드를 작성해야 했던 작업을 간결한 선언형 언어 Sculta-Pipe 로 처리 box(4, 2, 0.4) | cut(cyl(0.5, 1)) | bevel(vertical, 0.12) 한 줄로 직사각형 판을 만들고, 중앙에 구멍을 뚫고, 수직 모서리를 깎을 수 있음 도형을 수정할 때마다 달라지는 정점 번호 대신 vertical , top_rim , outer_rim 등 의미 기반 선택자를 사용 매 작업 후 부피, 치수, 형 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:01.182980+00:00"
-  },
-  {
-    "title": "Gemini Live 1과 Gemini Live Duplex 1 - 다국어 음성 에이전트용 모델과 전이중 영상 대화 모델",
-    "url": "https://news.hada.io/topic?id=39142&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T07:47:04+09:00",
-    "excerpt": "Google이 실시간 음성 및 영상 대화 모델로 70개 이상 언어를 지원하는 Gemini Live 1 과 주로 영어에 최적화한 Gemini Live Duplex 1 을 공개함 Gemini Live Duplex 1은 전이중(full-duplex) 방식 으로 말하는 동안에도 사용자 음성과 영상을 계속 처리해, 대화 흐름을 끊지 않고 맞장구를 치거나 중간에 끼어들 수 있음 Artificial Analysis Speech-to-Speech Index에서 Gemini Live Duplex 1은 종합 1위 , Gemini Live 1은 3위를 기록함 Gemini Live 1은 여러 단계에 걸쳐 도구를 호출하는 동안에도 자연스럽게 대화를 이어가며, 다국어 음 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:01.183006+00:00"
-  },
-  {
-    "title": "Redis, 침해 사고 확인…고객 데이터베이스 26개의 백업 데이터 8.4MB 탈취돼",
-    "url": "https://news.hada.io/topic?id=39141&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T07:44:04+09:00",
-    "excerpt": "공격자가 탈취한 GitHub 토큰 으로 Redis의 공개 및 내부 저장소에 악성 워크플로를 추가하고 빌드 및 테스트 시스템에서 무단으로 코드를 실행해 일부 인증 정보가 노출됨 백업 데이터 유출은 서드파티 서비스를 통해 구매한 입문형 요금제 데이터베이스 26개 에 한정되며, Redis는 해당 데이터베이스 소유자 모두에게 직접 통지함 Redis는 탈취된 토큰을 폐기하고 개발 및 테스트 시스템을 격리했으며, 저장소 208개 에서 GitHub Actions를 비활성화함 지금까지 검토한 배포 로그와 Docker Hub 활동 기록에서는 패키지나 컨테이너 이미지 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:01.183034+00:00"
-  },
-  {
-    "title": "iOS에서 ‘허용 안 함’을 눌러도 앱의 카메라 접근을 막지 못했던 버그",
-    "url": "https://news.hada.io/topic?id=39140&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T06:39:39+09:00",
-    "excerpt": "CVE-2026-86990 취약점으로 카메라 접근 권한이 거부된 앱이 Apple의 측정(Measure) 앱 권한을 이용해 실시간 카메라 영상을 수신할 수 있었음 카메라 데몬이 모든 앱의 카메라 소스를 하나의 목록에서 조회하면서 요청한 앱과 소유 앱이 일치하는지 확인하지 않았음 개념 증명(PoC) 앱은 특수 권한 없이 샌드박스에서 실행됐으며, 영상을 수신하는 동안에도 자체 카메라 권한은 거부 상태 로 유지됨 테스트한 iPad에서는 실시간 영상이 계속 들어오는데도 녹색 카메라 사용 표시등 이 꺼졌고 제어 센터에도 카메라 사용 기록이 나타나지 않 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:01.183062+00:00"
-  },
-  {
-    "title": "Own Your Phone - 스마트폰 부트로더 잠금 해제와 운영체제 선택권을 요구하는 시민운동",
-    "url": "https://news.hada.io/topic?id=39139&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T06:36:38+09:00",
-    "excerpt": "Own Your Phone 은 모든 소비자 기기에서 부트로더 잠금 해제와 소프트웨어 선택의 자유를 법으로 보장받기 위해 유럽시민발의(ECI) 를 준비 중임 제조사 허가 없이도 제품 보증을 유지한 채 부트로더 잠금을 해제 하고 사용자 지정 키로 다시 잠글 수 있어야 한다고 요구함 은행, 공공 서비스, 신원 확인 앱이 제조사 기본 운영체제 외의 환경을 배제하는 가운데, Google Play Integrity 처럼 대체 운영체제를 차단하는 폐쇄형 하드웨어 증명 방식의 금지를 추진함 제조사가 업데이트를 중단한 뒤에도 대체 운영체제 를 설치하면 기기를 안전 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:01.183094+00:00"
-  },
-  {
-    "title": "절대반지의 유혹 - 직접 고쳐 쓸 수 없다면 자유 소프트웨어일까?",
-    "url": "https://news.hada.io/topic?id=39138&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T06:02:19+09:00",
-    "excerpt": "Joey Hess는 코드가 명세대로 동작한다는 증명까지 갖춘 TLS 구현 이 오히려 자유 소프트웨어의 미래를 위협할 수 있다고 봄 어셈블리 코드와 증명을 모두 기계가 만든다면, 사람이 직접 읽고 고치는 명세 가 사실상 소스 코드가 됨 명세를 바꿀 때마다 새 코드와 증명을 만들 자원이 있는 극소수 에게 부탁해야 한다면, 누구나 수정할 수 있다는 자유가 무슨 의미가 있느냐는 질문 Hess는 지금 쓰는 TLS 라이브러리에 다른 프로젝트의 코드를 LLM으로 변형해 가져온 사실이 드러나자 대안을 찾고 있음 그에게 가장 두려운 건 자신도 정확성 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:01.183123+00:00"
-  },
-  {
-    "title": "설레지 않는 가중치는 버리세요 - LLM을 미세 조정하는 삭제 튜닝",
-    "url": "https://news.hada.io/topic?id=39137&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T05:54:03+09:00",
-    "excerpt": "삭제 튜닝(Deletion Tuning) 은 LLM의 게이트 가중치 중 일부만 0으로 만들고 나머지는 그대로 두는 미세 조정 기법으로, 어떤 가중치를 지울지 를 학습함 Jack Lu 연구팀은 전체 가중치의 0.05% 미만 을 0으로 만들어 전체 미세 조정에 맞먹는 성능을 냈고, 강화학습 실험에서는 전체 미세 조정이나 LoRA보다 기존 능력을 더 잘 보존함 Ian Barber가 LFM3-1.7B에 단어 맞히기 게임 Wordle을 학습시킨 결과, 학습 데이터에 등장한 단어의 정답률은 삭제 튜닝 81% , 전체 미세 조정 69%, LoRA 68%였음 Wordle 실험에서는 권장 학습률을 쓰면 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:01.183148+00:00"
-  },
-  {
-    "title": "RTX 4090 두 장으로 AI를 돌리고 샤워할 물을 데우는 월 799달러짜리 온수기",
-    "url": "https://news.hada.io/topic?id=39136&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T05:51:03+09:00",
-    "excerpt": "Superheat가 RTX 4090 두 장 이 AI 연산 중 내뿜는 열로 물을 데우는 가정용 온수기 I2C 시제품을 공개함 자체 AI 모델을 로컬에서 실행하거나 Superheat 마켓플레이스에서 다른 사람에게 GPU를 빌려주고 수익을 얻을 수 있음 50갤런(약 189L) 탱크의 물을 최대 60°C 까지 데울 수 있으며, 인터넷이 끊기거나 AI 일감이 없어도 보조 히터로 온수를 공급함 월 임대료는 799달러 로, 회사가 추산한 GPU 임대 수익 월 최대 600달러를 모두 얻으면 실질 부담은 월 199달러로 줄어듦 수익은 보장되지 않으며 매달 최대 수익을 올려도 연간 2,388달 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:01.183174+00:00"
-  },
-  {
-    "title": "DeepSeek V4.1 Flash 1214, Requesty 코딩 벤치마크에서 Sonnet 5.5 및 GPT-6 Astra와 공동 4위",
-    "url": "https://news.hada.io/topic?id=39135&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T05:48:03+09:00",
-    "excerpt": "Requesty가 자사 Go 백엔드 작업 129건으로 36개 모델을 평가한 결과, DeepSeek V4.1 Flash 1214 는 113건(87.6%)을 해결해 Claude Sonnet 5.5, GPT-6 Astra와 동률을 기록함 해결한 작업당 비용 은 0.13달러로, Sonnet 5.5의 0.59달러와 GPT-6 Astra의 2.40달러보다 낮고 상위 10개 모델 중 가장 저렴함 이전 버전 1017보다 해결률이 약 15%p 올랐으며, 난도가 가장 높은 두 등급에서 해결한 작업이 19건에서 35건으로 증가함 입력 토큰의 96.6%에 프롬프트 캐싱이 적용돼 전체 실행 비용은 14.86달러였으며, 캐싱 없이 같은 토큰을 사용했 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:01.183199+00:00"
-  },
-  {
-    "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-    "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-    "source": "Hacker News",
-    "published": "Thu, 17 Dec 2026 01:12:08 +0000",
-    "excerpt": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 9 # Comments: 0",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:13.995537+00:00"
-  },
-  {
-    "title": "Linux privilege escalation on every kernel from v4.20",
-    "url": "https://seclists.org/oss-sec/2026/q4/1214",
-    "source": "Hacker News",
-    "published": "Thu, 17 Dec 2026 00:04:32 +0000",
-    "excerpt": "Article URL: https://seclists.org/oss-sec/2026/q4/1214 Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 77 # Comments: 16",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:13.995558+00:00"
-  },
-  {
-    "title": "Canada's Bill C-22 has received royal assent",
-    "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
-    "source": "Hacker News",
-    "published": "Wed, 16 Dec 2026 23:47:06 +0000",
-    "excerpt": "Article URL: https://www.parl.ca/legisinfo/en/bill/45-1/c-22 Comments URL: https://news.ycombinator.com/item?id=50928004 Points: 44 # Comments: 7",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:13.995569+00:00"
-  },
-  {
-    "title": "CU scientists discover first new land mammal from the US in 8 decades",
-    "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
-    "source": "Hacker News",
-    "published": "Wed, 16 Dec 2026 23:45:36 +0000",
-    "excerpt": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades Comments URL: https://news.ycombinator.com/item?id=50927987 Points: 34 # Comments: 3",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:13.995581+00:00"
-  },
-  {
-    "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
-    "url": "https://news.ycombinator.com/item?id=50927980",
-    "source": "Hacker News",
-    "published": "Wed, 16 Dec 2026 23:44:46 +0000",
-    "excerpt": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:13.995625+00:00"
-  },
-  {
-    "title": "I don't want your goddamn Claude output",
-    "url": "https://news.ycombinator.com/item?id=50927814",
-    "source": "Hacker News",
-    "published": "Wed, 16 Dec 2026 23:28:40 +0000",
-    "excerpt": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet. “Does this make sense?” Fuck off. If you don’t understand what Claude wrote you shouldn’t even be part of the conve",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:13.995672+00:00"
-  },
-  {
-    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "url": "https://wisdomtable.ai/",
-    "source": "Hacker News",
-    "published": "Wed, 16 Dec 2026 23:02:25 +0000",
-    "excerpt": "Article URL: https://wisdomtable.ai/ Comments URL: https://news.ycombinator.com/item?id=50927560 Points: 100 # Comments: 19",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:13.995685+00:00"
-  },
-  {
-    "title": "Muse Ember 1.1",
-    "url": "https://dev.meta.ai/models/muse-ember",
-    "source": "Hacker News",
-    "published": "Wed, 16 Dec 2026 20:31:53 +0000",
-    "excerpt": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 124 # Comments: 51",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:13.995695+00:00"
-  },
-  {
-    "title": "Gemini Live 1 and Gemini Live Duplex 1",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-    "source": "Hacker News",
-    "published": "Wed, 16 Dec 2026 20:07:25 +0000",
-    "excerpt": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 230 # Comments: 93",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:13.995705+00:00"
-  },
-  {
-    "title": "Own Your Phone Initiative",
-    "url": "https://www.ownyourphone.org/",
-    "source": "Hacker News",
-    "published": "Wed, 16 Dec 2026 19:58:25 +0000",
-    "excerpt": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 689 # Comments: 224",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:13.995714+00:00"
-  },
-  {
-    "title": "Upcoming Critical PHP Security Release",
-    "url": "https://www.php.net/archive/2026.php",
-    "source": "Hacker News",
-    "published": "Wed, 16 Dec 2026 19:56:01 +0000",
-    "excerpt": "Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 112 # Comments: 73",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:13.995723+00:00"
-  },
-  {
-    "title": "Xorg-Server 26.1.0",
-    "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-    "source": "Hacker News",
-    "published": "Wed, 16 Dec 2026 19:55:58 +0000",
-    "excerpt": "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html Comments URL: https://news.ycombinator.com/item?id=50925118 Points: 141 # Comments: 50",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:13.995735+00:00"
-  },
-  {
-    "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
-    "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
-    "source": "Hacker News",
-    "published": "Wed, 16 Dec 2026 19:34:37 +0000",
-    "excerpt": "Article URL: https://github.com/ClickHouse/ClickHouse/pull/140426 Comments URL: https://news.ycombinator.com/item?id=50924795 Points: 43 # Comments: 22",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:13.995745+00:00"
-  },
-  {
-    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-    "source": "Hacker News",
-    "published": "Wed, 16 Dec 2026 19:19:40 +0000",
-    "excerpt": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 328 # Comments: 94",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:13.995755+00:00"
-  },
-  {
-    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-    "source": "Hacker News",
-    "published": "Wed, 16 Dec 2026 19:15:05 +0000",
-    "excerpt": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html Comments URL: https://news.ycombinator.com/item?id=50924467 Points: 131 # Comments: 90",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-17T01:59:13.995765+00:00"
   }
 ]
