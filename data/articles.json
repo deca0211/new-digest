@@ -1,5 +1,305 @@
 [
   {
+    "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+    "url": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-28T09:40:03+09:00",
+    "excerpt": "SaaStr 창업자 Jason Lemkin이 2027년부터 B2B 서비스에 월 단위 요금제 를 기본으로 적용하자고 제안함. 제품을 찾고 시험하는 AI 에이전트에게는 예산이 있어도 연간 계약에 서명할 권한은 없기 때문 사람 3명과 에이전트 20여 개가 일하는 SaaStr에서는 에이전트가 실제 데이터로 제품을 시험해 추천하면 상위 두 후보 안에서 거의 모든 구매가 결정됨 매출을 총괄하는 에이전트 10K는 전환 실적을 제시하지 않고 여러 달 약정을 요구한 업체를 12시간 안에 후보에서 제외했고, 업체는 협상할 기회조차 얻지 못함 1년 치를 선납한 핵심 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:45.607332+00:00"
+  },
+  {
+    "title": "Show GN: 달맞이 - 거울로 달빛을 꺾어 꽃을 피우는 하루 한 판 퍼즐",
+    "url": "https://news.hada.io/topic?id=39831&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-28T09:38:11+09:00",
+    "excerpt": "달에서 내려오는 빛을 거울로 꺾어서 꽃에 모두 닿게 하면 끝나는 퍼즐이에요. 하루에 한 판씩 나오고, 가입 없이 브라우저에서 바로 할 수 있습니다. 한국어와 영어로 만들었어요. 사람들이 매일 잠깐 들를 만한 사이트를 만들어 보고 싶어서 시작했습니다. 하루 한 판이면 부담도 없을 것 같았고요. 정답은 하나뿐이에요. 같은 수의 거울로 빛이 갈 수 있는 길을 프로그램이 전부 찾은 다음, 정답만 남을 때까지 꽃을 심어서 문제를 만듭니다. 2031년까지의 문제 1,835개를 미리 만들어 뒀고, 배포할 때마다 전부 다시 풀어서 확인해요 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:45.607372+00:00"
+  },
+  {
+    "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
+    "url": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-28T09:30:03+09:00",
+    "excerpt": "구글이 2026년 한 해 동안 소개한 AI 활용 팁과 프롬프트 70가지 를 문서 작성과 회의, 코딩, 학습, 여행, 사진 편집 등 9개 주제로 정리 Chrome에서는 반복해서 쓰는 프롬프트를 Skills 에 저장해 여러 탭에 적용하고, Sheets에서는 웹에서 조사한 자료로 최대 3,000개 셀을 한 번에 채우고 셀별로 출처 확인 가능 Gemini 앱에서는 대화와 파일, 프로젝트별 지침을 노트북에 모으고, Agent 에 일정 정리와 메일 초안 작성을 맡긴 뒤 같은 대화에서 다른 질문도 가능 개발자는 Antigravity의 /swarm 으로 큰 변경을 여러 에이전트에 나눠 맡기 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:45.607402+00:00"
+  },
+  {
+    "title": "Popost - SNS 게시물 링크로 편집 가능한 영상과 카드뉴스를 만드는 AI 에이전트 스킬",
+    "url": "https://news.hada.io/topic?id=39828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-28T09:20:02+09:00",
+    "excerpt": "인스타/틱톡/유튜브/X/쓰레드/링크드인/레딧 등 10개 이상의 플랫폼에서 영상이나 이미지 게시물 링크를 가져와 자신의 제품이나 주제에 맞게 재구성 하는 도구 참고 영상의 화면 구성, 전개 방식, 편집 리듬과 움직임을 분석 하고 새로운 인물이나 제품, 소재를 적용해 영상을 제작 이미지 게시물은 원본의 레이아웃을 참고 해 자신의 문구와 이미지로 여러 장의 카드뉴스나 캐러셀을 만들 수 있음 게시물의 각 요소를 코드로 표현 해 결과물과 함께 계속 수정할 수 있는 프로젝트를 제공 AI 에이전트와 대화를 이어가며 수정하거나 내장 편 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:45.607429+00:00"
+  },
+  {
+    "title": "Show GN: 그날 열리는 편지 - 원하는 날짜·시각에 열리는 타임캡슐 편지 토스 미니앱",
+    "url": "https://news.hada.io/topic?id=39827&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-28T09:10:13+09:00",
+    "excerpt": "토스 미니앱으로 만든 '그날 열리는 편지'입니다. 12월 31일에 새해 인사를 미리 써두고 1월 1일 0시에 열리게 해두는 식으로, 원하는 날짜와 시각을 정해 잠가 보내는 타임캡슐 편지입니다. 토스 앱에서 '그날 열리는 편지'를 검색하거나 아래 링크로 바로 열 수 있습니다. https://minion.toss.im/3y2Ddal5 여는 날 정하기 '새해 0시'(2027년 1월 1일 0시), '1년 뒤 지금'처럼 자주 쓸 날짜를 먼저 보여주고, 직접 날짜와 시각을 고를 수도 있습니다. 날짜를 정하면 그 시각 전에는 아무도 열어볼 수 없게 잠깁니다. 쓰고 보내기 받는 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:45.607456+00:00"
+  },
+  {
+    "title": "TinyASR - 30메가 언어팩으로 웹/모바일에서 실시간 받아쓰기를 처리하는 음성 모델",
+    "url": "https://news.hada.io/topic?id=39826&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-28T09:10:01+09:00",
+    "excerpt": "필요한 언어팩만 내려받고 메모리에서도 가중치를 4비트로 유지 해 약 46MB의 메모리로 기기 안에서 음성을 텍스트로 변환 한국어, 영어, 일본어 등 언어와 표기 방식 75종을 38개 음성 인식 팩으로 제공하며 한국어 팩은 압축 기준 36MiB 말하는 동안 현재 문장을 계속 갱신하고 녹음이 끝나면 전체 문맥을 반영해 한 번 더 인식 가능 문장부호와 단어별 타임스탬프를 붙이고 긴 녹취는 별도 소형 모델로 문단까지 자동 분리 함께 제공하는 언어 식별 모델 tinylid 는 음성 활동 감지기가 골라낸 발화 구간에서 78개 언어 판별 ARM과 x86- …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:45.607484+00:00"
+  },
+  {
+    "title": "Rust의 LLM 기여 정책은 제대로 작동하지 않는다",
+    "url": "https://news.hada.io/topic?id=39825&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-28T09:07:58+09:00",
+    "excerpt": "Rust 프로젝트가 LLM으로 작성한 코드를 제출할 때 미리 리뷰어를 구하도록 한 건 기존 관행을 명문화하는 데 그쳤다는 비판 사전 협의 없이 올라온 변경은 무시되거나 거절되지만, 기여자를 돌려보내기 아쉽거나 변경이 중요하다고 판단하면 제출 후에 리뷰를 자청하는 사람도 있음 정기적으로 리뷰를 맡는 사람 대부분 은 직접 LLM을 즐겨 쓰더라도 LLM이 기여 과정에 미치는 영향에는 부정적이라는 관찰 프로젝트에서 가장 바쁜 구성원 4명에게 정책 논의를 맡기고 만장일치를 요구한 탓에 결정뿐 아니라 논의 자체도 정체됐다는 지적 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:45.607512+00:00"
+  },
+  {
+    "title": "“Goodbye, World!” 템스강에서 열린 코딩 장례식",
+    "url": "https://news.hada.io/topic?id=39824&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-28T09:04:58+09:00",
+    "excerpt": "템스강에 모인 개발자들이 떠나보낸 건 코딩이 아니라 한때 자신들의 것이라 믿었던 미래 였음 새 언어를 배울 때마다 Hello, World! 로 시작을 기념하는 개발자들에게도 일의 끝을 함께 기리는 의식은 드묾 참석자들은 과거의 자신에게 바치는 추도사를 읽고, 코드와 문서를 인쇄한 쌀종이가 강물에 녹아 사라지는 모습을 지켜봄 코딩은 사라지지 않더라도 프로젝트가 끝나고 공동체가 흩어지면 개발자로서의 정체성 은 한순간에 사라질 수 있음 장례식은 살아 있는 사람을 위한 의식 인 만큼, 프로젝트가 실패하거나 애용하던 서비스가 문을 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:45.607536+00:00"
+  },
+  {
+    "title": "Anarlog - 회의 봇 없이 녹음부터 요약까지 내 컴퓨터에서 처리하는 오픈소스 AI 노트",
+    "url": "https://news.hada.io/topic?id=39823&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-28T09:00:04+09:00",
+    "excerpt": "Granola 의 오픈소스 대안으로, 화상 회의에 봇을 초대할 필요 없이 컴퓨터에서 직접 오디오를 캡처해 회의 내용을 기록 음성 인식과 회의록 요약에 사용하는 AI 모델을 각각 선택 할 수 있어, 두 작업 모두 자신의 컴퓨터에서 처리하거나 외부 API와 조합 가능 회의 중 직접 작성한 메모와 녹취록을 바탕으로 AI가 제목과 요약을 생성 하고, 회의 내용에 대해 질문할 수 있음 한국어 UI 제공, 애플 실리콘 맥에서는 Apple Speech로 한국어, 영어, 일본어 등 10개 언어 중 하나를 선택해 실시간 받아쓰기 가능 내장 Whisper로 녹음이 끝난 뒤 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:45.607576+00:00"
+  },
+  {
+    "title": "AI 기업의 채무불이행에 대비하는 비용이 사상 최고치로 급등",
+    "url": "https://news.hada.io/topic?id=39822&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-28T08:32:15+09:00",
+    "excerpt": "Oracle, Amazon, Nvidia 등 주요 AI 기업의 채무불이행에 대비하는 신용부도스와프(CDS) 프리미엄이 사상 최고치 를 기록함 5년물 CDS 기준으로 채권 1,000만 달러당 보장 비용이 Oracle은 연 42만 달러, CoreWeave는 연 140만 달러 를 넘어섬 AI 기업들이 빚을 내 사들인 설비의 가치는 떨어지는데, AI로 투자비를 회수할 만큼 수익을 낼 수 있을지는 불확실함 채무불이행 우려뿐 아니라 소수 AI 기업에 투자가 집중된 금융사들의 위험 관리 수요도 CDS 가격을 끌어올림 2026년 하이퍼스케일러 관련 CDS의 주간 평균 거래액은 전년의 6배 를 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:45.607602+00:00"
+  },
+  {
+    "title": "AI가 바꾼 1인 개발의 미래 - 10년간 100만 달러를 벌고도 인디 해킹을 떠나는 이유",
+    "url": "https://news.hada.io/topic?id=39821&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-28T07:37:42+09:00",
+    "excerpt": "10년간 소프트웨어를 팔아 100만 달러 넘게 벌었지만, 한때 연 30만 달러를 넘던 개인 프로젝트 수입이 2026년에는 약 6만 5천 달러로 감소 AI가 코드를 대신 작성하면서 웹 앱 개발용 코드베이스를 판매하는 SaaS Pegasus의 연 매출은 2년 전 정점 대비 80% 감소 AI로 제품을 만드는 데는 몇 시간이면 충분하지만, AI가 쏟아내는 홍보물 사이에서 고객의 관심을 얻기는 오히려 더 어려워짐 꾸준히 성장하는 사업을 만드는 대신 AI가 해당 시장을 없애기 전에 유행을 좇아 최대한 벌어들이는 방식 으로 바뀐 인디 해킹에 흥미를 잃음 오히 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:45.607628+00:00"
+  },
+  {
+    "title": "IBM OS/2 2.x에 포함된 Windows 3.1 소스 코드 유출",
+    "url": "https://news.hada.io/topic?id=39820&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-28T07:34:42+09:00",
+    "excerpt": "크리스마스 연휴에 누군가 IBM OS/2 2.x용 Windows 3.1 소스 코드가 담긴 CD 이미지 를 인터넷 아카이브에 올림 Microsoft가 공식적으로 오픈소스로 공개한 것이 아니라 소스 코드가 유출된 사례 CD에는 운영체제와 여러 응용 프로그램의 소스 코드 가 함께 들어 있는 것으로 보임 OS/2에서는 가상 DOS 머신을 통해 Windows 3.x와 MS-DOS를 여러 개씩 동시에 실행 할 수 있었음 OS/2에 의존하지 않고 최신 하드웨어를 지원하는 오픈소스 버전의 Windows 3.x가 나오길 기대함 유출된 소스 코드의 범위 Microsoft가 언젠가 Windows 3.x와 Wind …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:45.607656+00:00"
+  },
+  {
+    "title": "코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다",
+    "url": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-28T06:53:30+09:00",
+    "excerpt": "코딩 에이전트에서 read , write , edit 를 제거하고 Bash만으로 파일을 다루게 해도 GPT와 Claude 모델 4개가 동일한 과제 120회를 모두 통과함 전용 도구를 함께 제공했을 때와 성공률은 같았으며, Bash만 사용하면 모델별 평균 입력 토큰이 20~38% 감소 네 가지 도구를 모두 제공한 120회 실험에서 파일을 읽는 read 도구는 단 한 번도 호출되지 않음 실제 ytimesy 에이전트 구성에서 GPT-6.3 Astra는 Bash만 사용하자 입력 토큰 59%, 소요 시간 53%, 비용 46% 감소 개발자 본인의 Claude Code 사용 기록에서도 Opus 5.6은 코드 수정에 e …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:45.607684+00:00"
+  },
+  {
+    "title": "토요타, 전기차용 전고체 배터리 2027~2028년 출시 계획 재확인",
+    "url": "https://news.hada.io/topic?id=39818&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-28T06:50:30+09:00",
+    "excerpt": "토요타가 전기차용 전고체 배터리 개발 단계를 넘어 생산 라인 준비에 착수 하고 2027~2028년 출시 목표를 재확인함 초기 생산량은 제한적이며 본격적인 양산은 2030년 무렵 으로 예상함 토요타는 자체 개발한 소재와 배터리 설계로 충전과 방전을 반복할 때 내부에 생기는 균열을 줄일 방법을 찾았다고 밝힘 한 번 충전으로 최대 1,200km 를 달리고 10분 만에 10%에서 80%까지 충전할 수 있다는 건 2023년 발표 내용으로, 이번에는 새로운 사양을 공개하지 않음 Electrek은 생산 준비에 들어간 점은 의미 있지만, 과거에도 출시 일정이 미뤄 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:45.607709+00:00"
+  },
+  {
+    "title": "대변 속 세균을 분석해 대장암 환자의 90%를 찾아낸 머신러닝 모델",
+    "url": "https://news.hada.io/topic?id=39817&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2026-12-28T06:47:30+09:00",
+    "excerpt": "제네바대 연구팀 이 개발한 머신러닝 모델은 대변 속 세균 정보만으로 대장암 환자의 90%를 식별 함 같은 종에 속한 세균도 암 발생에 미치는 영향이 다를 수 있어, 종과 균주의 중간 단계인 아종(subspecies) 단위로 분석함 연구팀이 비교 기준으로 제시한 대장내시경의 암 검출률은 94%이며, 보도자료에는 암이 없는 사람의 위양성률이 제시되지 않음 연구팀은 대변 검사를 1차 선별에 쓰고 양성이 나오면 대장내시경으로 암 여부를 확인 하는 방식을 구상 중 암의 진행 단계와 병변 유형에 따라 얼마나 잘 검출하는지 확인하기 위해 제네 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:45.607734+00:00"
+  },
+  {
+    "title": "Ask HN: What are you building in your Christmas holidays?",
+    "url": "https://news.ycombinator.com/item?id=51080177",
+    "source": "Hacker News",
+    "published": "Mon, 28 Dec 2026 01:14:56 +0000",
+    "excerpt": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on! Still early stage, lots of bugs included, but that's what we're building things like this for, right? Video: https://www.youtube.com/watch?v=cS_yhG3PGwI PS: Also, belated Merry Christmas everyone! Comments URL: https://news.ycombinator.com/item?id=51080177 Points: 16 # Comments: 17",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:47.059090+00:00"
+  },
+  {
+    "title": "M4 Max on Linux: up to 2.8× the battery life",
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "source": "Hacker News",
+    "published": "Mon, 28 Dec 2026 00:56:44 +0000",
+    "excerpt": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 54 # Comments: 20",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:47.059114+00:00"
+  },
+  {
+    "title": "I want my MTV Rewind",
+    "url": "https://wantmymtv.org/",
+    "source": "Hacker News",
+    "published": "Mon, 28 Dec 2026 00:54:50 +0000",
+    "excerpt": "Article URL: https://wantmymtv.org/ Comments URL: https://news.ycombinator.com/item?id=51080029 Points: 3 # Comments: 0",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:47.059126+00:00"
+  },
+  {
+    "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+    "url": "https://status.ansible.community",
+    "source": "Hacker News",
+    "published": "Mon, 28 Dec 2026 00:46:43 +0000",
+    "excerpt": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 22 # Comments: 2",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:47.059138+00:00"
+  },
+  {
+    "title": "Yes, P-256 is probably cooked",
+    "url": "https://int08h.com/post/how-cooked-are-your-keys/",
+    "source": "Hacker News",
+    "published": "Mon, 28 Dec 2026 00:44:18 +0000",
+    "excerpt": "Article URL: https://int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=51079971 Points: 6 # Comments: 2",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:47.059148+00:00"
+  },
+  {
+    "title": "Open Source Is Broken",
+    "url": "https://kerrick.blog/articles/2026/open-source-is-broken/",
+    "source": "Hacker News",
+    "published": "Mon, 28 Dec 2026 00:25:12 +0000",
+    "excerpt": "Article URL: https://kerrick.blog/articles/2026/open-source-is-broken/ Comments URL: https://news.ycombinator.com/item?id=51079836 Points: 17 # Comments: 4",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:47.059159+00:00"
+  },
+  {
+    "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+    "url": "https://echo.ls/smb1-ace/",
+    "source": "Hacker News",
+    "published": "Mon, 28 Dec 2026 00:21:13 +0000",
+    "excerpt": "Article URL: https://echo.ls/smb1-ace/ Comments URL: https://news.ycombinator.com/item?id=51079811 Points: 7 # Comments: 0",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:47.059171+00:00"
+  },
+  {
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "source": "Hacker News",
+    "published": "Mon, 28 Dec 2026 00:19:36 +0000",
+    "excerpt": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 9 # Comments: 0",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:47.059183+00:00"
+  },
+  {
+    "title": "Everything Wrong With Anubis's default configuration",
+    "url": "https://hackerdude.tech/vault/Anubis/",
+    "source": "Hacker News",
+    "published": "Sun, 27 Dec 2026 21:31:43 +0000",
+    "excerpt": "Article URL: https://hackerdude.tech/vault/Anubis/ Comments URL: https://news.ycombinator.com/item?id=51078422 Points: 64 # Comments: 39",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:47.059194+00:00"
+  },
+  {
+    "title": "AI debt insurance cost surges to record level",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "source": "Hacker News",
+    "published": "Sun, 27 Dec 2026 19:28:49 +0000",
+    "excerpt": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 176 # Comments: 110",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:47.059205+00:00"
+  },
+  {
+    "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+    "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+    "source": "Hacker News",
+    "published": "Sun, 27 Dec 2026 19:02:55 +0000",
+    "excerpt": "Article URL: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/ Comments URL: https://news.ycombinator.com/item?id=51076992 Points: 52 # Comments: 8",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:47.059216+00:00"
+  },
+  {
+    "title": "New stool test detects 90% of colorectal cancer cases",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "source": "Hacker News",
+    "published": "Sun, 27 Dec 2026 18:46:34 +0000",
+    "excerpt": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 282 # Comments: 99",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:47.059228+00:00"
+  },
+  {
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "source": "Hacker News",
+    "published": "Sun, 27 Dec 2026 16:51:00 +0000",
+    "excerpt": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 461 # Comments: 87",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:47.059239+00:00"
+  },
+  {
+    "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+    "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+    "source": "Hacker News",
+    "published": "Sun, 27 Dec 2026 16:16:26 +0000",
+    "excerpt": "Article URL: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers Comments URL: https://news.ycombinator.com/item?id=51075346 Points: 80 # Comments: 10",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:47.059251+00:00"
+  },
+  {
+    "title": "Model_Citizens: 40th Chaos Communication Congress",
+    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "source": "Hacker News",
+    "published": "Sun, 27 Dec 2026 15:05:27 +0000",
+    "excerpt": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 223 # Comments: 100",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2026-12-28T01:49:47.059262+00:00"
+  },
+  {
     "title": "NVIDIA NOCA - 터미널 하나에서 여러 가상 머신을 동시에 조작하는 AI 에이전트",
     "url": "https://news.hada.io/topic?id=39761&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews",
@@ -2698,305 +2998,5 @@
     "summary": "",
     "keywords": [],
     "collected_at": "2026-12-19T00:57:46.220232+00:00"
-  },
-  {
-    "title": "Google 데스크톱 검색, 이제 31번째 결과부터 로그인 필수",
-    "url": "https://news.hada.io/topic?id=39193&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-18T07:38:33+09:00",
-    "excerpt": "로그아웃 상태로 검색 결과 4페이지 에 접근하면 Google이 사람인지 확인하기 위해 로그인을 요구하며, 모바일 검색에는 영향이 없음 로그인 없이 검색 결과를 수집하는 SEO 순위 추적 도구 는 상위 30개 결과까지만 확인할 수 있어 그 이후 순위 갱신에 차질이 생김 AccuRanker와 Keyword.com 은 상위 30개 순위만 새로 수집하고, 31위부터는 마지막으로 확인한 순위를 유지함 Semrush 는 유료 요금제에서 상위 100개 순위를 계속 추적하지만, 일부 검색 분석 서비스의 데이터 갱신은 일시 중단함 SerpApi에서도 30위 이후 검색 결과를 요청 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:20.487143+00:00"
-  },
-  {
-    "title": "엡스타인 파일 속 파쇄 문서 복원하기",
-    "url": "https://news.hada.io/topic?id=39192&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-18T07:35:33+09:00",
-    "excerpt": "FBI가 제프리 엡스타인의 개인 섬에서 수거한 파쇄 문서의 스캔본 109쪽을 GPT-6.3 Astra 로 재조립해 전체 종이 조각의 89.7% 를 배치함 FBI는 앞서 Matchmaker 소프트웨어로 복원을 시도했으나, 전체 조각 중 배치한 비율은 24.7% 였음 Astra로 스캔본에서 개별 조각을 분리하고 앞뒷면의 짝을 찾은 뒤, 여러 에이전트 에 복원 작업을 분담함 직원 명단에서 직함이 같은 두 조각의 배치 오류를 뒷면 대조 로 찾아내 앞뒷면 정렬 오차를 436픽셀에서 약 3픽셀 로 줄임 복원 결과는 182개 패널 로 공개했으며, 피해자 보호를 위해 FBI가 이미 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:20.487197+00:00"
-  },
-  {
-    "title": "Mistral 5 Nano와 Flash - 자체 인프라에서 실행할 수 있는 오픈 웨이트 AI 모델 프리뷰 공개",
-    "url": "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-18T05:32:36+09:00",
-    "excerpt": "Mistral이 NVIDIA, Nemotron Coalition과 공동 개발한 Mistral 5 Nano와 Flash 를 공개함. 기존 최상위 오픈 모델보다 적은 매개변수로 두 모델 모두 Artificial Analysis 지능 지수에서 오픈 웨이트 모델 상위 5위 에 진입함 Nano 는 전체 매개변수 950억 개 중 70억 개를 활성화하며, 평균적인 최상위 모델의 약 1/10 크기로 NVIDIA Hopper GPU 한 대 에서 실행 가능함 Flash 는 전체 매개변수 4,220억 개 중 240억 개를 활성화하며, Mistral의 비교에 따르면 크기가 더 큰 DeepSeek, GLM, Qwen의 최신 모델과 동등한 성능을 냄 Nano는 Arti …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:20.487239+00:00"
-  },
-  {
-    "title": "Claude Conjectures - Claude와 과학자들이 함께 발굴한 생물학 연구 아이디어 수백 건을 담은 공개 카...",
-    "url": "https://news.hada.io/topic?id=39190&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-18T04:41:25+09:00",
-    "excerpt": "Anthropic이 두 달간 Claude 에이전트와 공개 유전체 데이터를 분석해 찾아낸 잠재적 발견 수만 건 중 유망한 수백 건을 선별해 공개함 수천 개의 에이전트 가 자율적으로 역할을 나눠 탐색하고, 다른 에이전트들이 비판적 검토와 분석 재현, 문헌 조사를 거친 뒤 과학자들이 연구 아이디어를 다듬음 염기를 한 번에 8개씩 읽는 유전 암호, 인간 뇌에서 활성화되지만 그동안 알려지지 않았던 유전자, 자연적으로 존재하는 유전자 편집 도구 등이 후보에 포함됨 각 후보는 근거가 충분하지만 실험으로 확증되지 않은 추측 이며, Anthropic은 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:20.487275+00:00"
-  },
-  {
-    "title": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
-    "url": "https://news.hada.io/topic?id=39189&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-18T04:38:25+09:00",
-    "excerpt": "Google이 구체적인 위반 행위를 밝히지 않은 채 Canarics의 GCP 프로젝트 전체 를 정지하면서 Gemini뿐 아니라 데이터베이스, 로그인, 웹사이트, 비밀 키까지 접근이 차단됨 주차장 차단기를 열어주는 AI 음성 에이전트 가 멈추면서 새벽 1시 57분부터 오전 8시 12분까지 운전자들의 전화에 응답하지 못함 평소 실제 통화 일부를 처리하던 Azure 로 모든 전화를 전환하고, Firestore 에뮬레이터를 운영 환경에 투입해 정지 사실을 확인한 지 72분 만에 전화 서비스를 복구함 Firestore 시점 복구 기능도 프로젝트에 접근할 수 없으니 무용지 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:20.487311+00:00"
-  },
-  {
-    "title": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격",
-    "url": "https://news.hada.io/topic?id=39188&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-18T03:39:34+09:00",
-    "excerpt": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:20.487326+00:00"
-  },
-  {
-    "title": "Mistral 5 Flash와 Nano 출시, Flash는 100만 토큰 컨텍스트 지원",
-    "url": "https://news.hada.io/topic?id=39187&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-18T03:36:33+09:00",
-    "excerpt": "Mistral AI가 자사 API에 Mistral 5 Flash 와 Mistral 5 Nano 모델을 추가함 Flash는 100만 토큰 컨텍스트 윈도우 를 갖추고 도구 사용과 이미지 입력을 지원함 활성 파라미터 수는 Flash가 240억 개 , Nano가 70억 개 로 알려짐 두 모델 모두 MXFP4 양자화 를 사용함 Mistral AI는 공식 발표나 벤치마크 공개 없이 토렌트 링크 로도 두 모델을 배포함 API 모델과 지원 기능 Mistral AI가 API에 추가한 두 모델의 식별자는 다음과 같음 Mistral 5 Flash : mistral-5-0-flash Mistral 5 Nano : mistral-5-0-nano Flash는 100만 토큰 컨텍스트 윈도 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:20.487373+00:00"
-  },
-  {
-    "title": "Xorg-Server 26.1.0 - 5년 만의 메이저 릴리스, XQuartz에 X11 창 접근성 지원 추가",
-    "url": "https://news.hada.io/topic?id=39186&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-18T02:38:55+09:00",
-    "excerpt": "X.Org X 서버 26.1.0 이 출시됐으며, Xorg, Xephyr, Xnest, Xvfb, Xwin, XQuartz가 포함되고 Xwayland는 제외됨 macOS용 XQuartz 에서 접근성 클라이언트가 X11 창을 인식하고 조작하거나 위치와 크기를 변경할 수 있게 됨 Rootless 모드 의 프레임 그리기와 크기 조정 처리를 개선하고, 디스플레이 구성이 바뀌어도 창의 쌓임 순서를 유지하도록 수정함 보안 정책 을 변경해 단순 서버 충돌, 서비스 거부(DoS) 버그, 규격을 준수하지 않는 하드웨어 관련 문제를 보안 문제로 분류하지 않음 Xorg 서버의 일부 버그 수정에 새 API가 필요해 li …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:20.487410+00:00"
-  },
-  {
-    "title": "xkcd의 ‘Internet Friends’를 읽고 든 생각",
-    "url": "https://news.hada.io/topic?id=39185&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-18T02:35:55+09:00",
-    "excerpt": "대형 소셜 미디어가 일상인 시대에 자랐지만, 직접 경험하지 못한 옛 인터넷 이 지금보다 더 개방적이고 인간적으로 느껴져 그리워짐 무언가를 보려면 또 계정을 만들고, 프로젝트 공지를 확인하려면 또 다른 Discord 서버 에 가입해야 하는 일에 지친 탓이 큰 듯함 주제별 포럼과 IRC 채널 은 대체로 로그인 없이도 내용을 볼 수 있었고, 소셜 미디어 피드를 직접 가꾸는 것보다 관심사가 같은 사람을 찾기 쉬웠음 검색엔진이 포럼 게시물 을 색인할 수 있어 포럼이 남아 있다면 10년이나 15년 뒤 같은 문제를 겪는 사람에게도 도움이 됨 지 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:20.487443+00:00"
-  },
-  {
-    "title": "OpenCode 2.6.0, Electron 대신 Rune으로 네이티브 데스크톱과 웹 UI 구현",
-    "url": "https://news.hada.io/topic?id=39184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-18T01:40:13+09:00",
-    "excerpt": "OpenCode가 2.6.0에서 Electron과 SolidJS 기반 UI를 Rust와 Rune 으로 다시 구현해 데스크톱 앱을 시작할 때 Chromium을 실행하지 않음 OpenCode는 기존 Electron 버전보다 속도가 최대 100배 빨라지고 설치 파일 크기는 최대 40% 줄었다고 밝힘 OpenCode가 Windows 작업 관리자에서 측정한 메모리 사용량은 CPU 메모리 최저 40MB, GPU 메모리 최저 90MB임 다만 내장 브라우저 기능을 켜 두면 앱 실행 직후 약 134~186MB의 브라우저 엔진을 백그라운드에서 내려받음 v2.5.1에서 자동으로 마이그레이션되지만, 기존 GUI 플러그인은 새 런타 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:20.487476+00:00"
-  },
-  {
-    "title": "Ask HN: Google이 저희 회사의 청구서 수신용 이메일 계정을 갑자기 비활성화했습니다",
-    "url": "https://news.hada.io/topic?id=39183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-18T01:37:13+09:00",
-    "excerpt": "회사의 모든 구독 관련 메일과 청구서를 받던 이메일 계정 이 갑자기 비활성화돼 해결 방법을 찾고 있음 SMS 인증 이 무한 반복돼 로그인할 수 없고, 계정 비활성화에 대한 이의 신청도 불가능함 Google One에 전화로 문의하고 BBB에 민원 도 제기했지만, 계정 복구 도구를 사용하라는 똑같은 답변만 받음 OAuth 로 로그인하던 여러 서비스에 접근할 수 없어 고가의 구독을 해지하지 못한 채 계속 요금이 청구되고 있음 Google이 이런 사태를 막기 위해 어떤 조치를 취하고 있는지, 왜 Gemini 구독 계정 과 이런 문제가 연관되는지 궁금함 계정 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:20.487510+00:00"
-  },
-  {
-    "title": "캐나다 C-22 법안 통과는 한 세대에 걸쳐 대가를 치를 실수다",
-    "url": "https://news.hada.io/topic?id=39181&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-18T00:33:43+09:00",
-    "excerpt": "캐나다 하원이 상원이 추가한 주요 개인정보 보호 장치를 거부하고 합법적 접근법(Lawful Access Act) C-22 를 통과시켰으며, 하원안이 최종안이 될 가능성이 높음 공공안전부 장관은 디지털 서비스 사업자에게 감시 기능 구축 을 요구하는 비밀 명령을 내리고 갱신할 수 있으며, 사업자는 명령 사실을 이용자에게 알릴 수 없음 정부는 범죄 혐의 여부와 관계없이 사업자에게 모든 이용자의 위치와 통신 내역 등 메타데이터를 최대 6개월간 보관 하도록 강제할 수 있음 사업자가 서비스 보안을 위협하는 명령에 이의를 제기하기는 쉬워졌으나 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:20.487542+00:00"
-  },
-  {
-    "title": "PgBouncer 1.26.2, 비밀번호 &#039;md5&#039;로 로그인할 수 있는 취약점 등 CVE 10건 수정",
-    "url": "https://news.hada.io/topic?id=39180&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T23:50:32+09:00",
-    "excerpt": "PgBouncer 1.6.0부터 1.26.1까지 auth_query 가 비밀번호로 NULL 을 반환하면 문자열 md5 를 실제 비밀번호로 저장하고 인증을 허용 하는 취약점이 있었음 비밀번호가 만료됐거나 설정되지 않은 계정이 영향을 받았으며, SCRAM-SHA-256 인증을 사용해도 취약했고 기존 비밀번호 만료 관련 보안 패치도 무력화됨 LDAP 인증 규칙을 잘못 적용 하거나 SCRAM 인증에서 빈 비밀번호로 로그인을 허용하는 별도의 인증 우회 취약점도 수정함 트랜잭션 및 구문 단위 풀링 에서는 유효한 계정 하나만으로 다른 데이터베이스에서 다른 사용자의 권한으로 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:20.487576+00:00"
-  },
-  {
-    "title": "iOS의 ‘시스템 데이터’에서 뭐가 이렇게 많은 용량을 차지할까?",
-    "url": "https://news.hada.io/topic?id=39179&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T23:47:32+09:00",
-    "excerpt": "Apple의 디스크 공간 진단 프로파일 을 설치하면 시스템 데이터에 포함된 파일까지 iPhone의 저장 공간 사용량을 파일별, 폴더별로 확인할 수 있음 iOS 18을 사용 중인 iPhone 14 Pro에서 약 4개월마다 시스템 데이터가 10GB에서 50GB로 증가 하는 현상이 반복됨 파일 시스템 메타데이터를 분석한 결과, 삭제됐어야 할 Google Photos 캐시 사본 435개 가 약 34GB를 차지하고 있었음 Google Photos가 캐시 파일에 설정한 변경 불가 또는 추가 전용 플래그 때문에 커널이 파일 삭제를 거부한 것으로 보임 캐시 삭제 버그는 iOS 18.4에서 처음 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:20.487609+00:00"
-  },
-  {
-    "title": "Alpöge와 Anthropic의 반과학적 행태를 규탄하라",
-    "url": "https://news.hada.io/topic?id=39178&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-17T23:44:32+09:00",
-    "excerpt": "수학계에 보낸 공개서한은 Levent Alpöge가 Claude로 주요 수학 난제를 풀었다고 발표하면서 사람이 이해하기 어려운 형태로 증명을 공개한 점 을 반과학적이라고 비판함 ABC 추측, Vojta 추측, ERH 등의 증명으로 공개한 1,450만 줄의 Lean 코드 에서 폴더, 파일, 정리 이름을 무작위 문자열로 바꿔 의도적으로 난독화했다고 비판함 앞서 리만 가설의 증명이라고 공개한 1,700만 줄의 Lean 코드 에도 핵심 아이디어에 대한 설명이 없었으며, 다른 연구자들이 며칠 만에 약 7만 줄로 줄임 Anthropic과 OpenAI의 연구 우선권 경쟁 속에서 미공 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:20.487657+00:00"
-  },
-  {
-    "title": "Mathocalypse Tracker",
-    "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-    "source": "Hacker News",
-    "published": "Fri, 18 Dec 2026 00:33:39 +0000",
-    "excerpt": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 14 # Comments: 1",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:22.655735+00:00"
-  },
-  {
-    "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
-    "url": "https://github.com/12123124/0prompt",
-    "source": "Hacker News",
-    "published": "Fri, 18 Dec 2026 00:26:19 +0000",
-    "excerpt": "Article URL: https://github.com/12123124/0prompt Comments URL: https://news.ycombinator.com/item?id=50945211 Points: 4 # Comments: 1",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:22.655766+00:00"
-  },
-  {
-    "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-    "url": "https://github.com/FedNazar/KittenRed",
-    "source": "Hacker News",
-    "published": "Thu, 17 Dec 2026 22:46:15 +0000",
-    "excerpt": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 33 # Comments: 7",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:22.655786+00:00"
-  },
-  {
-    "title": "Pangram Bounty Claimed",
-    "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-    "source": "Hacker News",
-    "published": "Thu, 17 Dec 2026 22:46:08 +0000",
-    "excerpt": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 148 # Comments: 93",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:22.655802+00:00"
-  },
-  {
-    "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-    "url": "https://lukstei.com/dsh-plugins/",
-    "source": "Hacker News",
-    "published": "Thu, 17 Dec 2026 22:30:17 +0000",
-    "excerpt": "Article URL: https://lukstei.com/dsh-plugins/ Comments URL: https://news.ycombinator.com/item?id=50943885 Points: 25 # Comments: 2",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:22.655819+00:00"
-  },
-  {
-    "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-    "url": "https://www.workatastartup.com/jobs/131519",
-    "source": "Hacker News",
-    "published": "Thu, 17 Dec 2026 21:00:10 +0000",
-    "excerpt": "Article URL: https://www.workatastartup.com/jobs/131519 Comments URL: https://news.ycombinator.com/item?id=50942629 Points: 0 # Comments: 0",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:22.655835+00:00"
-  },
-  {
-    "title": "Keycloak authentication bypass/account takeover vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-    "source": "Hacker News",
-    "published": "Thu, 17 Dec 2026 20:44:55 +0000",
-    "excerpt": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 253 # Comments: 57",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:22.655851+00:00"
-  },
-  {
-    "title": "Magnolia, a free post-quantum CA operated in Europe",
-    "url": "https://blog.magnolia-ca.eu/hello/",
-    "source": "Hacker News",
-    "published": "Thu, 17 Dec 2026 20:30:57 +0000",
-    "excerpt": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 141 # Comments: 15",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:22.655865+00:00"
-  },
-  {
-    "title": "Mojo v1.3.0",
-    "url": "https://mojolang.org/releases/v1.3.0/",
-    "source": "Hacker News",
-    "published": "Thu, 17 Dec 2026 19:02:31 +0000",
-    "excerpt": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 96 # Comments: 32",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:22.655879+00:00"
-  },
-  {
-    "title": "Mistral 5 Nano and Flash",
-    "url": "https://mistral.ai/news/mistral-5/",
-    "source": "Hacker News",
-    "published": "Thu, 17 Dec 2026 18:33:57 +0000",
-    "excerpt": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 905 # Comments: 245",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:22.655893+00:00"
-  },
-  {
-    "title": "1Password autofill leaked name, email and partial card numbers",
-    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-    "source": "Hacker News",
-    "published": "Thu, 17 Dec 2026 17:43:42 +0000",
-    "excerpt": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 298 # Comments: 147",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:22.655908+00:00"
-  },
-  {
-    "title": "Go 1.28 Release Candidate is released",
-    "url": "https://go.dev/doc/go1.28",
-    "source": "Hacker News",
-    "published": "Thu, 17 Dec 2026 17:08:18 +0000",
-    "excerpt": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 165 # Comments: 70",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:22.655922+00:00"
-  },
-  {
-    "title": "Claude Conjectures",
-    "url": "https://www.anthropic.com/conjectures",
-    "source": "Hacker News",
-    "published": "Thu, 17 Dec 2026 17:05:34 +0000",
-    "excerpt": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 467 # Comments: 272",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:22.655936+00:00"
-  },
-  {
-    "title": "USB Lidar",
-    "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-    "source": "Hacker News",
-    "published": "Thu, 17 Dec 2026 15:17:25 +0000",
-    "excerpt": "Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9 Comments URL: https://news.ycombinator.com/item?id=50937027 Points: 181 # Comments: 50",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:22.655948+00:00"
-  },
-  {
-    "title": "Goodbye Electron: Native desktop and web on Rune",
-    "url": "https://opencode.ai/changelog/v2.6.0",
-    "source": "Hacker News",
-    "published": "Thu, 17 Dec 2026 15:01:06 +0000",
-    "excerpt": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 795 # Comments: 459",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-18T01:05:22.655962+00:00"
   }
 ]
