@@ -1,5 +1,305 @@
 [
   {
+    "title": "게리 마커스의 2027년 AI 전망 9가지 - AGI는 아직, 수학은 생물학보다 앞서갈 것",
+    "url": "https://news.hada.io/topic?id=40115&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2027-01-01T11:00:03+09:00",
+    "excerpt": "뉴욕대 명예교수 게리 마커스, 2027년에도 범용인공지능(AGI)은 등장하지 않을 것 . 코딩에서 전문가를 앞서는 AI도 처음 보는 영화의 반전을 이해하거나 웃을 대목을 알아채는 데는 여전히 어려움을 겪음 AI를 활용한 연구는 생물학보다 수학에서 훨씬 빠르게 진전될 것 . 답이 맞는지 형식적으로 검증할 수 있는 분야에서 AI의 강점이 가장 뚜렷하기 때문임 2027년에 더 걱정되는 건 인류 멸망보다 AI와 관련된 사이버 보안 사고 임. 일상이 갑자기 마비될 때를 대비해 식량과 물, 현금을 준비해 두길 권함 대형 언어 모델(LLM) 공급사는 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:11.104218+00:00"
+  },
+  {
+    "title": "Tattle HN: Opus 5.5가 갑자기 라이선스를 깐깐하게 따지기 시작함",
+    "url": "https://news.hada.io/topic?id=40114&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2027-01-01T10:31:27+09:00",
+    "excerpt": "Kiro에서 opus-5.6 이 아닌 opus-5.5 를 쓰고 있는데, 갑자기 라이선스를 엄격하게 확인하고 위반 소지가 있는 작업은 모두 거부함 예를 들어 MiniMax H3는 라이선스상 미국 내 사용이 금지돼 있다는 이유로 관련 작업 자체를 거부함 원인일 만한 에이전트 지침을 모두 지워도 마찬가지이며, 요청하지 않았는데도 다른 에이전트까지 라이선스를 준수하도록 코드와 지침 파일( AGENTS.md , CLAUDE.md )을 수정함 이제는 거의 신뢰할 수 없는 수준이라 Codex로 갈아탈까 고민 중임",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:11.104259+00:00"
+  },
+  {
+    "title": "AI가 일을 자동화한 뒤, 사람은 무슨 일을 할까? - Every가 모은 102인의 전망",
+    "url": "https://news.hada.io/topic?id=40113&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2027-01-01T10:30:03+09:00",
+    "excerpt": "기술 미디어 Every가 창업자와 개발자, 연구자, 작가 등 102명 에게 2027년을 앞두고 물었음. AI가 일을 자동화하고 나면 사람은 무슨 일을 하게 될까? 한 번 쓰고 버리는 코드가 대부분이 될 거라는 Anurag Goel과 소프트웨어 엔지니어가 더 중요해질 거라는 Katelyn Lesse의 답은 맞닿아 있음. 그 코드를 안전하게 실행할 환경은 누군가 만들어야 함 Nursa에서는 1년 넘게 논의하던 신규 사업을 제품 담당 임원이 주말 하루에 구현했고, Every의 편집장 Kate Lee는 교정 기록 3만 건을 토대로 자신의 편집 방식을 재현하는 도구를 팀과 함께 만들었음 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:11.104284+00:00"
+  },
+  {
+    "title": "샘 올트먼의 2027년 전망 - 한 팀이 몇 년 걸릴 일을 주말에 해내는 시대",
+    "url": "https://news.hada.io/topic?id=40112&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2027-01-01T10:20:02+09:00",
+    "excerpt": "OpenAI CEO 샘 올트먼, 2027년이면 한 팀이 몇 년씩 매달려야 했던 아이디어를 혼자 AI와 함께 구현할 수 있을 것 . 복잡한 설계나 새로운 과학적 발견이 필요해도 마찬가지임 불과 몇 년 전만 해도 수년은 걸렸겠다 싶은 일을 주말이나 오후 한나절에 끝내는 스타트업을 벌써 보고 있음 서로 다른 분야의 지식을 한데 모아 직접 만들고 발견하는 모습을 보면서 새로운 르네상스 가 시작된 것 같은 느낌을 받음 일부 에이전트를 훈련하는 속도가 약 10배 빨라지면서 연구자가 떠올린 아이디어를 곧바로 실험할 수 있게 됐음. 실험 한 번에 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:11.104311+00:00"
+  },
+  {
+    "title": "다리오 아모데이 - 우리가 이해하지 못하는 AI가 다음 AI를 만들고 있다",
+    "url": "https://news.hada.io/topic?id=40111&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2027-01-01T10:10:02+09:00",
+    "excerpt": "Anthropic CEO 다리오 아모데이(CBS 60 Minutes 인터뷰), 우리가 다 이해하지 못한 AI가 다음 AI를 설계하고, 그 과정이 열 세대나 이어질 수 있음 AI를 만드는 일은 다리를 설계하기보다는 식물을 키우는 일에 가까움 . 직접 만든 모델인데도 안에서 무슨 일이 벌어지는지 전부 알지는 못함 AI 덕분에 다음 모델을 개발하는 속도가 얼마나 빨라졌는지 대략 가늠해 보면 2년 전 약 5%, 1년 전 10%, 6개월 전 20~30%였음 CBS - 공개하기에 너무 위험하거나 예측하기 어려운 모델이 있느냐는 질문에 아모데이는 없다고 답했음. 24시간 뒤 An …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:11.104334+00:00"
+  },
+  {
+    "title": "사티아 나델라 - AI 시대는 그 시대를 살아가는 사람들에게도 황금기일까?",
+    "url": "https://news.hada.io/topic?id=40110&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2027-01-01T10:00:03+09:00",
+    "excerpt": "Microsoft CEO 사티아 나델라, 훗날 역사가들이 지금을 AI의 황금기라고 부른다면, 정작 이 시대를 살아가는 사람들도 그렇게 느낄까? 다비드상과 모나리자가 탄생한 시절, 마키아벨리의 친구는 그 10년이 얼마나 끔찍했는지 후세에 알려 달라고 편지를 썼음. 우리가 기술로 그만한 걸작을 남겨도 오늘을 사는 사람들이 같은 편지를 쓴다면 무슨 소용일까? 어떤 날은 AI의 스케일링 법칙이 초능력을 선물해 주는 것 같다가도, 또 어떤 날은 이 모든 발전이 정말 사람들의 삶을 나아지게 할지 의문이 듦 더 강력한 모델을 만드는 데 막대한 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:11.104354+00:00"
+  },
+  {
+    "title": "케이시 뉴턴의 2027년 전망 - 스스로를 개발하는 AI와 엔비디아의 CEO 교체",
+    "url": "https://news.hada.io/topic?id=40109&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2027-01-01T09:50:02+09:00",
+    "excerpt": "기술 뉴스레터 Platformer 창립자 케이시 뉴턴, 2027년 말이면 적어도 한 곳의 선두 AI 연구소에서 AI가 연구의 절반 이상을 이끌고 사람이 감독하게 될 것 여러 벤치마크를 종합한 Epoch AI 지수의 최고 점수는 현재 약 173점에서 200점을 넘어설 것 . 지금 속도로 2년 걸릴 발전을 한 해에 이루는 셈임 미국 의회가 AI 규제 법안을 통과시키면 트럼프 대통령이 거부권을 행사할 것. 반도체 수출 통제와 모델 증류 제한으로 미국과 중국의 AI 성능 격차는 다시 벌어질 것 엔비디아는 CEO가 바뀌고, OpenAI는 아동 안전 문제로 소송을 낸 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:11.104379+00:00"
+  },
+  {
+    "title": "아마존 CTO의 2027년 이후 기술 예측",
+    "url": "https://news.hada.io/topic?id=40108&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2027-01-01T09:40:02+09:00",
+    "excerpt": "아마존 CTO 베르너 보겔스, 작은 전구 하나를 켤 전력으로 기억하고 학습하는 뇌에서 다음 세대 컴퓨터의 설계 원리를 찾을 수 있음 2023년 멜버른에서 실리콘 칩 위에 키운 인간의 뉴런이 시행착오를 거쳐 과제를 익히는 모습을 직접 봤음. 메모리와 연산을 한곳에서 처리하는 칩, 경험을 골라 기억하는 AI 에이전트에서도 비슷한 원리가 보임 2027년에는 소프트웨어 개발 전 과정에 AI 에이전트가 참여해 외부에 배포하기 전에 자체적으로 수백~수천 차례 공격을 시뮬레이션 하고 운영 중에도 지속적으로 보안을 검증 데이터의 저장 위치 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:11.104398+00:00"
+  },
+  {
+    "title": "Niri 26.12 출시 - 원격 접속 지원, 단축키 설정 개선",
+    "url": "https://news.hada.io/topic?id=40107&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2027-01-01T09:31:26+09:00",
+    "excerpt": "Wayland 컴포지터 Niri 26.12 에 원격 접속 기능 이 추가됨 Niri 에서는 창을 타일 형태로 배치하고 스크롤로 창 사이를 이동할 수 있음 단축키를 설정할 때 쓸 수 있는 새로운 키 바인딩 기능 추가 울트라와이드 모니터 지원 개선 LWN은 2025년 7월에도 Niri를 소개한 기사 를 게재함",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:11.104415+00:00"
+  },
+  {
+    "title": "2027년의 소프트웨어 엔지니어링 - PR의 종말부터 일회용 소프트웨어까지",
+    "url": "https://news.hada.io/topic?id=40106&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2027-01-01T09:31:01+09:00",
+    "excerpt": "에이전트를 활용하는 소프트웨어 엔지니어이자 초기 스타트업 투자자인 맷 맥도너(Matt McDonagh), 코드가 귀하고 사람이 검토할 시간은 상대적으로 넉넉하던 시절의 개발 관행을 아직도 따르고 있음 . 이제 둘의 관계가 완전히 뒤집혔음 AI 에이전트가 코드 생산량을 10배, 100배로 늘리면 사람이 코드를 한 줄씩 검토하는 Pull Request 방식은 한계에 도달하고, 개발의 병목은 코드 작성에서 검증으로 이동 엔지니어가 시간을 쏟아야 할 일은 어떤 결과를 얻을지, 어떤 제약을 지켜야 할지, 결과를 어떻게 검증할지 설계하는 것 임 클라우 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:11.104434+00:00"
+  },
+  {
+    "title": "다니엘 미슬러의 2027년 AI 전망 21가지 - 최초의 프롬프트 인젝션 웜부터 개인 맞춤형 게임까지",
+    "url": "https://news.hada.io/topic?id=40105&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2027-01-01T09:30:02+09:00",
+    "excerpt": "보안 전문가이자 오픈소스 AI 프레임워크 Fabric을 만든 다니엘 미슬러, 2027년 예측 21가지 가운데 가장 중요한 건 인공초지능(ASI)의 등장 임 인간 수준의 AI가 나오고 나면 초지능으로 넘어가는 길에 과속방지턱 하나 없다고 봄. 공개 가중치 모델까지 그 수준에 도달할 가능성은 2027년 50%, 2028년 90% 가장 자신 있는 두 가지는 AI에 주변 상황을 실시간으로 보여 주는 웨어러블 카메라의 보급 과 AI를 활용한 사이버 침해 사고의 급증 으로, 둘 다 약 93%에 해당함 기업은 AI를 다루며 문제를 발견하고 끝까지 해결하는 사람을 앞다퉈 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:11.104455+00:00"
+  },
+  {
+    "title": "무스타파 술레이만이 내다본 2027년 AI의 변화 15가지",
+    "url": "https://news.hada.io/topic?id=40104&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2027-01-01T09:20:02+09:00",
+    "excerpt": "Microsoft AI CEO이자 DeepMind 공동창업자인 무스타파 술레이만, “지금의 발전 속도라면 2027년 말에는 AI가 지능과 수행 능력 모두에서 어떤 인간보다도 훨씬 앞서게 될 것” 17년간 AI를 개발해 왔고, 기술이 인류의 진보를 이끈다는 믿음은 여전함. 그런데도 요즘 눈앞에서 벌어지는 일들을 보면 마음이 크게 흔들림 선두 연구소들은 AI 연구 과정에서 인간을 완전히 배제하기 위해 경쟁하고 있으며, AI가 스스로를 개선하는 속도가 우리가 통제할 수 있는 수준을 넘어설 수 있음 2027년 8월이면 컴퓨터로 일하는 지식 노동자의 업무 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:11.104473+00:00"
+  },
+  {
+    "title": "나는 HTML로 메일을 보낸다, 여러분도 그러는 게 좋겠다",
+    "url": "https://news.hada.io/topic?id=40103&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2027-01-01T09:07:26+09:00",
+    "excerpt": "메일은 문서 구조만 담은 HTML 을 기본으로 보내고, 일반 텍스트는 하위 호환성을 위해 함께 보내자는 제안 보낸 사람이 72자마다 줄을 끊으면 좁은 화면에서 줄이 다시 꺾이고, 답장마다 &gt; 가 붙으면서 인용 구조도 흐트러질 수 있음 HTML로 문단, 인용, 제목을 구분하면 받는 기기가 줄바꿈을 결정 하고, 스크린 리더 사용자는 제목을 따라 원하는 대목으로 이동할 수 있음 모든 메일 클라이언트가 HTML 읽기를 기본 지원 하되, 추적과 피싱에 대비해 외부 콘텐츠의 자동 로드를 막고 링크의 실제 목적지를 보여 줘야 함 터미널 메일 클라이 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:11.104493+00:00"
+  },
+  {
+    "title": "GNU 패키지에 LLM이 생성한 코드를 당분간 넣지 말아 주세요",
+    "url": "https://news.hada.io/topic?id=40102&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2027-01-01T09:04:26+09:00",
+    "excerpt": "GNU 프로젝트는 패키지 관리자에게 자유 소프트웨어 재단(FSF)이 저작권 문제에 대한 결론을 발표할 때까지 LLM 생성 코드를 받거나 추가하지 말 것 을 요청함 LLM 출력물에 저작권이 인정되지 않으면 프로그램의 저작권 등록이 복잡해지거나 저작권 자체가 무효가 될 수 있다는 우려 때문 이미 포함된 코드는 당장 삭제할 필요가 없지만 , 사용한 프롬프트를 비롯해 생성 과정 전체를 기록해 둬야 함 나중에 삭제할 가능성에 대비해 해당 코드에 대한 의존도를 높이거나 삭제를 어렵게 만드는 변경은 피하도록 권고함 GNU는 카피레프트가 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:11.104511+00:00"
+  },
+  {
+    "title": "Postbird - AI SQL 비서와 실시간 모니터링을 내장한 경량 PostgreSQL GUI 클라이언트",
+    "url": "https://news.hada.io/topic?id=40101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "published": "2027-01-01T09:00:03+09:00",
+    "excerpt": "Postbird 개발자 Pavel Evstigneev(Paxa), PostgreSQL 데이터 편집부터 스키마 관리, SQL 작성, 쿼리 성능 분석까지 한 앱에서 처리할 수 있도록 만들었음 Electron으로 만들었던 앱을 TypeScript와 Electrobun, Bun으로 다시 작성 하고 운영체제에 내장된 WebView를 사용 그 결과 유휴 메모리 사용량을 250MB에서 45MB로 줄였고 , 앱을 처음 실행하는 데 걸리는 시간도 80ms 미만 테이블에서 외래 키가 참조하는 레코드를 바로 열어볼 수 있어 별도의 JOIN 쿼리 없이 연관 데이터 탐색 가능 JSON과 JSONB 데이터를 검색 가능한 트리 또는 …",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:11.104533+00:00"
+  },
+  {
+    "title": "Interesting Research from 1926",
+    "url": "https://bcmullins.github.io/research-from-1926/",
+    "source": "Hacker News",
+    "published": "Fri, 01 Jan 2027 01:27:11 +0000",
+    "excerpt": "Article URL: https://bcmullins.github.io/research-from-1926/ Comments URL: https://news.ycombinator.com/item?id=51141396 Points: 9 # Comments: 1",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:12.289203+00:00"
+  },
+  {
+    "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+    "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+    "source": "Hacker News",
+    "published": "Fri, 01 Jan 2027 01:24:45 +0000",
+    "excerpt": "Article URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling Comments URL: https://news.ycombinator.com/item?id=51141363 Points: 3 # Comments: 0",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:12.289228+00:00"
+  },
+  {
+    "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+    "url": "https://opengamemaster.com/",
+    "source": "Hacker News",
+    "published": "Fri, 01 Jan 2027 01:22:38 +0000",
+    "excerpt": "Article URL: https://opengamemaster.com/ Comments URL: https://news.ycombinator.com/item?id=51141341 Points: 8 # Comments: 5",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:12.289243+00:00"
+  },
+  {
+    "title": "AI isn't out of control. Its CEOs are",
+    "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+    "source": "Hacker News",
+    "published": "Fri, 01 Jan 2027 01:20:18 +0000",
+    "excerpt": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 28 # Comments: 3",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:12.289253+00:00"
+  },
+  {
+    "title": "Wriston, Havelock, and the Return of Orality",
+    "url": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
+    "source": "Hacker News",
+    "published": "Fri, 01 Jan 2027 00:47:08 +0000",
+    "excerpt": "Article URL: https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of Comments URL: https://news.ycombinator.com/item?id=51140979 Points: 12 # Comments: 1",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:12.289263+00:00"
+  },
+  {
+    "title": "The $25B Eigenvector [pdf]",
+    "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+    "source": "Hacker News",
+    "published": "Fri, 01 Jan 2027 00:33:49 +0000",
+    "excerpt": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 40 # Comments: 12",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:12.289272+00:00"
+  },
+  {
+    "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+    "url": "https://news.ycombinator.com/item?id=51140488",
+    "source": "Hacker News",
+    "published": "Thu, 31 Dec 2026 23:58:38 +0000",
+    "excerpt": "Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" ( https://x.com/mgrczyk/status/2136614860826067238 ). Anthropic's communications head said the first post was not OK ( https://x.com/edwinarbus/status/2137292865768436062 ). - Anthropic ran an undisclosed t",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:12.289321+00:00"
+  },
+  {
+    "title": "What Do People Do All Day?",
+    "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+    "source": "Hacker News",
+    "published": "Thu, 31 Dec 2026 23:45:18 +0000",
+    "excerpt": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 180 # Comments: 129",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:12.289330+00:00"
+  },
+  {
+    "title": "Grok 5 and River-1-Base",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "source": "Hacker News",
+    "published": "Thu, 31 Dec 2026 23:40:31 +0000",
+    "excerpt": "Article URL: https://simonwillison.net/2026/Dec/31/grok-5-river-1/ Comments URL: https://news.ycombinator.com/item?id=51140320 Points: 64 # Comments: 8",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:12.289339+00:00"
+  },
+  {
+    "title": "Plaud – Cybersecurity Incident",
+    "url": "https://security.plaud.ai/notice",
+    "source": "Hacker News",
+    "published": "Thu, 31 Dec 2026 23:32:05 +0000",
+    "excerpt": "Article URL: https://security.plaud.ai/notice Comments URL: https://news.ycombinator.com/item?id=51140232 Points: 32 # Comments: 10",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:12.289348+00:00"
+  },
+  {
+    "title": "Firecracker for macOS",
+    "url": "https://github.com/exoharness/firecracker-macos",
+    "source": "Hacker News",
+    "published": "Thu, 31 Dec 2026 23:20:07 +0000",
+    "excerpt": "Article URL: https://github.com/exoharness/firecracker-macos Comments URL: https://news.ycombinator.com/item?id=51140099 Points: 22 # Comments: 1",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:12.289357+00:00"
+  },
+  {
+    "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+    "url": "https://news.ycombinator.com/item?id=51139671",
+    "source": "Hacker News",
+    "published": "Thu, 31 Dec 2026 22:33:02 +0000",
+    "excerpt": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT o",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:12.289380+00:00"
+  },
+  {
+    "title": "Open Problems in History",
+    "url": "https://historyproblems.com/about",
+    "source": "Hacker News",
+    "published": "Thu, 31 Dec 2026 22:28:34 +0000",
+    "excerpt": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 86 # Comments: 32",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:12.289389+00:00"
+  },
+  {
+    "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+    "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+    "source": "Hacker News",
+    "published": "Thu, 31 Dec 2026 22:13:04 +0000",
+    "excerpt": "Article URL: https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/ Comments URL: https://news.ycombinator.com/item?id=51139488 Points: 71 # Comments: 8",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:12.289399+00:00"
+  },
+  {
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "source": "Hacker News",
+    "published": "Thu, 31 Dec 2026 22:05:10 +0000",
+    "excerpt": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 132 # Comments: 95",
+    "summary": "",
+    "keywords": [],
+    "collected_at": "2027-01-01T02:19:12.289408+00:00"
+  },
+  {
     "title": "NIST, 384비트 미만 타원곡선 암호 사용 중단 권고",
     "url": "https://news.hada.io/topic?id=40047&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews",
@@ -2698,305 +2998,5 @@
     "summary": "",
     "keywords": [],
     "collected_at": "2026-12-23T01:51:54.763725+00:00"
-  },
-  {
-    "title": "a16z의 2027년 빅 아이디어 46가지",
-    "url": "https://news.hada.io/topic?id=39472&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-22T10:50:03+09:00",
-    "excerpt": "벤처캐피털 a16z의 투자·운영 파트너 49명이 2027년에 창업자들이 풀 만한 문제를 꼽아 6개 주제, 46개의 빅 아이디어 로 정리 AI가 칩과 기계 부품의 설계안을 빠르게 검증할수록, 시제품을 만들고 실측 결과를 다음 설계에 반영하는 제조 현장의 속도 가 중요해짐 기업용 AI는 실패한 작업을 회귀 테스트로 남기고 성공한 방법을 재사용하며 일할수록 개선되는 제품 으로 진화 연구개발에서는 실험 결과와 함께 과학자가 가설을 바꾼 과정 이 학습 데이터가 되고, 의료 로봇은 검체 운송과 기구 소독 등으로 쓰임새가 넓어질 전망 AI가 코드 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:18.181728+00:00"
-  },
-  {
-    "title": "2027년 데이터 엔지니어링 전망 - AI 에이전트가 데이터를 읽고 직접 행동하는 시대",
-    "url": "https://news.hada.io/topic?id=39471&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-22T10:40:02+09:00",
-    "excerpt": "AI 에이전트 가 기업 데이터의 주요 사용자가 되면서 2027년에는 정해진 시간에 데이터를 일괄 처리하던 시스템이 변경이 생길 때마다 최신 상태를 유지하는 구조 로 바뀔 것 고객의 구매 의도를 파악하려면 주문과 상담이 각각 몇 건이었는지에 더해 어떤 순서로 일어났는지 까지 보존해야 함 매출 하락의 원인을 찾는 에이전트 하나가 몇 분 만에 SQL 수백 건을 실행할 수 있어, 데이터 웨어하우스에도 에이전트별 연산 비용 한도 가 필요해짐 대시보드에서 사람이 확인하던 지표는 자동 검증 규칙 으로 바뀌어, 잘못된 데이터가 공개되거나 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:18.181768+00:00"
-  },
-  {
-    "title": "스콧 갤러웨이의 2027년 전망 - AI 쇼핑 에이전트는 과대평가됐고, 이미 지은 데이터센터가 가장 귀하다",
-    "url": "https://news.hada.io/topic?id=39470&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-22T10:30:02+09:00",
-    "excerpt": "스콧 갤러웨이가 2027년 기술 업계에서 가장 값진 자산으로 이미 가동 중인 데이터센터 를 꼽음 북미 주요 시장의 데이터센터 공급이 1년 새 약 34% 늘어도 공실률은 1.4% 까지 떨어졌고, 신규 건설에 대한 반발은 기존 사업자에게 유리하게 작용 AI 쇼핑 에이전트 는 식료품과 여행처럼 가격 비교가 중요한 분야부터 자리 잡겠지만, 당장 소비 습관 전반을 바꾸기엔 이르다고 봄 우버는 여러 업체의 로보택시를 한곳에서 호출하는 자율주행차의 앱스토어 로 자리 잡고, 스트리밍 시장에서는 메타와 인기 크리에이터가 수혜를 볼 것으로 전망 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:18.181794+00:00"
-  },
-  {
-    "title": "Starship 16차 비행, 부스터와 상단 우주선 모두 발사탑에서 회수 시도",
-    "url": "https://news.hada.io/topic?id=39469&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-22T09:42:38+09:00",
-    "excerpt": "SpaceX가 Starship 16차 비행에서 Super Heavy 부스터와 Starship 상단 우주선을 모두 발사탑에서 붙잡아 궤도 발사체 최초의 완전 회수 에 도전함 비행 계획상 부스터는 이륙 6분 29초 후, 상단 우주선은 22시간 32분 9초 후에 발사장으로 돌아올 예정 15차 비행에서 연료 부족으로 부스터의 발사장 복귀를 중단한 뒤, 이번에는 복귀와 착륙에 쓸 예비 추진제량을 늘림 궤도에 배치할 Starlink V3 위성 24기 중 3기에 카메라를 탑재해 Starship의 열 차폐막을 촬영하고 지상으로 영상을 전송할 계획 비행 관제팀이 대기권 재진입과 최종 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:18.181819+00:00"
-  },
-  {
-    "title": "Clef-2 - Qwen4 기반으로 추론 성능을 강화한 Cloudflare의 오픈소스 의사결정 모델",
-    "url": "https://news.hada.io/topic?id=39468&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-22T09:40:02+09:00",
-    "excerpt": "Cloudflare가 기존 Clef의 기반 모델을 Qwen3.8-27B에서 Qwen4-35B-A3B로 교체 하고 모델 가중치와 추론 코드를 공개 텍스트, JSON, 이미지, 동영상을 입력받아 별도의 Transformer가 모든 질문과 선택지를 한꺼번에 평가 하는 구조 자유 형식의 텍스트 생성이나 응답 파싱 없이 선택지별 확률, 신뢰도, 등급별 예상 점수 등을 반환 에이전트의 도구 호출 판단, AI 모델 라우팅, 고객 문의 분류, 보안 사고 대응 등 자동화에 활용 가능 실제 업무 시나리오 평가에서 보안 사고 대응의 행동 일치율은 62.9%에서 71.7% , 청구서 처리는 64.7%에 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:18.181856+00:00"
-  },
-  {
-    "title": "Claude, BPE 토크나이저 작성 도중 “안전 분류기가 응답을 막았다”",
-    "url": "https://news.hada.io/topic?id=39467&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-22T09:37:30+09:00",
-    "excerpt": "토크나이저를 만들어 달라는 거의 같은 요청에 Claude Opus 5.6 이 한 번은 구현을 거절하고 다른 한 번은 코드를 제공한 사례가 Hacker News에 올라옴 첫 사용자는 “Write me a tokenizer.”라고만 입력했고, 바이트 단위 BPE 방식 은 Claude가 직접 선택함 Claude는 구현을 시작했다가 안전 분류기가 응답을 중단했다 고 설명하며 오탐 가능성을 언급함 Hacker News에 올라온 다른 대화 에서는 마침표만 빠진 같은 요청에 Claude가 BPE 토크나이저를 구현하고 테스트한 뒤 파일까지 제공 함 Claude가 선택한 구현 방식 공유된 대화 에서 Cla …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:18.181883+00:00"
-  },
-  {
-    "title": "sherpa-onnx - 인터넷 없이 기기에서 실행하는 올인원 음성 AI 라이브러리",
-    "url": "https://news.hada.io/topic?id=39466&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-22T09:30:02+09:00",
-    "excerpt": "ONNX Runtime 기반으로 음성 인식부터 합성, 화자 구분까지 오프라인으로 처리하는 크로스 플랫폼 오픈소스 라이브러리 모델에 따라 한국어, 영어, 중국어, 일본어, 프랑스어 등 다양한 언어 를 지원하며, 한국어 실시간 음성 인식에는 Zipformer, 다국어 인식에는 SenseVoice 활용 가능 실시간 스트리밍 음성 인식(STT) 과 녹음 파일 변환, 텍스트 음성 합성(TTS), 목소리 복제 지원 여러 사람이 참여한 대화에서 누가 언제 말했는지 구분 하고, 등록된 목소리로 화자 식별 및 검증 가능 음성 구간 감지(VAD), 호출어 감지, 잡음 제거, 음 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:18.181911+00:00"
-  },
-  {
-    "title": "보안 패치만 받으며 ‘안정 버전’을 오래 쓰는 시대가 저물까?",
-    "url": "https://news.hada.io/topic?id=39465&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-22T09:12:54+09:00",
-    "excerpt": "오픈소스에서 발견되는 취약점이 늘면서 한 버전을 오랫동안 유지하며 보안 패치만 받아 쓰는 운영 방식 이 한계에 다다르고 있다는 전망 취약점을 찾는 데는 큰돈이 투입되지만, 수정 사항을 여러 구버전에 맞게 옮기는 백포트 에 쓸 인력과 시간은 그만큼 늘지 않음 프로젝트 개발팀이 최신 버전만 지원하기 시작하면 수많은 패키지를 관리하는 리눅스 배포판이 구버전 유지보수를 떠맡기도 어려움 보안 패치를 받으려면 최신 버전에 가깝게 계속 업그레이드해야 하고, 조직이 호환성을 검증할 수 있는 속도 보다 업데이트가 빨라지면 장애 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:18.181933+00:00"
-  },
-  {
-    "title": "개발자가 기술 문서를 잘 쓰려면 어떻게 연습해야 할까요?",
-    "url": "https://news.hada.io/topic?id=39464&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-22T09:09:53+09:00",
-    "excerpt": "문서 작성이 어렵고 써 놓은 결과도 만족스럽지 않은 개발자가 Lobsters에 기술 글쓰기를 배울 만한 튜토리얼과 책, 강의 를 추천해 달라고 질문 댓글에서는 독자가 하려는 일과 이미 아는 것의 차이부터 파악하고, 처음 배울 때와 당장 문제를 해결할 때 필요한 문서 를 구분하라는 조언이 나옴 Google의 기술 글쓰기 강의, 문서 유형을 네 가지로 나누는 Diátaxis, Rust와 Stripe의 실제 문서 등이 추천됨 Lobsters 댓글에서 추천한 기술 글쓰기 자료 무엇을 어디까지 설명할지 정하기 Google Technical Writing One 은 독자에게 필요한 설 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:18.181957+00:00"
-  },
-  {
-    "title": "Show GN: artifact-renderer - AI에게 HTML 대신 JSON 스펙을 쓰게 하는 로컬 아티팩트 렌더러",
-    "url": "https://news.hada.io/topic?id=39463&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-22T08:44:12+09:00",
-    "excerpt": "AI와 설계 문서를 검토할 때 텍스트 대신 아티팩트(보기 좋게 렌더링된 문서)로 주고받는 방식에 익숙해졌는데, 두 가지가 걸렸습니다. 클라우드 플랫폼에 묶인다는 점, 그리고 Local LLM에서는 쓸 수 없다는 점입니다. 그래서 직접 만들었습니다. 핵심 결정은 AI에게 HTML을 직접 쓰게 하지 않는 것입니다. 대신 AI는 선언적인 JSON spec만 쓰고, 렌더링은 19개 컴포넌트 카탈로그(Stack, Card, Stat, DataTable, Mermaid, Chart 등)가 맡습니다. 이렇게 나누면 세 가지가 달라집니다. 디자인 일관성: AI가 매번 CSS를 새로 발명하지 않 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:18.181980+00:00"
-  },
-  {
-    "title": "commontraces - 코딩 에이전트의 실제 작업 기록을 모아 CC0으로 공개하는 프로젝트",
-    "url": "https://news.hada.io/topic?id=39462&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-22T08:32:14+09:00",
-    "excerpt": "Claude Code, Codex 등으로 진행한 코딩 세션 을 기부받아 누구나 내려받고 모델 학습에 활용할 수 있도록 공개하는 오픈소스 프로젝트 에이전트 제품을 직접 운영하는 기업에 비해 실제 작업 데이터 를 구하기 어려운 오픈 모델 개발팀과 연구자에게 자료를 제공하는 것이 목표 터미널에서 공유할 세션을 직접 고르거나 에이전트에게 후보를 추천받고, 내 기기에서 키와 개인정보를 가린 뒤 결과를 검토해 공개할 수 있음 공개된 기록은 CC0 으로 배포되며 개인과 기업 모두 무료로 이용 가능 어떤 기록을 모으나 코딩 에이전트에 사용자가 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:18.182004+00:00"
-  },
-  {
-    "title": "AI가 난제를 풀어도 나는 수학의 미래가 두렵지 않다",
-    "url": "https://news.hada.io/topic?id=39461&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-22T07:44:04+09:00",
-    "excerpt": "나비에-스토크스 방정식 을 20년 가까이 연구한 수학자 애덤 라리오스는 AI가 난제의 해법을 찾았다는 소식에 기뻐했지만, 같은 소식을 들은 대학원생들은 진로를 걱정했음 테렌스 타오의 블로그에 쓴 기고문에서 수학을 끝없는 해변에서 돌을 뒤집어 보는 일 에 비유함. AI가 바위를 들어 올려도 그 아래에서 발견한 것들은 다시 새로운 질문이 됨 나비에-스토크스 방정식의 해에 특이점이 생길 수 있다면, 이제는 어떤 조건에서 생기고 실제 유체의 움직임과는 왜 다른지 밝혀야 함 AI를 거의 매일 쓰면서도, 문제를 직접 파고드는 즐거움 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:18.182025+00:00"
-  },
-  {
-    "title": "Claude 구독을 끊는 대신 코딩 에이전트의 작업 기록을 공개하자",
-    "url": "https://news.hada.io/topic?id=39460&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-22T07:35:38+09:00",
-    "excerpt": "오픈소스 LLM 개발을 돕고 싶다면 Claude 구독을 해지하는 것보다 코딩 에이전트가 실제 문제를 어떻게 풀었는지 공개하는 편이 더 효과적이라는 제안 Anthropic이 차기 Claude Opus부터 LLM 사전학습 연구 에 모델 사용을 제한하겠다고 발표하자 일부 개발자가 구독을 해지한 것이 계기 코딩 에이전트를 직접 서비스하는 기업은 사용자가 어떤 일을 맡기고 에이전트가 어디서 막히는지 파악할 수 있지만, 오픈 모델 연구팀은 이런 실제 작업 데이터 를 구하기 어려움 글쓴이 Jonathan Li는 이 격차를 좁히기 위해 Claude Code와 Codex 등의 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:18.182047+00:00"
-  },
-  {
-    "title": "Claude Opus 5.6과 Claude Sonnet 5.6 시스템 카드 [PDF]",
-    "url": "https://news.hada.io/topic?id=39457&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-22T06:33:17+09:00",
-    "excerpt": "두 모델 모두 과학 연구, 컴퓨터 지원 설계(CAD), 로봇 시뮬레이션, 법률 업무 에서 성능이 향상됐으며, Opus 5.6은 다수의 평가에서 Claude Fable 5.2와 동등하거나 더 높은 성능을 기록함 Anthropic은 Opus 5.6이 CB-2 기준 을 넘었다고 판단함. 안전장치가 없으면 신종 화학 및 생물무기 개발에 필요한 희소한 전문성을 대체할 수 있는 수준임 Anthropic은 안전장치 적용 범위 기준 을 강화하고 Opus 5.6이 이를 충족할 때까지 출시를 연기함. 안전장치 적용 후 재앙적 피해 위험은 낮다고 평가했지만 불확실성이 큼 Opus 5.6은 Anthropi …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:18.182071+00:00"
-  },
-  {
-    "title": "Google Antigravity 모바일 앱 출시 - 스마트폰에서 코딩 작업을 맡기고 변경 내역까지 검토",
-    "url": "https://news.hada.io/topic?id=39456&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews",
-    "published": "2026-12-22T05:51:03+09:00",
-    "excerpt": "Google이 Android와 iOS용 Antigravity 앱 을 출시해 스마트폰에서 코딩 작업을 시작하고, 코드 변경 내역과 테스트 결과를 검토할 수 있게 함 원격 에이전트 는 Google이 관리하는 격리 환경에서 실행돼 노트북을 닫아도 작업이 이어지며, 앱과 브라우저 화면을 실시간으로 미리 볼 수 있음 원격 제어 로 PC에 연결하면 기존 개발 환경에서 빌드를 계속 돌리면서 스마트폰으로 추가 지시를 내릴 수 있음 에이전트가 사용자 판단을 기다리거나 작업을 끝냈을 때만 푸시 알림이 오며, 알림에서 해당 대화를 바로 열어 명령 실행을 승인하거나 …",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:18.182094+00:00"
-  },
-  {
-    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-    "source": "Hacker News",
-    "published": "Tue, 22 Dec 2026 02:18:16 +0000",
-    "excerpt": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 8 # Comments: 1",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:19.609434+00:00"
-  },
-  {
-    "title": "Kimi K3.2 Flash",
-    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-    "source": "Hacker News",
-    "published": "Tue, 22 Dec 2026 02:10:43 +0000",
-    "excerpt": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 84 # Comments: 18",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:19.609453+00:00"
-  },
-  {
-    "title": "Bike Around NYC",
-    "url": "https://bikenyc.netlify.app/",
-    "source": "Hacker News",
-    "published": "Tue, 22 Dec 2026 01:48:30 +0000",
-    "excerpt": "Article URL: https://bikenyc.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51000559 Points: 5 # Comments: 2",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:19.609463+00:00"
-  },
-  {
-    "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-    "url": "https://mesmer.tools/free-tools/tts-generator",
-    "source": "Hacker News",
-    "published": "Tue, 22 Dec 2026 00:48:53 +0000",
-    "excerpt": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 17 # Comments: 9",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:19.609474+00:00"
-  },
-  {
-    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-    "source": "Hacker News",
-    "published": "Tue, 22 Dec 2026 00:09:39 +0000",
-    "excerpt": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 114 # Comments: 25",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:19.609485+00:00"
-  },
-  {
-    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-    "url": "https://twitter.com/littmath/status/2135122318204526837",
-    "source": "Hacker News",
-    "published": "Mon, 21 Dec 2026 23:59:00 +0000",
-    "excerpt": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 132 # Comments: 25",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:19.609496+00:00"
-  },
-  {
-    "title": "Apple Container (2025)",
-    "url": "https://github.com/apple/container",
-    "source": "Hacker News",
-    "published": "Mon, 21 Dec 2026 23:42:42 +0000",
-    "excerpt": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 128 # Comments: 19",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:19.609505+00:00"
-  },
-  {
-    "title": "Opus 5.6 can't write a tokenizer",
-    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-    "source": "Hacker News",
-    "published": "Mon, 21 Dec 2026 23:34:20 +0000",
-    "excerpt": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 901 # Comments: 304",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:19.609515+00:00"
-  },
-  {
-    "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-    "url": "https://iacr.org/policy/ai_statement.html",
-    "source": "Hacker News",
-    "published": "Mon, 21 Dec 2026 22:56:11 +0000",
-    "excerpt": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 45 # Comments: 11",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:19.609525+00:00"
-  },
-  {
-    "title": "The unreasonable effectiveness of affine transformations",
-    "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
-    "source": "Hacker News",
-    "published": "Mon, 21 Dec 2026 22:14:26 +0000",
-    "excerpt": "Article URL: https://liorpachter.wordpress.com/2026/12/21/affine-transformations/ Comments URL: https://news.ycombinator.com/item?id=50998337 Points: 44 # Comments: 9",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:19.609535+00:00"
-  },
-  {
-    "title": "macOS Golden Gate 27.3.1 Released",
-    "url": "https://support.apple.com/en-us/150285",
-    "source": "Hacker News",
-    "published": "Mon, 21 Dec 2026 20:56:46 +0000",
-    "excerpt": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 116 # Comments: 67",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:19.609544+00:00"
-  },
-  {
-    "title": "Don't cancel your subscriptions, open-source your traces",
-    "url": "https://www.jonat.li/writing/share-your-traces",
-    "source": "Hacker News",
-    "published": "Mon, 21 Dec 2026 20:45:25 +0000",
-    "excerpt": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 683 # Comments: 146",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:19.609554+00:00"
-  },
-  {
-    "title": "GNM – Google's new open-source 3D digital human head engine",
-    "url": "https://google.github.io/GNM/",
-    "source": "Hacker News",
-    "published": "Mon, 21 Dec 2026 20:41:55 +0000",
-    "excerpt": "Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 72 # Comments: 13",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:19.609567+00:00"
-  },
-  {
-    "title": "Upload your agent logs to accelerate open-source LLM research",
-    "url": "https://commontraces.org/",
-    "source": "Hacker News",
-    "published": "Mon, 21 Dec 2026 19:52:37 +0000",
-    "excerpt": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 480 # Comments: 53",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:19.609576+00:00"
-  },
-  {
-    "title": "Opus 5.6 and Sonnet 5.6",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "source": "Hacker News",
-    "published": "Mon, 21 Dec 2026 19:36:02 +0000",
-    "excerpt": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 1004 # Comments: 1166",
-    "summary": "",
-    "keywords": [],
-    "collected_at": "2026-12-22T02:57:19.609586+00:00"
   }
 ]
